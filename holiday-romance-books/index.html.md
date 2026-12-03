@@ -3,7 +3,7 @@ title: "The Best New Holiday Romance Books of 2026, by Trope"
 description: "The new holiday rom-com books of 2026, sorted by trope (snowed-in, fake dating, forced proximity, second chance), plus short novella collections for busy December."
 url: "https://books.allwomenstalk.com/holiday-romance-books/"
 category: "books"
-last_updated: "2026-11-23"
+last_updated: "2026-12-03"
 ---
 
 # The Best New Holiday Romance Books of 2026, by Trope
@@ -93,6 +93,8 @@ Five authors bring a Disney-inspired angle to a collection of modern holiday rom
 The publisher descriptions make _Mistletoe All the Way_ and _Christmas Staycation_ good starting points if you want heat alongside the holiday comedy. Check the current publisher descriptions or sample pages when you are choosing a gift for someone with a firm preference. Trope and heat describe different things: a fake engagement is a setup, and the author can write it with any level of on-page detail.
 
 For a book and movie night, choose the thread you want to carry over. Follow an old-flame story with another second-chance romance or match a festive mystery with a film that gives you plenty to guess at. Our [holiday rom-com guide](https://allwomenstalk.com/8-perfect-holiday-movies/) has seasonal options, and these [fictional couples](https://books.allwomenstalk.com/most-romantic-couples-in-fiction/) offer ideas for what to read after December.
+
+If you like a Christmas romance with a second chance built into the premise, Christina Lauren’s _In a Holidaze_ is now [a Netflix movie starring Maddie Ziegler](https://movies.allwomenstalk.com/in-a-holidaze/).
 
 ## Frequently asked questions
 
