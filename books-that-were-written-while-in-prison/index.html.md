@@ -1,12 +1,12 @@
 ---
-title: "9 Books That Were Written While in Prison 🚓 ..."
+title: "9 Books That Were Written While in Prison ..."
 description: "Don Quixote by Miguel De Cervantes; Letter from Birmingham Jail by Martin Luther King, Jr; The Travels of Marco Polo by Rustichello Da Pisa"
 url: "https://books.allwomenstalk.com/books-that-were-written-while-in-prison/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# 9 Books That Were Written While in Prison 🚓 ...
+# 9 Books That Were Written While in Prison ...
 
 Would you believe that some of the best stories of our time were written or created while the authors were in jail? Does that change your opinion of them? Well, let's see. Now, there are plenty of truly amazing non-fiction books written by more contemporary authors, books about their time in prison written after the fact or started while they did their time. This list, however, focuses on novels that don't necessarily have anything to do with prison life. Although these are all books that were written while the authors were in jail, I imagine that the writers used their tales to take them out of the reality of their circumstances. What do you think?
 

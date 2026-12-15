@@ -1,12 +1,12 @@
 ---
-title: "Short Story : the Rise and Fall ⬆️⬇️ of Martha ..."
+title: "Short Story : the Rise and Fall of Martha ..."
 description: "In the many years that I worked in the women’s shoes department there were many customers that I grew very close to. One of favorite customers to serve was a…"
 url: "https://books.allwomenstalk.com/short-story-called-the-rise-and-fall-of-martha/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# Short Story : the Rise and Fall ⬆️⬇️ of Martha ...
+# Short Story : the Rise and Fall of Martha ...
 
 In the many years that I worked in the women’s shoes department there were many customers that I grew very close to.
 

@@ -1,12 +1,12 @@
 ---
-title: "SciFi and Fantasy Books Set in Unusual Time Periods ⏲for Girls Who like the Extraordinary ..."
+title: "SciFi and Fantasy Books Set in Unusual Time Periods for Girls Who like the Extraordinary ..."
 description: "Past Imperative by Dave Duncan; Mistborn: the Final Empire by Brandon Sanderson; Leviathan by Scott Westerfeld; Thieftaker by D.B. Jackson"
 url: "https://books.allwomenstalk.com/scifi-and-fantasy-books-set-in-unusual-time-periods/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# SciFi and Fantasy Books Set in Unusual Time Periods ⏲for Girls Who like the Extraordinary ...
+# SciFi and Fantasy Books Set in Unusual Time Periods for Girls Who like the Extraordinary ...
 
 If you want to read something new, look no further! According to Bustle[,](https://www.bustle.com/articles/150875-11-sci-fi-and-fantasy-novels-set-in-time-periods-other-than-the-dark-ages) here are some science fiction and fantasies stories set in unusual time periods:
 

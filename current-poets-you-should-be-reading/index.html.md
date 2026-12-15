@@ -1,12 +1,12 @@
 ---
-title: "5 Current Poets You Should Be Reading ASAP ⏳ ..."
+title: "5 Current Poets You Should Be Reading ASAP ..."
 description: "Neil Hilborn; Sabrina Benaim; TB LaBerge; Rupi Kaur; Olivia Gatwood"
 url: "https://books.allwomenstalk.com/current-poets-you-should-be-reading/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# 5 Current Poets You Should Be Reading ASAP ⏳ ...
+# 5 Current Poets You Should Be Reading ASAP ...
 
 Wondering which **current poets you should be reading**?
 When you think of poetry, do you think of some hard to understand, rhyming piece by an old guy who’s long gone? Recently, I was exposed to an incredible world in which this stereotype is proven false. A few weeks ago, I wrote an article about some of the most amazing Instagram poets, I’ve stumbled upon (https://apps.allwomenstalk.com/instagram-poets-to-follow), and if you read that article, some of the names on this list will be familiar to you. So, go check out these **current poets you should be reading**.

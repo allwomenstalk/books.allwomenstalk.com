@@ -1,12 +1,12 @@
 ---
-title: "10 Amazing Young Adult Novels Definitely Worth the Read 🤓 ..."
+title: "10 Amazing Young Adult Novels Definitely Worth the Read ..."
 description: "Violet on the Runway - Melissa Walker; The Worst Thing She Ever Did - Alice Kuipers; Slated - Teri Terry; Forgotten - Cat Patrick; Tough Love - Anne Cassidy"
 url: "https://books.allwomenstalk.com/amazing-novels-worth-reading-for-young-adults/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# 10 Amazing Young Adult Novels Definitely Worth the Read 🤓 ...
+# 10 Amazing Young Adult Novels Definitely Worth the Read ...
 
 Whether you're looking for a few great fiction novels to keep you busy over the holidays or just feel like a change from the books you normally read, this list has you totally covered!
 

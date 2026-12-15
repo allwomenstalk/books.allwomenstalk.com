@@ -1,12 +1,12 @@
 ---
-title: "The Best Short Books to Read This Weekend for Bookworms 🤓 ..."
+title: "The Best Short Books to Read This Weekend for Bookworms ..."
 description: "We Have Always Lived in the Castle; The Hitchhiker’s Guide to the Galaxy (1979); Interpreter of Maladies (1999); Perfume: the Story of Murderer (1985)"
 url: "https://books.allwomenstalk.com/the-best-short-books-to-read-this-weekend-for-bookworms/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# The Best Short Books to Read This Weekend for Bookworms 🤓 ...
+# The Best Short Books to Read This Weekend for Bookworms ...
 
 I never seem to have enough time to read but when I do, I get stuck into a novel and in the blink of an eye, three or four hours are suddenly gone. Poof! I decided to find some short books to prevent this happening and found this great list on Refinery29. I can now break into my busy schedule and still enjoy a really good read. If you love to read and are busy, these best short books will give you a fix in no time.
 

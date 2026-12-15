@@ -1,12 +1,12 @@
 ---
-title: "Riveting 🤗 Psychological Novels for Girls Who Love a Good Book ..."
+title: "Riveting Psychological Novels for Girls Who Love a Good Book ..."
 description: "You Will Know Me by Megan Abbott; The Last Days of Night by Graham Moore; Dark Matter by Blake Crouch; The Girl before by Rena Olsen"
 url: "https://books.allwomenstalk.com/riveting-psychological-novels-for-girls-who-love-a-good-book/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# Riveting 🤗 Psychological Novels for Girls Who Love a Good Book ...
+# Riveting Psychological Novels for Girls Who Love a Good Book ...
 
 If you like to delve into people’s minds, to try to interpret their behaviors that seem far from the norm you probably love a good psychological thriller. I’m a sucker for this genre. I love the eccentric, the dark, the unconventional. If you’re as fascinated and has horribly intrigues as me, you’ll love this reading list.
 

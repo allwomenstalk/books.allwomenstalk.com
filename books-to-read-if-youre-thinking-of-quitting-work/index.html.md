@@ -1,12 +1,12 @@
 ---
-title: "3 Books to Read if You're Thinking 🤔 of Quitting Your Job ..."
+title: "3 Books to Read if You're Thinking of Quitting Your Job ..."
 description: "Start It up. Why Running Your Own Business is Easier than You Think by Luke Johnson; One Minute Millionaire by Mark Victor Hansen"
 url: "https://books.allwomenstalk.com/books-to-read-if-youre-thinking-of-quitting-work/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# 3 Books to Read if You're Thinking 🤔 of Quitting Your Job ...
+# 3 Books to Read if You're Thinking of Quitting Your Job ...
 
 There are definitely some **books to read if you're thinking of quitting work**. Remember when Geri Halliwell quit the Spice Girls because she read the book “Feel the Fear and Do It Anyway?” The book was a big load of pointless nonsense, (a bit like Geri), but it got me thinking, which books have I read that made me consider quitting my job? If you're thinking about throwing in the towel, read any of these **books to read if you're thinking of quitting work** to help you find your path.
 

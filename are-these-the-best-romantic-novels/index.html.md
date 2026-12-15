@@ -1,5 +1,5 @@
 ---
-title: "The Top 5️⃣0️⃣ Most Romantic Novels (According to Us) ..."
+title: "The Top Most Romantic Novels (According to Us) ..."
 description: "Gone with the Wind – Margaret Mitchell; Wuthering Heights – Emily Bronte; Anna Karenina – Leo Tolstoy; Romeo and Juliet – William Shakespeare"
 url: "https://books.allwomenstalk.com/are-these-the-best-romantic-novels/"
 category: "books"

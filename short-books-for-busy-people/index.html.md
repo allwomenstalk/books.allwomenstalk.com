@@ -1,12 +1,12 @@
 ---
-title: "Short Books for Busy People ⏰ Who Want to Read 🤓 More ..."
+title: "Short Books for Busy People Who Want to Read More ..."
 description: "Home by Toni Morrison; Animal Farm by George Orwell; Drown by Junot Diaz; The Strange Case of Dr. Jekyll and Mr. Hyde by Robert Louis Stevenson"
 url: "https://books.allwomenstalk.com/short-books-for-busy-people/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# Short Books for Busy People ⏰ Who Want to Read 🤓 More ...
+# Short Books for Busy People Who Want to Read More ...
 
 Looking for some **short books for busy people**? Reading is one of life’s greatest pleasures. There is nothing better than settling down in your favourite chair with a blanket and a brilliant book, but with the chaotic, fast-paced lifestyles that many of us lead today, finding the time to indulge in a spot of reading is becoming harder and harder! One of the main issues for some is that they don’t think they can commit to a novel that is 400 plus pages long because it would just take too long for them to get through it. However, good reading doesn’t always have to be about a big book. I am a firm believer in quality over quantity! Here are some terrific **short books for busy people** who want to read more.
 

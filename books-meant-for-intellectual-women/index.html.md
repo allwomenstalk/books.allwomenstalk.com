@@ -1,12 +1,12 @@
 ---
-title: "9 Books Uber Smart 🤓 Women Should Read ..."
+title: "9 Books Uber Smart Women Should Read ..."
 description: "A Woman of Note by Carol M. Cram; Beautiful Affliction by Lene Fogelberg; BIG LAW by Lindsay Cameron; Fates and Furies by Lauren Groff"
 url: "https://books.allwomenstalk.com/books-meant-for-intellectual-women/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# 9 Books Uber Smart 🤓 Women Should Read ...
+# 9 Books Uber Smart Women Should Read ...
 
 Some books are meant to keep you entertained, but don't really stimulate your brain. However, other books will really make you think. Those are the ones that you should be reading if you want to boost your intelligence. According to [Your Tango](https://www.yourtango.com/2015280523/11-incredible-books-every-smart-woman-should-read-this-fall), here are a few books that smart women will love to read:
 

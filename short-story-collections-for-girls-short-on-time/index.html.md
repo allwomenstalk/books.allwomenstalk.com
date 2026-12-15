@@ -1,12 +1,12 @@
 ---
-title: "Short Story Collections for Girls Short on Time ⏰ ..."
+title: "Short Story Collections for Girls Short on Time ..."
 description: "Crazy Salad: Some Things about Women by Nora Ephron; Get in Trouble by Kelly Link; Runaway by Alice Munro; What is Not Yours is Not Yours by Helen Oyeyemi"
 url: "https://books.allwomenstalk.com/short-story-collections-for-girls-short-on-time/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# Short Story Collections for Girls Short on Time ⏰ ...
+# Short Story Collections for Girls Short on Time ...
 
 I’m one of those readers who suffer from that “must finish before I put it down” syndrome. If I get into a story, I find it really hard to stop reading it. This means many nights where I’m reading until the birds start singing. And it means bleary eyes and a need to work on ways to stay awake during the day. The answer? Leave the novels to the weekend and indulge in short stories on weekdays. I’ve found some excellent short story collections this year and would love to share them with you.
 

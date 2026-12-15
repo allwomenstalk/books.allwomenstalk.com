@@ -1,12 +1,12 @@
 ---
-title: "Writing Tips for Aspiring Girls Who Want to Be Taken More Seriously 🤐 ..."
+title: "Writing Tips for Aspiring Girls Who Want to Be Taken More Seriously ..."
 description: "Write; Read; Take Chances; Take Classes; Be Vulnerable"
 url: "https://books.allwomenstalk.com/tips-for-young-writers-who-want-to-be-taken-more-seriously/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# Writing Tips for Aspiring Girls Who Want to Be Taken More Seriously 🤐 ...
+# Writing Tips for Aspiring Girls Who Want to Be Taken More Seriously ...
 
 Writers at any age will always have to deal with doubters in their lives, but teenagers especially are mocked for pursuing their dream of being a writer. Many people think literature is a dying medium, getting published is too competitive, blah blah I’m sure you’ve heard it all before–I certainly have! But you’re in luck, because I have some helpful tips for young writers who feel like no one takes them seriously.
 

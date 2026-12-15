@@ -1,12 +1,12 @@
 ---
-title: "10 Long Novels That Will Pull You into the Story Start to Finish ⏳ ..."
+title: "10 Long Novels That Will Pull You into the Story Start to Finish ..."
 description: "11/22/63 by Stephen King; War and Peace by Leo Tolstoy; The Goldfinch by Donna Tartt; Crime and Punishment by Fyodor Dostoyevsky"
 url: "https://books.allwomenstalk.com/long-novels-thatll-keep-you-immersed-in-the-story/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# 10 Long Novels That Will Pull You into the Story Start to Finish ⏳ ...
+# 10 Long Novels That Will Pull You into the Story Start to Finish ...
 
 You won't always want a short book to read in between classes. Sometimes, you'll want a long book that'll keep you immersed in the story for days on end. Well, if that's what you want, look no further. Here are a few super long novels that you'll be reading for a while:
 

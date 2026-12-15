@@ -1,5 +1,5 @@
 ---
-title: "The Best 2-Minute Stories ⏱ for Book Lovers ..."
+title: "The Best 2-Minute Stories for Book Lovers ..."
 description: "HOMEROOM; LUNCHroom; HOME; HIM"
 url: "https://books.allwomenstalk.com/the-best-2-minute-story-for-book-lovers/"
 category: "books"

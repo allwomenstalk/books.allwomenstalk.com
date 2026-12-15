@@ -1,12 +1,12 @@
 ---
-title: "10 Quick and Quirky 🤗 Reads for Women Who Love a Good Laugh ..."
+title: "10 Quick and Quirky Reads for Women Who Love a Good Laugh ..."
 description: "1,001 Phrases That Would Turn Women on if Men Actually Said Them by Holly Riordan (me); The Playbook by Matt Kuhn; This Book Loves You by Pewdiepie"
 url: "https://books.allwomenstalk.com/quick-and-quirky-reads-for-women-who-love-to-laugh/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# 10 Quick and Quirky 🤗 Reads for Women Who Love a Good Laugh ...
+# 10 Quick and Quirky Reads for Women Who Love a Good Laugh ...
 
 You don't have to sit down with a dense novel and read about the same characters for five hundred pages. You can pick up a lighthearted book instead. Here are a few quick and quirky reads for women who love to laugh:
 

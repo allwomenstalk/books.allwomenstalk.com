@@ -1,12 +1,12 @@
 ---
-title: "Classic French Novels Definitely Worth the Read 🤓 ..."
+title: "Classic French Novels Definitely Worth the Read ..."
 description: "Jean De Florette; The Three Musketeers; Around the World in Eighty Days; Les Liaisons Dangereuses; The Hunchback of Notre Dame"
 url: "https://books.allwomenstalk.com/classic-french-novels-that-are-worth-the-read/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# Classic French Novels Definitely Worth the Read 🤓 ...
+# Classic French Novels Definitely Worth the Read ...
 
 Do you think that it's about time you got around to reading some classic novels? Maybe after watching 'Les Miserables' you're curious to read the book it's based on. Victor Hugo's classic is just one of many French novels that are available translated into English, so if you love classic novels here are some that are worth the read …
 

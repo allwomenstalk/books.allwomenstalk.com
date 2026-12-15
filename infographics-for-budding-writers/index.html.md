@@ -1,12 +1,12 @@
 ---
-title: "41 Inspiring Infographics for Girls Wanting to Be an Amazing Writer 🤓 ..."
+title: "41 Inspiring Infographics for Girls Wanting to Be an Amazing Writer ..."
 description: "The Writer's Rule Book; How to Get Published; 5 Characters Who Should Be in Your Story; So You Want to Write a Novel; How to Brainstorm for Creativity"
 url: "https://books.allwomenstalk.com/infographics-for-budding-writers/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# 41 Inspiring Infographics for Girls Wanting to Be an Amazing Writer 🤓 ...
+# 41 Inspiring Infographics for Girls Wanting to Be an Amazing Writer ...
 
 So you want to be a writer! They do say that everyone has got a book in them - do you?
 

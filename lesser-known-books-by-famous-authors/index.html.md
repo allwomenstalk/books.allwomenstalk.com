@@ -1,12 +1,12 @@
 ---
-title: "Lesser Known Books by Famous Authors for Girls Who Love to Read 🤓 ..."
+title: "Lesser Known Books by Famous Authors for Girls Who Love to Read ..."
 description: "The Last Man (Mary Shelley); The Inheritors (William Golding); The Nightingale and the Rose (Oscar Wilde); The Cat and the Devil (James Joyce)"
 url: "https://books.allwomenstalk.com/lesser-known-books-by-famous-authors/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# Lesser Known Books by Famous Authors for Girls Who Love to Read 🤓 ...
+# Lesser Known Books by Famous Authors for Girls Who Love to Read ...
 
 Many authors have written a book so powerful that it's become the only one associated with their name. Or perhaps they're best known for a few novels. This leaves many other works neglected and virtually unknown. So it's time to rescue them from their undeserved obscurity! Here are the lesser-known books by famous authors that you must read …
 

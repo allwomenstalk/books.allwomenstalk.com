@@ -1,12 +1,12 @@
 ---
-title: "A Short Story 🤓: Provocative Part 1 ..."
+title: "A Short Story: Provocative Part 1 ..."
 description: "I'm delighted to present part one of my short story - Provocative. Gia Vermont's bloodshot hazel eyes squinted as the sun from the morning rise peeked through…"
 url: "https://books.allwomenstalk.com/a-short-story-provocative-part-one/"
 category: "books"
 last_updated: "2026-12-15"
 ---
 
-# A Short Story 🤓: Provocative Part 1 ...
+# A Short Story: Provocative Part 1 ...
 
 I'm delighted to present part one of my **short story** - Provocative.
 
