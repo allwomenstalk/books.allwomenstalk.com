@@ -3,7 +3,7 @@ title: "A Holiday Gift Guide to The New York Times’ 10 Best Books of 2026"
 description: "Five novels, five works of nonfiction, and a recipient in mind for each one."
 url: "https://books.allwomenstalk.com/new-york-times-best-books-holiday-gift-guide/"
 category: "books"
-last_updated: "2026-12-02"
+last_updated: "2026-12-15"
 ---
 
 # A Holiday Gift Guide to The New York Times’ 10 Best Books of 2026

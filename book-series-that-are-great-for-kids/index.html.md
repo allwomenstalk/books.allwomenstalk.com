@@ -3,7 +3,7 @@ title: "7 Book Series That Are Great for Kids ..."
 description: "The Tail of Emily Windsnap Series by Liz Kessler; Diary of a Wimpy Kid Series by Jeff Kinney; The Magic Tree House Series by Mary Pope Osborne"
 url: "https://books.allwomenstalk.com/book-series-that-are-great-for-kids/"
 category: "books"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Book Series That Are Great for Kids ...
@@ -42,16 +42,16 @@ Book series for kids are some of the most exciting and most interesting books ev
 
 ## Related Posts
 
-- [burned by love movie](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
-- [fiction writing site](https://books.allwomenstalk.com/websites-to-use-when-writing-fiction/)
-- [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
 - [good mystery series](https://books.allwomenstalk.com/awesome-mystery-book-series-with-recurring-characters/)
-- [good books for young woman](https://books.allwomenstalk.com/career-books-every-young-woman-should-read/)
 - [twitter account reader](https://books.allwomenstalk.com/literary-feeds-to-follow-on-twitter/)
-- [best victorian novel](https://books.allwomenstalk.com/victorian-novels-worth-reading/)
 - [20 something book](https://books.allwomenstalk.com/absolutely-amazing-books-to-read-in-your-20s/)
-- [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
+- [good books for young woman](https://books.allwomenstalk.com/career-books-every-young-woman-should-read/)
 - [the lost series books](https://books.allwomenstalk.com/book-series-to-get-lost-in-this-summer/)
+- [best victorian novel](https://books.allwomenstalk.com/victorian-novels-worth-reading/)
+- [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
+- [fiction writing site](https://books.allwomenstalk.com/websites-to-use-when-writing-fiction/)
+- [burned by love movie](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
+- [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
 - [7 Books for Your Child's Collection ...](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
 - [7 Great CDs for Children ...](https://allwomenstalk.com/7-great-cds-for-children/)
 

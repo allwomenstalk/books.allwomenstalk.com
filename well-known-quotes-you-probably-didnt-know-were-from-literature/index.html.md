@@ -3,7 +3,7 @@ title: "9 Well-Known Quotes You Probably Didn't Know Were from Literature ..."
 description: "\"…and Therefore Never Send to Know for Whom the Bell Tolls; It Tolls for Thee.\""
 url: "https://books.allwomenstalk.com/well-known-quotes-you-probably-didnt-know-were-from-literature/"
 category: "books"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 9 Well\-Known Quotes You Probably Didn't Know Were from Literature ...
@@ -52,16 +52,16 @@ It's fun learning new quotes, but it's even more fun learning where they came fr
 
 ## Related Posts
 
-- [love quotes about dreams](https://inspiration.allwomenstalk.com/great-inspirational-quotes-about-following-your-dreams/)
-- [self love workout quotes](https://fitness.allwomenstalk.com/motivational-workout-quotes-that-will-change-your-life/)
-- [hold forever](https://inspiration.allwomenstalk.com/inspirational-memories-to-hold-onto-forever/)
-- [my wardrobe quotes](https://inspiration.allwomenstalk.com/quotes-to-hang-in-your-closet-for-inspiration/)
-- [charles manson funny quotes](https://inspiration.allwomenstalk.com/thought-provoking-marilyn-manson-quotes-thatll-make-you-change-the-way-you-think-about-him/)
-- [tiger motivation quotes](https://fitness.allwomenstalk.com/motivational-workout-quotes-to-awaken-your-inner-tiger/)
-- [joybell c quotes](https://lifestyle.allwomenstalk.com/enlightening-quotes-to-hang-on-your-wall/)
-- [dr seuss stand out quote](https://inspiration.allwomenstalk.com/insipiring-quotes-from-dr-seuss-to-live-by/)
 - [one's dignity may be assaulted quote](https://inspiration.allwomenstalk.com/inspirational-quotes-from-michael-j-fox-that-you-cant-help-but-love/)
+- [hold forever](https://inspiration.allwomenstalk.com/inspirational-memories-to-hold-onto-forever/)
+- [dr seuss stand out quote](https://inspiration.allwomenstalk.com/insipiring-quotes-from-dr-seuss-to-live-by/)
+- [tiger motivation quotes](https://fitness.allwomenstalk.com/motivational-workout-quotes-to-awaken-your-inner-tiger/)
+- [my wardrobe quotes](https://inspiration.allwomenstalk.com/quotes-to-hang-in-your-closet-for-inspiration/)
+- [self love workout quotes](https://fitness.allwomenstalk.com/motivational-workout-quotes-that-will-change-your-life/)
+- [joybell c quotes](https://lifestyle.allwomenstalk.com/enlightening-quotes-to-hang-on-your-wall/)
+- [charles manson funny quotes](https://inspiration.allwomenstalk.com/thought-provoking-marilyn-manson-quotes-thatll-make-you-change-the-way-you-think-about-him/)
 - [who is one person that you look up to and why](https://inspiration.allwomenstalk.com/inspirational-people-to-look-up-to/)
+- [love quotes about dreams](https://inspiration.allwomenstalk.com/great-inspirational-quotes-about-following-your-dreams/)
 - [8 Worst Books Written by Celebs ...](https://celebs.allwomenstalk.com/8-worst-books-written-by-celebs/)
 - [10 Fun Harry Potter Facts You Didn't Know ...](https://lifestyle.allwomenstalk.com/fun-harry-potter-facts-you-didnt-know/)
 

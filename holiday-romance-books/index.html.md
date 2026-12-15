@@ -3,7 +3,7 @@ title: "The Best New Holiday Romance Books of 2026, by Trope"
 description: "The new holiday rom-com books of 2026, sorted by trope (snowed-in, fake dating, forced proximity, second chance), plus short novella collections for busy December."
 url: "https://books.allwomenstalk.com/holiday-romance-books/"
 category: "books"
-last_updated: "2026-12-03"
+last_updated: "2026-12-15"
 ---
 
 # The Best New Holiday Romance Books of 2026, by Trope

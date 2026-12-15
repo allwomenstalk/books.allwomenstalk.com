@@ -3,7 +3,7 @@ title: "7 Books to Read Your Senior Year ..."
 description: "The Diary of a Young Girl- Anne Frank; I Am Malala- Malala Yousafzai; Divergent- Veronica Roth; The Naked Roommate- Harlan Cohen"
 url: "https://books.allwomenstalk.com/books-to-read-your-senior-year/"
 category: "books"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Books to Read Your Senior Year ...
@@ -63,16 +63,16 @@ Throughout your schooling, you've likely been exposed to a number of great books
 
 ## Related Posts
 
-- [male crime authors](https://books.allwomenstalk.com/great-british-crime-writers/)
-- [how to be a better person books](https://books.allwomenstalk.com/books-guaranteed-to-make-you-a-better-person/)
-- [books that make you smile](https://books.allwomenstalk.com/books-that-will-make-you-smile/)
-- [three guilty pleasures](https://books.allwomenstalk.com/books-by-madeleine-wickham-that-are-a-guilty-pleasure-to-read/)
-- [best books for beginning meditation](https://books.allwomenstalk.com/best-books-about-meditation-to-make-you-feel-more-zen-like/)
+- [spiritism book](https://books.allwomenstalk.com/best-books-about-spiritualism/)
 - [best books for late 20s female](https://books.allwomenstalk.com/great-books-for-women-in-their-20s/)
 - [best college libraries](https://teen.allwomenstalk.com/most-gorgeous-college-libraries/)
-- [eric carle childrens books](https://books.allwomenstalk.com/enjoyable-childrens-books-by-eric-carle/)
+- [male crime authors](https://books.allwomenstalk.com/great-british-crime-writers/)
+- [best books for beginning meditation](https://books.allwomenstalk.com/best-books-about-meditation-to-make-you-feel-more-zen-like/)
 - [what was the most expensive book ever sold](https://books.allwomenstalk.com/of-the-worlds-most-expensive-books-ever/)
-- [spiritism book](https://books.allwomenstalk.com/best-books-about-spiritualism/)
+- [how to be a better person books](https://books.allwomenstalk.com/books-guaranteed-to-make-you-a-better-person/)
+- [books that make you smile](https://books.allwomenstalk.com/books-that-will-make-you-smile/)
+- [eric carle childrens books](https://books.allwomenstalk.com/enjoyable-childrens-books-by-eric-carle/)
+- [three guilty pleasures](https://books.allwomenstalk.com/books-by-madeleine-wickham-that-are-a-guilty-pleasure-to-read/)
 - [10 Books You Should Read ...](https://allwomenstalk.com/10-books-you-should-read/)
 - [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
 

@@ -3,7 +3,7 @@ title: "7 Inspiring Books to Read if You Dream of Being an Author ..."
 description: "On Writing by Stephen King; How to Write Bestselling Fiction by Dean Koontz; The Elements of Style by E.B. White and William Strunk"
 url: "https://books.allwomenstalk.com/books-for-women-who-want-to-become-authors-too/"
 category: "books"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Inspiring Books to Read if You Dream of Being an Author ...
@@ -70,16 +70,16 @@ If you read each of these books, you'll become a much better writer! Are you an 
 
 ## Related Posts
 
-- [best book club subscription boxes](https://books.allwomenstalk.com/book-subscription-boxes-avid-readers-will-love/)
-- [white oleander audiobook](https://books.allwomenstalk.com/listen-to-these-interesting-audio-books-during-your-commute/)
-- [romantic science fiction books](https://books.allwomenstalk.com/scifi-books-for-women-who-are-sick-of-reading-about-romance/)
-- [who will run the frog hospital](https://books.allwomenstalk.com/itty-bitty-books-for-girls-who-dont-have-much-free-time/)
-- [site for stories](https://books.allwomenstalk.com/websites-where-smart-girls-can-read-short-stories/)
 - [i am 7 and amazing book](https://books.allwomenstalk.com/amazing-novels-worth-reading-for-young-adults/)
 - [only one novel](https://books.allwomenstalk.com/incredibly-talented-writers-who-only-wrote-one-novel/)
-- [books written from prison](https://books.allwomenstalk.com/books-that-were-written-while-in-prison/)
 - [fred weasley tot](https://books.allwomenstalk.com/deaths-from-popular-literature-that-shattered-our-hearts/)
+- [site for stories](https://books.allwomenstalk.com/websites-where-smart-girls-can-read-short-stories/)
+- [romantic science fiction books](https://books.allwomenstalk.com/scifi-books-for-women-who-are-sick-of-reading-about-romance/)
+- [who will run the frog hospital](https://books.allwomenstalk.com/itty-bitty-books-for-girls-who-dont-have-much-free-time/)
+- [books written from prison](https://books.allwomenstalk.com/books-that-were-written-while-in-prison/)
+- [white oleander audiobook](https://books.allwomenstalk.com/listen-to-these-interesting-audio-books-during-your-commute/)
 - [positive books for young adults](https://books.allwomenstalk.com/awesome-books-about-body-positivity-for-young-adults/)
+- [best book club subscription boxes](https://books.allwomenstalk.com/book-subscription-boxes-avid-readers-will-love/)
 - [5 Great Ideas for Bookworms ...](https://allwomenstalk.com/5-great-ideas-for-bookworms/)
 - [9 Brilliant Autobiographies to Read ...](https://allwomenstalk.com/9-brilliant-autobiographies-to-read/)
 

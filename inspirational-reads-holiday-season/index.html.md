@@ -3,7 +3,7 @@ title: "Empower Your Mind with These Inspirational Reads for the Holiday Season 
 description: "The Role of Reading in Personal Growth; Choosing the Right Book for the Holiday Spirit; Inspirational Biographies to Ignite Your Passion"
 url: "https://books.allwomenstalk.com/inspirational-reads-holiday-season/"
 category: "books"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Empower Your Mind with These Inspirational Reads for the Holiday Season ...

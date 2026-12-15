@@ -3,7 +3,7 @@ title: "How Much Trivia do You Know about J.R.R. Tolkien? ..."
 description: "He Wasn’t Born in England; He Had a Flair for the Dramatic; He Was Quite a Romantic; He Invented Languages for Fun; He Wasn’t Fond of Nazis"
 url: "https://books.allwomenstalk.com/interesting-facts-about-j-r-r-tolkien/"
 category: "books"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # How Much Trivia do You Know about J.R.R. Tolkien? ...
@@ -49,15 +49,15 @@ _omgfacts.com_
 
 ## Related Posts
 
-- [christmas facts about reindeer](https://lifestyle.allwomenstalk.com/fascinating-facts-about-reindeer/)
+- [pebble clouds](https://lifestyle.allwomenstalk.com/facts-about-cloud-formations-you-might-not-know-of/)
 - [american horror story facts](https://movies.allwomenstalk.com/facts-about-american-horror-story-you-have-to-know/)
 - [what phenomena in the natural world do mythical cr...](https://lifestyle.allwomenstalk.com/possible-scientific-explanations-for-mythical-beings/)
-- [medieval hygiene facts](https://health.allwomenstalk.com/facts-about-hygiene-that-may-surprise-you/)
-- [interesting facts about the aurora borealis](https://travel.allwomenstalk.com/interesting-facts-about-the-northern-lights/)
 - [bethany mota niece](https://celebs.allwomenstalk.com/interesting-facts-about-bethany-mota/)
 - [the grinch references](https://movies.allwomenstalk.com/funny-facts-about-the-grinch-that-stole-christmas/)
-- [pebble clouds](https://lifestyle.allwomenstalk.com/facts-about-cloud-formations-you-might-not-know-of/)
+- [christmas facts about reindeer](https://lifestyle.allwomenstalk.com/fascinating-facts-about-reindeer/)
+- [medieval hygiene facts](https://health.allwomenstalk.com/facts-about-hygiene-that-may-surprise-you/)
 - [polar bears information and facts](https://lifestyle.allwomenstalk.com/interesting-facts-about-polar-bears/)
+- [interesting facts about the aurora borealis](https://travel.allwomenstalk.com/interesting-facts-about-the-northern-lights/)
 - [why are spider webs a popular christmas decoration...](https://lifestyle.allwomenstalk.com/interesting-facts-about-christmas-that-you-didnt-know/)
 - [Which Twilight Book Was My Favorite and Why ...](https://twilight.allwomenstalk.com/which-twilight-book-was-my-favorite-and-why/)
 - [If I Only Knew then What I Know Now ...](https://allwomenstalk.com/if-i-only-knew-then-what-i-know-now/)

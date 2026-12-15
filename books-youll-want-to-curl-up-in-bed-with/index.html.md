@@ -3,7 +3,7 @@ title: "11 Wonderful Books You'll Want to Curl up in Bed with ..."
 description: "The Secret Garden Frances Hodgson Burnett; Little Women by Louisa May Alcott; Rebecca by Daphne Du Maurier"
 url: "https://books.allwomenstalk.com/books-youll-want-to-curl-up-in-bed-with/"
 category: "books"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 11 Wonderful Books You'll Want to Curl up in Bed with ...
@@ -76,16 +76,16 @@ Have you read any of these books that [Huffington Post](https://www.huffpost.com
 
 ## Related Posts
 
-- [books that will shatter you](https://books.allwomenstalk.com/books-that-will-shatter-your-heart-in-to-smithereens/)
-- [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
-- [books for slytherins](https://books.allwomenstalk.com/books-that-slytherins-will-love/)
 - [novels set during christmas](https://books.allwomenstalk.com/read-these-novels-set-around-christmas-time/)
-- [highlighted lines from books](https://books.allwomenstalk.com/the-most-highlighted-lines-in-e-books/)
-- [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
+- [best short story anthologies](https://books.allwomenstalk.com/short-story-anthologies-you-need-on-your-bookshelf/)
 - [kate spade biography book](https://books.allwomenstalk.com/books-you-need-on-your-coffee-table-right-now/)
 - [cozy reads for winter](https://books.allwomenstalk.com/books-to-cozy-up-with-on-a-cold-winter-night/)
+- [books that will shatter you](https://books.allwomenstalk.com/books-that-will-shatter-your-heart-in-to-smithereens/)
+- [highlighted lines from books](https://books.allwomenstalk.com/the-most-highlighted-lines-in-e-books/)
+- [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
+- [books for slytherins](https://books.allwomenstalk.com/books-that-slytherins-will-love/)
+- [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
 - [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
-- [best short story anthologies](https://books.allwomenstalk.com/short-story-anthologies-you-need-on-your-bookshelf/)
 - [10 Best Books for a Winter Read ...](https://allwomenstalk.com/10-best-books-for-a-winter-read/)
 - [10 Books to Read on Cold Winter Days ...](https://allwomenstalk.com/10-books-to-read-on-cold-winter-days/)
 

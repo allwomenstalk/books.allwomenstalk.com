@@ -3,7 +3,7 @@ title: "10 Books to Inspire You ..."
 description: "The Alchemist (Paulo Coelho); I Am Malala (Malala Yousafzai); Attitude is Everything (Vicky Hitzges); The Perks of Being a Wallflower (Stephen Chbosky)"
 url: "https://books.allwomenstalk.com/books-to-inspire-you/"
 category: "books"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 10 Books to Inspire You ...

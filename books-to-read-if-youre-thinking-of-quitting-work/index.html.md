@@ -3,7 +3,7 @@ title: "3 Books to Read if You're Thinking 🤔 of Quitting Your Job ..."
 description: "Start It up. Why Running Your Own Business is Easier than You Think by Luke Johnson; One Minute Millionaire by Mark Victor Hansen"
 url: "https://books.allwomenstalk.com/books-to-read-if-youre-thinking-of-quitting-work/"
 category: "books"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 3 Books to Read if You're Thinking 🤔 of Quitting Your Job ...
