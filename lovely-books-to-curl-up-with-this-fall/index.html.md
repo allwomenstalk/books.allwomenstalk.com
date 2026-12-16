@@ -3,7 +3,7 @@ title: "7 Lovely Books to Curl up with This Fall ..."
 description: "What Nora Knew by Linda Yellin; Not That Kind of Girl by Lena Dunham; THIS is WHERE I LEAVE YOU; Yes Please by Amy Poehler"
 url: "https://books.allwomenstalk.com/lovely-books-to-curl-up-with-this-fall/"
 category: "books"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Lovely Books to Curl up with This Fall ...
@@ -56,16 +56,16 @@ What are your recommendations for books this fall? Will you check any of these o
 
 ## Related Posts
 
+- [the unabridged journals of sylvia plath](https://books.allwomenstalk.com/reasons-to-read-sylvia-plath/)
+- [best influential books](https://books.allwomenstalk.com/influential-business-books-you-should-read-to-be-successful/)
 - [are the for dummies books helpful](https://books.allwomenstalk.com/helpful-books-that-every-wannabe-writer-must-read/)
 - [nostalgic book series](https://books.allwomenstalk.com/vintage-books-to-make-you-nostalgic/)
 - [films made into books](https://books.allwomenstalk.com/famous-books-that-have-proven-impossible-to-film/)
-- [alternative history books](https://books.allwomenstalk.com/amazing-books-on-alternate-history/)
-- [the unabridged journals of sylvia plath](https://books.allwomenstalk.com/reasons-to-read-sylvia-plath/)
 - [neil gaiman books](https://books.allwomenstalk.com/read-these-books-by-neil-gaiman-to-widen-your-imagination/)
-- [literary infographics](https://books.allwomenstalk.com/best-infographics-for-all-you-writers-out-there/)
-- [best influential books](https://books.allwomenstalk.com/influential-business-books-you-should-read-to-be-successful/)
 - [how to be happy being alone and single](https://books.allwomenstalk.com/books-about-being-single-and-happy/)
 - [dr seuss bedtime stories](https://books.allwomenstalk.com/unforgettable-kids-books-for-bedtime-reading/)
+- [alternative history books](https://books.allwomenstalk.com/amazing-books-on-alternate-history/)
+- [literary infographics](https://books.allwomenstalk.com/best-infographics-for-all-you-writers-out-there/)
 - [7 Romantic Novels to Read This Summer ...](https://allwomenstalk.com/7-romantic-novels-to-read-this-summer/)
 - [7 Best Books for Pool Side Reading ...](https://allwomenstalk.com/best-books-for-pool-side-reading/)
 

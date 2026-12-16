@@ -3,7 +3,7 @@ title: "21 Retro Reads That Were Once Taboo to Add to Your List ..."
 description: "Peyton Place; Return to Peyton Place; Lolita; Valley of the Dolls; Lady Chatterley's Lover"
 url: "https://books.allwomenstalk.com/retro-reads-that-the-world-once-considered-taboo/"
 category: "books"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 21 Retro Reads That Were Once Taboo to Add to Your List ...
@@ -141,15 +141,15 @@ What are your favorite banned or taboo books?
 ## Related Posts
 
 - [detective scott young lapd](https://books.allwomenstalk.com/these-mystery-books-will-engage-your-inner-detective/)
-- [most weird books](https://books.allwomenstalk.com/these-weird-books-will-blow-your-mind/)
-- [best foodie books](https://books.allwomenstalk.com/books-about-food-that-arent-cookbooks/)
-- [famous chinese female authors](https://books.allwomenstalk.com/authors-from-the-90s-that-deserve-your-attention-today/)
-- [best chick flick books to read](https://books.allwomenstalk.com/chick-lit-books-that-every-woman-should-pick-up/)
 - [book with different endings](https://books.allwomenstalk.com/books-that-will-blow-your-mind-with-their-surprise-endings/)
-- [divine secrets of the ya-ya sisterhood quotes](https://books.allwomenstalk.com/what-books-should-you-base-your-life-on/)
 - [best wine book](https://lifestyle.allwomenstalk.com/the-best-book-and-wine-pairings-for-a-quiet-night-in/)
+- [best foodie books](https://books.allwomenstalk.com/books-about-food-that-arent-cookbooks/)
+- [divine secrets of the ya-ya sisterhood quotes](https://books.allwomenstalk.com/what-books-should-you-base-your-life-on/)
+- [best chick flick books to read](https://books.allwomenstalk.com/chick-lit-books-that-every-woman-should-pick-up/)
+- [most weird books](https://books.allwomenstalk.com/these-weird-books-will-blow-your-mind/)
 - [books that make you see the world differently](https://books.allwomenstalk.com/these-childrens-books-will-make-you-see-the-world-differently/)
 - [authors similar to dean koontz](https://books.allwomenstalk.com/books-for-women-who-want-to-become-authors-too/)
+- [famous chinese female authors](https://books.allwomenstalk.com/authors-from-the-90s-that-deserve-your-attention-today/)
 - [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
 - [8 Controversial Books That You Must Read Now ...](https://allwomenstalk.com/8-controversial-books-that-you-must-read-now/)
 

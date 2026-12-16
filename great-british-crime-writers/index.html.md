@@ -3,7 +3,7 @@ title: "7 Great British Crime Writers ..."
 description: "Martina Cole; Ian Rankin; Agatha Christie; P. D. James; Ruth Rendell"
 url: "https://books.allwomenstalk.com/great-british-crime-writers/"
 category: "books"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Great British Crime Writers ...
@@ -56,16 +56,16 @@ There’s something for all lovers of crime fiction among the great British expo
 
 ## Related Posts
 
-- [are the for dummies books helpful](https://books.allwomenstalk.com/helpful-books-that-every-wannabe-writer-must-read/)
 - [library book sections](https://books.allwomenstalk.com/inspiring-book-sections-to-browse-in-your-local-library/)
-- [best books for beginning meditation](https://books.allwomenstalk.com/best-books-about-meditation-to-make-you-feel-more-zen-like/)
-- [nicolas sparks books](https://books.allwomenstalk.com/lovely-books-to-curl-up-with-this-fall/)
-- [three guilty pleasures](https://books.allwomenstalk.com/books-by-madeleine-wickham-that-are-a-guilty-pleasure-to-read/)
-- [style books](https://books.allwomenstalk.com/fabulous-books-on-style/)
-- [too many books not enough time](https://books.allwomenstalk.com/reasons-you-can-never-have-too-many-books/)
 - [saddest fiction books](https://books.allwomenstalk.com/books-with-sad-endings-you-must-read/)
-- [dangerism](https://books.allwomenstalk.com/terrific-ted-books-to-read-on-your-lunch-break/)
+- [are the for dummies books helpful](https://books.allwomenstalk.com/helpful-books-that-every-wannabe-writer-must-read/)
+- [three guilty pleasures](https://books.allwomenstalk.com/books-by-madeleine-wickham-that-are-a-guilty-pleasure-to-read/)
 - [books that talk about life](https://books.allwomenstalk.com/inspiring-books-about-loving-life/)
+- [dangerism](https://books.allwomenstalk.com/terrific-ted-books-to-read-on-your-lunch-break/)
+- [style books](https://books.allwomenstalk.com/fabulous-books-on-style/)
+- [nicolas sparks books](https://books.allwomenstalk.com/lovely-books-to-curl-up-with-this-fall/)
+- [too many books not enough time](https://books.allwomenstalk.com/reasons-you-can-never-have-too-many-books/)
+- [best books for beginning meditation](https://books.allwomenstalk.com/best-books-about-meditation-to-make-you-feel-more-zen-like/)
 - [7 Best British TV Shows to Watch ...](https://movies.allwomenstalk.com/best-british-tv-shows-to-watch/)
 - [8 Great Victorian Novelists ...](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
 

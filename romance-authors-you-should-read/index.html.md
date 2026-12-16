@@ -3,7 +3,7 @@ title: "5 Romance Authors You Should Read ..."
 description: "Alice Clayton; Katy Evans; A. Zavarelli; Cherise Sinclair; Jodi Ellen Malpas"
 url: "https://books.allwomenstalk.com/romance-authors-you-should-read/"
 category: "books"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 5 Romance Authors You Should Read ...
@@ -34,14 +34,14 @@ If you are looking for a heart warming, sexy and fun book to spend your free tim
 
 ## Related Posts
 
-- [books to be happier](https://books.allwomenstalk.com/read-these-books-if-you-want-a-happier-life/)
-- [instagram book club](https://books.allwomenstalk.com/find-your-next-read-from-suggestions-in-these-instagram-book-clubs/)
 - [womens wellness books](https://books.allwomenstalk.com/wellness-books-every-woman-should-read/)
+- [instagram book club](https://books.allwomenstalk.com/find-your-next-read-from-suggestions-in-these-instagram-book-clubs/)
 - [immersion manga](https://books.allwomenstalk.com/manga-titles-for-a-beginners-immersion-into-the-genre/)
-- [jane austen similar books](https://books.allwomenstalk.com/books-to-read-if-you-love-jane-austen/)
 - [best libraries in world](https://books.allwomenstalk.com/best-libraries-in-the-world/)
+- [jane austen similar books](https://books.allwomenstalk.com/books-to-read-if-you-love-jane-austen/)
 - [best health books](https://books.allwomenstalk.com/best-health-and-wellness-books/)
 - [the best place to read](https://books.allwomenstalk.com/the-best-places-to-read/)
+- [books to be happier](https://books.allwomenstalk.com/read-these-books-if-you-want-a-happier-life/)
 - [books about starting college](https://books.allwomenstalk.com/books-every-college-student-should-read/)
 - [romance novel aesthetic](https://books.allwomenstalk.com/romance-novels-for-when-you-want-a-steamy-read/)
 - [Top 10 Books Every Woman Should Read ...](https://allwomenstalk.com/top-10-books-every-woman-should-read/)

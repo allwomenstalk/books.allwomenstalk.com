@@ -3,7 +3,7 @@ title: "7 Phenomenal and Uplifting Authors to Boost Your Mood ..."
 description: "Shel Silverstein-Where the Sidewalk Ends; Maya Angelou- I Know Why the Caged Bird Sings; Don Piper- 90 Minutes in Heaven"
 url: "https://books.allwomenstalk.com/phenomenal-and-uplifting-authors-to-boost-your-mood/"
 category: "books"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Phenomenal and Uplifting Authors to Boost Your Mood ...
@@ -70,14 +70,14 @@ There are so many wonderful authors with whom to spend an afternoon, or even a S
 
 ## Related Posts
 
+- [loreal color riche stylo smoky silver couture](https://books.allwomenstalk.com/ways-to-celebrate-world-book-day/)
+- [healing books](https://books.allwomenstalk.com/best-books-on-healing-that-should-be-on-your-bookshelf/)
 - [john irving children](https://books.allwomenstalk.com/memorable-characters-from-john-irvings-novels/)
 - [judy blume fudge series order](https://books.allwomenstalk.com/amazing-books-by-judy-blume/)
-- [healing books](https://books.allwomenstalk.com/best-books-on-healing-that-should-be-on-your-bookshelf/)
-- [my favourite book little prince essay](https://books.allwomenstalk.com/reasons-why-everyone-should-read-the-little-prince/)
-- [books that every teenager should read](https://books.allwomenstalk.com/teen-novels-you-should-read-no-matter-your-age/)
-- [loreal color riche stylo smoky silver couture](https://books.allwomenstalk.com/ways-to-celebrate-world-book-day/)
 - [interesting teen books](https://books.allwomenstalk.com/interesting-young-adult-novels-to-read/)
+- [books that every teenager should read](https://books.allwomenstalk.com/teen-novels-you-should-read-no-matter-your-age/)
 - [bookstore aisle](https://books.allwomenstalk.com/aisles-of-the-bookstore-to-peruse/)
+- [my favourite book little prince essay](https://books.allwomenstalk.com/reasons-why-everyone-should-read-the-little-prince/)
 - [day a novel](https://books.allwomenstalk.com/novels-with-stories-that-take-place-in-one-day/)
 - [tressie dolls](https://books.allwomenstalk.com/of-my-favorite-enid-blyton-stories-and-series/)
 - [7 Songs to Inspire a Happy Mood ...](https://allwomenstalk.com/7-songs-to-inspire-a-happy-mood/)

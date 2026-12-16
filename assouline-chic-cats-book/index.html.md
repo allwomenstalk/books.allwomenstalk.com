@@ -3,7 +3,7 @@ title: "Step Into the World of Assouline's “Chic Cats” and Discover..."
 description: "The Essence of “Chic Cats”; Captivating Imagery and Stories; A Collector’s Dream; Share Your Feline Fascination"
 url: "https://books.allwomenstalk.com/assouline-chic-cats-book/"
 category: "books"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Step Into the World of Assouline's “Chic Cats” and Discover...

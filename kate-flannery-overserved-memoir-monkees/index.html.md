@@ -3,7 +3,7 @@ title: "Kate Flannery’s Overserved Has a Monkees Mystery and a Late Breakout S
 description: "The Office alum’s memoir arrives Dec. 1, and its ’90s celebrity anecdote is only one chapter in a much longer Hollywood story."
 url: "https://books.allwomenstalk.com/kate-flannery-overserved-memoir-monkees/"
 category: "books"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Kate Flannery’s Overserved Has a Monkees Mystery and a Late Breakout Story
