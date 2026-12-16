@@ -42,16 +42,16 @@ These are 7 great books that can cheer you up when you’re feeling down. What b
 
 ## Related Posts
 
+- [lesser known literary sequels](https://books.allwomenstalk.com/sequels-you-wont-believe-were-written-by-different-authors/)
 - [must read best sellers](https://books.allwomenstalk.com/best-sellers-among-bibliophiles-every-intellectual-must-read/)
 - [good books to read if you hate reading](https://books.allwomenstalk.com/hate-reading-these-unbelievably-amazing-books-will-turn-any-non-reader-into-a-bookworm/)
-- [amazon books to read](https://books.allwomenstalk.com/books-from-amazons-books-to-read-in-your-lifetime/)
-- [poe museum.org](https://travel.allwomenstalk.com/must-go-destinations-for-book-nerds/)
-- [name a book that made you cry](https://books.allwomenstalk.com/novels-thatll-make-you-cry-harder-than-the-fault-in-our-stars/)
-- [lesser known literary sequels](https://books.allwomenstalk.com/sequels-you-wont-believe-were-written-by-different-authors/)
-- [read great gatsby](https://books.allwomenstalk.com/unbelievably-great-books-to-read-if-you-loved-the-great-gatsby/)
 - [types of bookworms](https://books.allwomenstalk.com/are-you-a-bookworm-then-you-should-read-these-types-of-books/)
-- [steamy adult books](https://books.allwomenstalk.com/erotic-novels-that-will-make-you-blush-50-shades-of-pink/)
+- [poe museum.org](https://travel.allwomenstalk.com/must-go-destinations-for-book-nerds/)
+- [read great gatsby](https://books.allwomenstalk.com/unbelievably-great-books-to-read-if-you-loved-the-great-gatsby/)
 - [rock and roll coffee table books](https://books.allwomenstalk.com/hostess-101-look-like-a-lady-with-these-classy-coffee-table-books/)
+- [amazon books to read](https://books.allwomenstalk.com/books-from-amazons-books-to-read-in-your-lifetime/)
+- [name a book that made you cry](https://books.allwomenstalk.com/novels-thatll-make-you-cry-harder-than-the-fault-in-our-stars/)
+- [steamy adult books](https://books.allwomenstalk.com/erotic-novels-that-will-make-you-blush-50-shades-of-pink/)
 - [7 Songs to Inspire a Happy Mood ...](https://allwomenstalk.com/7-songs-to-inspire-a-happy-mood/)
 - [5 Things to Cheer You up Today ...](https://allwomenstalk.com/5-things-to-cheer-you-up-today/)
 

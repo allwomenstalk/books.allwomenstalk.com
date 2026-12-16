@@ -43,15 +43,15 @@ Have you ever tried starting a book club and how did that go? Could this be a pr
 ## Related Posts
 
 - [good reasons to be homeschooled](https://parenting.allwomenstalk.com/legitimate-reasons-to-consider-homeschooling/)
-- [my dreamboard](https://inspiration.allwomenstalk.com/important-reasons-to-make-your-own-dream-board/)
 - [is there talking in the nutcracker](https://lifestyle.allwomenstalk.com/reasons-to-see-the-nutcracker-this-holiday-season/)
+- [my dreamboard](https://inspiration.allwomenstalk.com/important-reasons-to-make-your-own-dream-board/)
 - [reasons not to be a stay at home mom](https://parenting.allwomenstalk.com/reasons-to-become-a-stay-at-home-mom/)
-- [traveling the world in your 20s](https://travel.allwomenstalk.com/reasons-to-travel-the-world-solo-in-your-20s/)
-- [good reasons to have kids](https://parenting.allwomenstalk.com/awesome-and-fun-reasons-to-have-kids/)
-- [why we need faith in our life](https://lifestyle.allwomenstalk.com/important-reasons-you-need-faith-in-your-life/)
 - [reasons to visit the dominican republic](https://travel.allwomenstalk.com/best-reasons-to-visit-the-dominican-republic/)
-- [what is the best thing about being a teenager](https://lifestyle.allwomenstalk.com/reasons-why-being-a-teenager-is-great/)
 - [not spending christmas with family](https://lifestyle.allwomenstalk.com/reasons-to-stay-close-to-your-family/)
+- [traveling the world in your 20s](https://travel.allwomenstalk.com/reasons-to-travel-the-world-solo-in-your-20s/)
+- [why we need faith in our life](https://lifestyle.allwomenstalk.com/important-reasons-you-need-faith-in-your-life/)
+- [good reasons to have kids](https://parenting.allwomenstalk.com/awesome-and-fun-reasons-to-have-kids/)
+- [what is the best thing about being a teenager](https://lifestyle.allwomenstalk.com/reasons-why-being-a-teenager-is-great/)
 - [8 Reasons to Join a Summer Book Club ...](https://lifestyle.allwomenstalk.com/reasons-to-join-a-summer-book-club/)
 - [8 Reasons to Hang out in Your Local Library ...](https://allwomenstalk.com/8-reasons-to-hang-out-in-your-local-library/)
 

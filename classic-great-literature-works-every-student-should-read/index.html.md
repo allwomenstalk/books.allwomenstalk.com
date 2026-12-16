@@ -62,16 +62,16 @@ _amazon.com_
 
 ## Related Posts
 
-- [books to become movies](https://books.allwomenstalk.com/books-becoming-movies-in-2019/)
-- [Weekend Reads](https://allwomenstalk.com/weekend-reads-product-girl/)
-- [e-books vs paper books](https://books.allwomenstalk.com/paper-books-vs-e-books/)
-- [Summer Reading: the River Cottage Meat Book](https://allwomenstalk.com/summer-reading-the-river-cottage-meat-book/)
 - [best books on online dating](https://love.allwomenstalk.com/love-at-few-clicks-books-about-online-dating/)
+- [Don't Shop without This Book!](https://allwomenstalk.com/dont-shop-without-this-book/)
 - [get caught reading](https://allwomenstalk.com/get-caught-reading/)
-- [harry potter therapy](https://books.allwomenstalk.com/why-reading-the-harry-potter-books-is-like-therapy/)
+- [e-books vs paper books](https://books.allwomenstalk.com/paper-books-vs-e-books/)
+- [books to become movies](https://books.allwomenstalk.com/books-becoming-movies-in-2019/)
 - [Charleston Police Officer Writes Book on Dating .....](https://allwomenstalk.com/charleston-police-officer-writes-book-on-dating/)
 - [book that changed the world](https://books.allwomenstalk.com/books-that-changed-the-world-2/)
-- [Don't Shop without This Book!](https://allwomenstalk.com/dont-shop-without-this-book/)
+- [harry potter therapy](https://books.allwomenstalk.com/why-reading-the-harry-potter-books-is-like-therapy/)
+- [Weekend Reads](https://allwomenstalk.com/weekend-reads-product-girl/)
+- [Summer Reading: the River Cottage Meat Book](https://allwomenstalk.com/summer-reading-the-river-cottage-meat-book/)
 - [7 Children’s Books Every Adult Should Read …](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
 - [10 Best Children's Books ...](https://allwomenstalk.com/10-best-childrens-books/)
 

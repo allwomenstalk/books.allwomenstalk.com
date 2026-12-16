@@ -124,16 +124,16 @@ Once again, a big thanks to the ladies who helped make this list possible! If yo
 
 ## Related Posts
 
-- [tell me what book to read](https://books.allwomenstalk.com/websites-thatll-tell-you-what-book-to-read-next/)
-- [steam punk novels](https://books.allwomenstalk.com/steampunk-novels-thatll-make-you-crazy-about-the-genre/)
 - [best free books in kindle](https://books.allwomenstalk.com/the-best-free-mystery-books-on-kindle/)
-- [from the notebooks of a middle school princess boo...](https://books.allwomenstalk.com/these-books-will-remind-you-of-your-younger-years/)
-- [book lover pillow](https://books.allwomenstalk.com/dazzling-decorations-for-book-lovers-to-buy/)
-- [scandals of hollywood stars](https://books.allwomenstalk.com/hollywood-scandals-books-that-dish-the-dirt/)
-- [what is fan stories website](https://books.allwomenstalk.com/websites-thatll-teach-you-how-to-write-fan-fiction/)
-- [books like fairy tale stephen king](https://books.allwomenstalk.com/love-stephen-king-read-these-similar-novels/)
+- [steam punk novels](https://books.allwomenstalk.com/steampunk-novels-thatll-make-you-crazy-about-the-genre/)
 - [awaken the giant within amazon](https://books.allwomenstalk.com/here-are-books-to-get-from-amazon-if-you-really-want-to-succeed/)
 - [swamplandia controversy](https://books.allwomenstalk.com/essentials-for-your-summer-reading-list/)
+- [book lover pillow](https://books.allwomenstalk.com/dazzling-decorations-for-book-lovers-to-buy/)
+- [what is fan stories website](https://books.allwomenstalk.com/websites-thatll-teach-you-how-to-write-fan-fiction/)
+- [scandals of hollywood stars](https://books.allwomenstalk.com/hollywood-scandals-books-that-dish-the-dirt/)
+- [from the notebooks of a middle school princess boo...](https://books.allwomenstalk.com/these-books-will-remind-you-of-your-younger-years/)
+- [tell me what book to read](https://books.allwomenstalk.com/websites-thatll-tell-you-what-book-to-read-next/)
+- [books like fairy tale stephen king](https://books.allwomenstalk.com/love-stephen-king-read-these-similar-novels/)
 - [8 Tips to Change Your Life ...](https://lifestyle.allwomenstalk.com/tips-to-change-your-life/)
 - [31 Ways to Change Your Life for the Better ...](https://allwomenstalk.com/ways-to-change-your-life-for-the-better/)
 

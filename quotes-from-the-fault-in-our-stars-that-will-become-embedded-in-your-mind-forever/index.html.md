@@ -56,16 +56,16 @@ _The Fault in Our Stars_ continues to touch readers around the globe with its hu
 
 ## Related Posts
 
-- [what others think of you quotes?](https://inspiration.allwomenstalk.com/inspiring-quotes-from-eleanor-roosevelt/)
+- [quotes to lift your spirits](https://inspiration.allwomenstalk.com/quotes-from-friends-that-will-lift-your-spirits/)
 - [in every disaster there is an opportunity](https://inspiration.allwomenstalk.com/motivational-quotes-from-john-d-rockefeller/)
 - [socrates quotes on youth](https://inspiration.allwomenstalk.com/wise-words-from-socrates-that-ring-true-even-today/)
-- [what is thomas jefferson's famous quote](https://inspiration.allwomenstalk.com/quotes-from-thomas-jefferson-that-we-can-still-learn-from/)
+- [parks and rec pick up lines](https://funny.allwomenstalk.com/hilarious-leslie-knope-quotes-thatll-make-you-love-her/)
 - [princess diana quotes kindness](https://inspiration.allwomenstalk.com/inspiring-and-uplifting-quotes-by-princess-diana/)
 - [zelda love quotes](https://books.allwomenstalk.com/beautiful-quotes-from-zelda-fitzgeralds-writings/)
-- [riche le stylo shadow garnet](https://inspiration.allwomenstalk.com/motivational-quotes-on-success-that-will-make-your-day/)
-- [quotes to lift your spirits](https://inspiration.allwomenstalk.com/quotes-from-friends-that-will-lift-your-spirits/)
+- [what others think of you quotes?](https://inspiration.allwomenstalk.com/inspiring-quotes-from-eleanor-roosevelt/)
+- [what is thomas jefferson's famous quote](https://inspiration.allwomenstalk.com/quotes-from-thomas-jefferson-that-we-can-still-learn-from/)
 - [motivational quote for tough times](https://inspiration.allwomenstalk.com/inspiring-quotes-that-will-help-you-get-through-tough-times/)
-- [parks and rec pick up lines](https://funny.allwomenstalk.com/hilarious-leslie-knope-quotes-thatll-make-you-love-her/)
+- [riche le stylo shadow garnet](https://inspiration.allwomenstalk.com/motivational-quotes-on-success-that-will-make-your-day/)
 - [5 Cool Quotes from Twilight ...](https://twilight.allwomenstalk.com/5-cool-quotes-from-twilight/)
 - [5 Good Twilight Quotes ...](https://twilight.allwomenstalk.com/5-good-twilight-quotes/)
 

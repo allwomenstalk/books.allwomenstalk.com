@@ -56,16 +56,16 @@ The list of heartfelt quotes from this phenomenal story could go on forever. Wha
 
 ## Related Posts
 
-- [olaf quotes from frozen](https://funny.allwomenstalk.com/frozen-quotes-to-use-in-your-everyday-life/)
-- [quote from adele](https://inspiration.allwomenstalk.com/adele-quotes-you-should-pay-attention-to/)
-- [coco chanel - quotes, fashion & facts](https://inspiration.allwomenstalk.com/fabulous-quotes-from-coco-chanel/)
-- [great gatsby quotes about gatsby](https://inspiration.allwomenstalk.com/touching-quotes-from-the-great-gatsby/)
-- [divergent tris quotes](https://inspiration.allwomenstalk.com/moving-quotes-from-divergent/)
-- [jessica day character traits](https://funny.allwomenstalk.com/most-relatable-jessica-day-quotes-that-prove-youre-just-like-her/)
 - [the best thing one can do when it's raining is to ...](https://inspiration.allwomenstalk.com/enlightening-quotes-about-acceptance/)
+- [olaf quotes from frozen](https://funny.allwomenstalk.com/frozen-quotes-to-use-in-your-everyday-life/)
+- [divergent tris quotes](https://inspiration.allwomenstalk.com/moving-quotes-from-divergent/)
 - [the boy done good](https://funny.allwomenstalk.com/frequently-misquoted-sayings-youll-love-to-read/)
-- [jane austen quote](https://books.allwomenstalk.com/expressive-quotes-from-jane-austen/)
 - [i fell in love slowly and then all at once](https://inspiration.allwomenstalk.com/inspiring-quotes-from-john-green-that-youll-love/)
+- [quote from adele](https://inspiration.allwomenstalk.com/adele-quotes-you-should-pay-attention-to/)
+- [jane austen quote](https://books.allwomenstalk.com/expressive-quotes-from-jane-austen/)
+- [coco chanel - quotes, fashion & facts](https://inspiration.allwomenstalk.com/fabulous-quotes-from-coco-chanel/)
+- [jessica day character traits](https://funny.allwomenstalk.com/most-relatable-jessica-day-quotes-that-prove-youre-just-like-her/)
+- [great gatsby quotes about gatsby](https://inspiration.allwomenstalk.com/touching-quotes-from-the-great-gatsby/)
 - [7 Interesting Quotes ...](https://allwomenstalk.com/interesting-quotes/)
 - [7 TV Quotes about Friendship ...](https://movies.allwomenstalk.com/tv-quotes-about-friendship/)
 

@@ -44,16 +44,16 @@ The Fault in Our Stars is a one of a kind book that will leave you feeling a ton
 
 ## Related Posts
 
+- [chloe moretz smoking](https://celebs.allwomenstalk.com/fantastic-reasons-to-love-chloe-moretz/)
+- [phoebe tonkin skincare](https://celebs.allwomenstalk.com/awesome-reasons-to-love-phoebe-tonkin/)
 - [listen to us the duo no matter where you are](https://music.allwomenstalk.com/fantastic-reasons-to-listen-to-us-the-duo/)
-- [why are vampires popular](https://movies.allwomenstalk.com/reasons-why-we-love-vampires/)
+- [jake johnson workout](https://celebs.allwomenstalk.com/awesome-reasons-to-love-jake-johnson/)
 - [is dolly parton a nice person](https://celebs.allwomenstalk.com/surprising-reasons-to-admire-dolly-parton/)
 - [alexz](https://celebs.allwomenstalk.com/cool-reasons-to-love-alexz-johnson/)
-- [i want to become a mermaid](https://funny.allwomenstalk.com/reasons-why-being-a-mermaid-would-be-awesome/)
-- [chloe moretz smoking](https://celebs.allwomenstalk.com/fantastic-reasons-to-love-chloe-moretz/)
-- [jake johnson workout](https://celebs.allwomenstalk.com/awesome-reasons-to-love-jake-johnson/)
 - [where to watch riot](https://movies.allwomenstalk.com/awesome-reasons-to-watch-riot-on-fox/)
-- [phoebe tonkin skincare](https://celebs.allwomenstalk.com/awesome-reasons-to-love-phoebe-tonkin/)
+- [why are vampires popular](https://movies.allwomenstalk.com/reasons-why-we-love-vampires/)
 - [agents of shield first episode](https://movies.allwomenstalk.com/reasons-why-marvel-agents-of-shield-is-the-greatest-show/)
+- [i want to become a mermaid](https://funny.allwomenstalk.com/reasons-why-being-a-mermaid-would-be-awesome/)
 - [5 Reasons to Read Twilight ...](https://twilight.allwomenstalk.com/5-reasons-to-read-twilight/)
 - [5 Reasons You Should Read Breaking Dawn ...](https://twilight.allwomenstalk.com/5-reasons-you-should-read-breaking-dawn/)
 

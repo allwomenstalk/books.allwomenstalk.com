@@ -58,16 +58,16 @@ It's amazing how much can be said in only six words. What's the best 6-word stor
 
 ## Related Posts
 
-- [crazy things parents text](https://funny.allwomenstalk.com/embarrassing-things-our-parents-say-over-text/)
-- [apocalypse jokes](https://funny.allwomenstalk.com/dad-jokes-that-will-actually-make-you-laugh/)
-- [use that word lightly](https://lifestyle.allwomenstalk.com/words-you-should-never-use-lightly/)
 - [funny things to say in class](https://funny.allwomenstalk.com/funny-excuses-for-skipping-class/)
-- [sherlock holmes catch phrases](https://books.allwomenstalk.com/words-to-steal-from-sherlock-holmes/)
-- [united kingdom accent](https://lifestyle.allwomenstalk.com/how-to-fake-a-british-accent/)
-- [what do drunk texts look like](https://funny.allwomenstalk.com/hysterical-drunk-text-fails/)
-- [aussie pick up lines](https://lifestyle.allwomenstalk.com/australian-slang-terms-you-havent-heard/)
 - [hate doesnt know own name](https://lifestyle.allwomenstalk.com/things-you-can-do-if-you-hate-your-name/)
+- [use that word lightly](https://lifestyle.allwomenstalk.com/words-you-should-never-use-lightly/)
+- [sherlock holmes catch phrases](https://books.allwomenstalk.com/words-to-steal-from-sherlock-holmes/)
+- [crazy things parents text](https://funny.allwomenstalk.com/embarrassing-things-our-parents-say-over-text/)
+- [aussie pick up lines](https://lifestyle.allwomenstalk.com/australian-slang-terms-you-havent-heard/)
+- [united kingdom accent](https://lifestyle.allwomenstalk.com/how-to-fake-a-british-accent/)
+- [apocalypse jokes](https://funny.allwomenstalk.com/dad-jokes-that-will-actually-make-you-laugh/)
 - [brown food names](https://food.allwomenstalk.com/food-names-youve-been-saying-wrong/)
+- [what do drunk texts look like](https://funny.allwomenstalk.com/hysterical-drunk-text-fails/)
 - [5 Horror Stories ...](https://twilight.allwomenstalk.com/5-horror-stories/)
 - [7 Ghost Stories Supposedly Proven ...](https://paranormal.allwomenstalk.com/ghost-stories-supposedly-proven/)
 

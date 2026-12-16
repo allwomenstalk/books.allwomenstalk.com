@@ -150,16 +150,16 @@ BuzzFeed may collect a share of sales from the links on this page.
 
 ## Related Posts
 
-- [books becoming movies](https://movies.allwomenstalk.com/books-becoming-movies-in/)
-- [no less than the trees and the stars](https://books.allwomenstalk.com/desiderata-by-max-ehrmann/)
-- [pitfalls of self publishing](https://books.allwomenstalk.com/common-pitfalls-of-self-publishing/)
+- [top 10 life changing books](https://books.allwomenstalk.com/books-that-will-change-your-life/)
 - [read everything](https://books.allwomenstalk.com/benefits-of-reading/)
+- [outlander like books](https://books.allwomenstalk.com/books-to-read-if-you-love-the-outlander-series/)
 - [what to read after the hunger games](https://books.allwomenstalk.com/book-series-to-read-if-you-love-the-hunger-games/)
+- [books becoming movies](https://movies.allwomenstalk.com/books-becoming-movies-in/)
+- [pitfalls of self publishing](https://books.allwomenstalk.com/common-pitfalls-of-self-publishing/)
+- [leil lowndes goodreads](https://books.allwomenstalk.com/books-to-improve-your-relationships/)
+- [no less than the trees and the stars](https://books.allwomenstalk.com/desiderata-by-max-ehrmann/)
 - [spooky books](https://books.allwomenstalk.com/spooky-books-perfect-for-halloween/)
 - [literary classics for adults](https://books.allwomenstalk.com/classic-high-school-novels-you-should-read-again-as-an-adult/)
-- [leil lowndes goodreads](https://books.allwomenstalk.com/books-to-improve-your-relationships/)
-- [outlander like books](https://books.allwomenstalk.com/books-to-read-if-you-love-the-outlander-series/)
-- [top 10 life changing books](https://books.allwomenstalk.com/books-that-will-change-your-life/)
 - [8 Great Book Series for Tweens ...](https://allwomenstalk.com/8-great-book-series-for-tweens/)
 - [13 Book Series to Read if You Loved the Hunger Gam...](https://movies.allwomenstalk.com/book-series-to-read-if-you-loved-the-hunger-games/)
 

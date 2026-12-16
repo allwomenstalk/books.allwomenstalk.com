@@ -42,16 +42,16 @@ Buy here: [amazon.com](https://www.amazon.com?ref=allwomenstalk.com)
 
 ## Related Posts
 
-- [Weekend Reads](https://allwomenstalk.com/weekend-reads-product-girl/)
 - [e-books vs paper books](https://books.allwomenstalk.com/paper-books-vs-e-books/)
-- [harry potter therapy](https://books.allwomenstalk.com/why-reading-the-harry-potter-books-is-like-therapy/)
 - [Charleston Police Officer Writes Book on Dating .....](https://allwomenstalk.com/charleston-police-officer-writes-book-on-dating/)
+- [get caught reading](https://allwomenstalk.com/get-caught-reading/)
+- [Weekend Reads](https://allwomenstalk.com/weekend-reads-product-girl/)
+- [books to become movies](https://books.allwomenstalk.com/books-becoming-movies-in-2019/)
+- [harry potter therapy](https://books.allwomenstalk.com/why-reading-the-harry-potter-books-is-like-therapy/)
 - [book that changed the world](https://books.allwomenstalk.com/books-that-changed-the-world-2/)
 - [classic literature that everyone should read](https://books.allwomenstalk.com/classic-great-literature-works-every-student-should-read/)
-- [books to become movies](https://books.allwomenstalk.com/books-becoming-movies-in-2019/)
-- [best books on online dating](https://love.allwomenstalk.com/love-at-few-clicks-books-about-online-dating/)
-- [get caught reading](https://allwomenstalk.com/get-caught-reading/)
 - [Don't Shop without This Book!](https://allwomenstalk.com/dont-shop-without-this-book/)
+- [best books on online dating](https://love.allwomenstalk.com/love-at-few-clicks-books-about-online-dating/)
 - [7 Tips in Life That Lead to Happiness ...](https://allwomenstalk.com/7-tips-in-life-that-lead-to-happiness/)
 - [5 Things to Make You Happy ...](https://allwomenstalk.com/5-things-to-make-you-happy/)
 

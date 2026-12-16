@@ -80,16 +80,16 @@ Buy here: amazon.com_
 
 ## Related Posts
 
-- [Weekend Reads](https://allwomenstalk.com/weekend-reads-product-girl/)
-- [e-books vs paper books](https://books.allwomenstalk.com/paper-books-vs-e-books/)
-- [books to become movies](https://books.allwomenstalk.com/books-becoming-movies-in-2019/)
-- [classic literature that everyone should read](https://books.allwomenstalk.com/classic-great-literature-works-every-student-should-read/)
-- [get caught reading](https://allwomenstalk.com/get-caught-reading/)
-- [best books on online dating](https://love.allwomenstalk.com/love-at-few-clicks-books-about-online-dating/)
 - [harry potter therapy](https://books.allwomenstalk.com/why-reading-the-harry-potter-books-is-like-therapy/)
+- [books to become movies](https://books.allwomenstalk.com/books-becoming-movies-in-2019/)
 - [book that changed the world](https://books.allwomenstalk.com/books-that-changed-the-world-2/)
 - [romance novel aesthetic](https://books.allwomenstalk.com/romance-novels-for-when-you-want-a-steamy-read/)
 - [books to be happier](https://books.allwomenstalk.com/read-these-books-if-you-want-a-happier-life/)
+- [classic literature that everyone should read](https://books.allwomenstalk.com/classic-great-literature-works-every-student-should-read/)
+- [e-books vs paper books](https://books.allwomenstalk.com/paper-books-vs-e-books/)
+- [get caught reading](https://allwomenstalk.com/get-caught-reading/)
+- [best books on online dating](https://love.allwomenstalk.com/love-at-few-clicks-books-about-online-dating/)
+- [Weekend Reads](https://allwomenstalk.com/weekend-reads-product-girl/)
 - [7 of My Favorite Jane Austen Movies ...](https://lifestyle.allwomenstalk.com/of-my-favorite-jane-austen-movies/)
 - [7 Must Read Books for Teen Girls ...](https://allwomenstalk.com/7-must-read-books-for-teen-girls/)
 
