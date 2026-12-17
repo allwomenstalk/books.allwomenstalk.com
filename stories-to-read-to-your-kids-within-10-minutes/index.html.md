@@ -3,7 +3,7 @@ title: "7 Stories to Read to Your Kids within 10 Minutes ..."
 description: "Where the Wild Things Are; The Giving Tree; The Very Hungry Caterpillar; Once upon a Potty; Good Night Moon"
 url: "https://books.allwomenstalk.com/stories-to-read-to-your-kids-within-10-minutes/"
 category: "books"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Stories to Read to Your Kids within 10 Minutes ...
@@ -64,16 +64,16 @@ What do you think of these books? Any more children book suggestions that I can 
 
 ## Related Posts
 
-- [shopping](https://parenting.allwomenstalk.com/of-the-best-tips-for-shopping-with-children/)
-- [how much should i charge my son for rent](https://parenting.allwomenstalk.com/tips-to-help-you-decide-how-much-rent-to-charge-your-kids/)
-- [dr suess decorations](https://parenting.allwomenstalk.com/totally-great-dr-seuss-things-to-share-with-your-kids/)
-- [open house survey questions](https://parenting.allwomenstalk.com/questions-to-ask-your-childs-teacher-at-open-house/)
-- [how to become a young author](https://books.allwomenstalk.com/ways-to-encourage-a-young-writer/)
+- [kid cudio](https://parenting.allwomenstalk.com/ways-to-deal-with-your-kids-tantrums/)
 - [childhood stuff](https://lifestyle.allwomenstalk.com/childhood-mementos-you-should-keep/)
+- [how to become a young author](https://books.allwomenstalk.com/ways-to-encourage-a-young-writer/)
+- [potty training books](https://parenting.allwomenstalk.com/great-potty-training-books-your-child-will-enjoy/)
 - [schools for troubled teens near me](https://parenting.allwomenstalk.com/tips-for-when-you-feel-your-child-doesnt-need-you-any-more/)
 - [why do we need to listen to our parents](https://teen.allwomenstalk.com/reasons-to-listen-to-your-parents/)
-- [kid cudio](https://parenting.allwomenstalk.com/ways-to-deal-with-your-kids-tantrums/)
-- [potty training books](https://parenting.allwomenstalk.com/great-potty-training-books-your-child-will-enjoy/)
+- [shopping](https://parenting.allwomenstalk.com/of-the-best-tips-for-shopping-with-children/)
+- [dr suess decorations](https://parenting.allwomenstalk.com/totally-great-dr-seuss-things-to-share-with-your-kids/)
+- [how much should i charge my son for rent](https://parenting.allwomenstalk.com/tips-to-help-you-decide-how-much-rent-to-charge-your-kids/)
+- [open house survey questions](https://parenting.allwomenstalk.com/questions-to-ask-your-childs-teacher-at-open-house/)
 - [7 Books for Your Child's Collection ...](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
 - [7 Games to Keep Your Children Active ...](https://allwomenstalk.com/7-games-to-keep-your-children-active/)
 

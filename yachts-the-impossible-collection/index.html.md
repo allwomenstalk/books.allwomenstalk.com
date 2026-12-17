@@ -3,7 +3,7 @@ title: "Inside the World of \"Yachts: The Impossible Collection\" by Assouline..
 description: "The Majesty of Yachts; A Sailor's Dream; The Ocean's Timeless Call"
 url: "https://books.allwomenstalk.com/yachts-the-impossible-collection/"
 category: "books"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Inside the World of "Yachts: The Impossible Collection" by Assouline...

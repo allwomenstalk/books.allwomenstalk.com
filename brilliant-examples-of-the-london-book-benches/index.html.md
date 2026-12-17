@@ -3,7 +3,7 @@ title: "9 Brilliant Examples of the London Book Benches ..."
 description: "How to Train Your Dragon; James Bond; Dr Seuss; War Horse; Shakespeare in London"
 url: "https://books.allwomenstalk.com/brilliant-examples-of-the-london-book-benches/"
 category: "books"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 9 Brilliant Examples of the London Book Benches ...
@@ -66,15 +66,15 @@ The benches include children’s authors, adult writers, diarists, humorists, al
 
 ## Related Posts
 
-- [thailand color festival](https://travel.allwomenstalk.com/thai-festivals-full-of-color-and-spectacle/)
 - [lonely planet saudi arabia](https://travel.allwomenstalk.com/special-places-to-visit-in-saudi-arabia/)
-- [model billage](https://travel.allwomenstalk.com/model-villages-in-the-uk-for-a-fun-day-out/)
 - [things to do in baku azerbaijan](https://travel.allwomenstalk.com/things-to-do-in-baku-azerbaijan/)
-- [pretty college](https://teen.allwomenstalk.com/most-gorgeous-college-campuses/)
 - [juices ghost town](https://travel.allwomenstalk.com/colorful-towns-that-will-get-your-wanderlust-juices-flowing/)
-- [carlsbad flower market](https://travel.allwomenstalk.com/best-blooming-flower-markets-around-the-world/)
-- [desert cities in the us](https://travel.allwomenstalk.com/deliciously-interesting-desert-towns-in-the-usa/)
 - [most popular fair food](https://food.allwomenstalk.com/wild-and-crazy-state-fair-foods-youve-got-to-see-to-believe/)
+- [desert cities in the us](https://travel.allwomenstalk.com/deliciously-interesting-desert-towns-in-the-usa/)
+- [carlsbad flower market](https://travel.allwomenstalk.com/best-blooming-flower-markets-around-the-world/)
+- [model billage](https://travel.allwomenstalk.com/model-villages-in-the-uk-for-a-fun-day-out/)
+- [pretty college](https://teen.allwomenstalk.com/most-gorgeous-college-campuses/)
+- [thailand color festival](https://travel.allwomenstalk.com/thai-festivals-full-of-color-and-spectacle/)
 - [best farmers market seattle](https://food.allwomenstalk.com/of-the-best-farmers-markets-in-the-us/)
 - [10 Famous British Pubs ...](https://travel.allwomenstalk.com/10-famous-british-pubs/)
 - [10 Free Entry Attractions in London ...](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)

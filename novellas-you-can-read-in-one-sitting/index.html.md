@@ -3,7 +3,7 @@ title: "7 Novellas You Can (and Should ) Read in One Sitting for Girls Who Don't
 description: "The Old Man and the Sea by Ernest Hemingway; The Awakening by Kate Chopin; The Call of Cthulhu by H.P. Lovecraft; The Pearl by John Steinbeck"
 url: "https://books.allwomenstalk.com/novellas-you-can-read-in-one-sitting/"
 category: "books"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Novellas You Can \(and Should \) Read in One Sitting for Girls Who Don't Want Long Stories ...
@@ -70,16 +70,16 @@ Novellas can be just as thrilling as novels. The only difference is they take le
 
 ## Related Posts
 
-- [book jacquemus](https://books.allwomenstalk.com/must-start-book-series-for-college-students/)
-- [oscar hijuelos quotes](https://books.allwomenstalk.com/books-to-cozy-up-on-the-couch-with-this-fall/)
-- [curled up dog tattoo](https://books.allwomenstalk.com/books-youll-want-to-curl-up-in-bed-with/)
-- [classic fairy tale books for adults](https://books.allwomenstalk.com/fairy-tale-books-for-adults/)
-- [books on getting women](https://books.allwomenstalk.com/books-youre-bound-to-get-lost-in/)
-- [best vampire romance](https://books.allwomenstalk.com/the-best-vampire-books-to-sink-your-teeth-into/)
 - [memoirs of musicians](https://books.allwomenstalk.com/music-memoirs-to-put-on-your-reading-list/)
+- [oscar hijuelos quotes](https://books.allwomenstalk.com/books-to-cozy-up-on-the-couch-with-this-fall/)
+- [best vampire romance](https://books.allwomenstalk.com/the-best-vampire-books-to-sink-your-teeth-into/)
+- [book jacquemus](https://books.allwomenstalk.com/must-start-book-series-for-college-students/)
+- [books for slytherins](https://books.allwomenstalk.com/books-that-slytherins-will-love/)
+- [classic fairy tale books for adults](https://books.allwomenstalk.com/fairy-tale-books-for-adults/)
+- [curled up dog tattoo](https://books.allwomenstalk.com/books-youll-want-to-curl-up-in-bed-with/)
+- [books on getting women](https://books.allwomenstalk.com/books-youre-bound-to-get-lost-in/)
 - [artie bucco recipes](https://food.allwomenstalk.com/cookbooks-inspired-by-pop-culture/)
 - [If Books Were Social Media, These Would Be the Tit...](https://books.allwomenstalk.com/if-books-were-social-media-these-would-be-the-titles/)
-- [books for slytherins](https://books.allwomenstalk.com/books-that-slytherins-will-love/)
 - [7 Must Read Books for Teen Girls ...](https://allwomenstalk.com/7-must-read-books-for-teen-girls/)
 - [7 Must Read Chick-Lit Novels ...](https://allwomenstalk.com/7-must-read-chick-lit-novels/)
 

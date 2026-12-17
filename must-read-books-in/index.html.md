@@ -3,7 +3,7 @@ title: "8 Must Read Books for 2018 ..."
 description: "Beauty Sick: How the Cultural Obsession with Appearance Hurts Girls and Women by Renee Engeln; Feast: True Love in and out of the Kitchen by Hannah Howard"
 url: "https://books.allwomenstalk.com/must-read-books-in/"
 category: "books"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 8 Must Read Books for 2018 ...
@@ -66,14 +66,14 @@ Buy at: _amazon.com_
 
 ## Related Posts
 
-- [books about starting college](https://books.allwomenstalk.com/books-every-college-student-should-read/)
-- [best health books](https://books.allwomenstalk.com/best-health-and-wellness-books/)
-- [womens wellness books](https://books.allwomenstalk.com/wellness-books-every-woman-should-read/)
-- [instagram book club](https://books.allwomenstalk.com/find-your-next-read-from-suggestions-in-these-instagram-book-clubs/)
 - [best libraries in world](https://books.allwomenstalk.com/best-libraries-in-the-world/)
+- [womens wellness books](https://books.allwomenstalk.com/wellness-books-every-woman-should-read/)
 - [jane austen similar books](https://books.allwomenstalk.com/books-to-read-if-you-love-jane-austen/)
 - [immersion manga](https://books.allwomenstalk.com/manga-titles-for-a-beginners-immersion-into-the-genre/)
+- [best health books](https://books.allwomenstalk.com/best-health-and-wellness-books/)
 - [the best place to read](https://books.allwomenstalk.com/the-best-places-to-read/)
+- [instagram book club](https://books.allwomenstalk.com/find-your-next-read-from-suggestions-in-these-instagram-book-clubs/)
+- [books about starting college](https://books.allwomenstalk.com/books-every-college-student-should-read/)
 - [popular romance novel authors](https://books.allwomenstalk.com/romance-authors-you-should-read/)
 - [books hard to put down](https://books.allwomenstalk.com/books-youll-find-hard-to-put-down/)
 - [7 Massive Books for Holiday Reading ...](https://lifestyle.allwomenstalk.com/massive-books-for-holiday-reading/)

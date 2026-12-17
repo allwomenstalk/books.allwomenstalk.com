@@ -3,7 +3,7 @@ title: "10 Captivating Non-fiction Books to Read This Summer ..."
 description: "Spinster: Making a Life of One’s Own by Kate Bolick; Shrill: Notes from a Loud Woman by Lindy West"
 url: "https://books.allwomenstalk.com/ultimate-non-fiction-books-to-read-before-summer-is-out/"
 category: "books"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 10 Captivating Non\-fiction Books to Read This Summer ...
@@ -92,15 +92,15 @@ What are you reading this summer? Let us know in the comments!
 
 ## Related Posts
 
-- [books that girls like](https://books.allwomenstalk.com/books-that-will-change-your-life-for-girls-who-love-to-read/)
-- [Books to Get You in the Mood for Fall ...](https://books.allwomenstalk.com/books-to-get-you-in-the-mood-for-fall/)
-- [Take a Tour of America through the Eyes of a Book ...](https://books.allwomenstalk.com/take-a-tour-of-america-through-the-eyes-of-a-book-for-all-the-literary-lovers-out-there/)
 - [20 Best Books from 2017 You Won't Be Able to Put d...](https://books.allwomenstalk.com/best-books-of-2017/)
 - [uplifting books for women](https://books.allwomenstalk.com/uplifting-books-for-women-who-need-to-turbo-charge-their-mood/)
+- [6 Books about Personal Growth to Read 🤓 in 2018 f...](https://books.allwomenstalk.com/books-about-personal-growth/)
+- [Take a Tour of America through the Eyes of a Book ...](https://books.allwomenstalk.com/take-a-tour-of-america-through-the-eyes-of-a-book-for-all-the-literary-lovers-out-there/)
+- [Books to Get You in the Mood for Fall ...](https://books.allwomenstalk.com/books-to-get-you-in-the-mood-for-fall/)
 - [7 Awesome New Books to Read This Month ...](https://books.allwomenstalk.com/new-books-to-read-this-month/)
 - [first line of great gatsby](https://books.allwomenstalk.com/opening-lines-that-hook-you-right-in-to-read-the-whole-book/)
+- [books that girls like](https://books.allwomenstalk.com/books-that-will-change-your-life-for-girls-who-love-to-read/)
 - [Riveting 🤗 Psychological Novels for Girls Who Lov...](https://books.allwomenstalk.com/riveting-psychological-novels-for-girls-who-love-a-good-book/)
-- [6 Books about Personal Growth to Read 🤓 in 2018 f...](https://books.allwomenstalk.com/books-about-personal-growth/)
 - [loreal paris riche stylo smoky azure](https://books.allwomenstalk.com/beauty-through-the-mist-by-cristen-rogers/)
 - [9 Non-Fiction Books to Read This Summer ...](https://allwomenstalk.com/9-non-fiction-books-to-read-this-summer/)
 - [Top 10 Books You Should Read This Summer ...](https://allwomenstalk.com/top-10-books-you-should-read-this-summer/)
