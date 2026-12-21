@@ -3,7 +3,7 @@ title: "Just J/K: Hogwarts is Back on Our Radar and Here's the Magical 411 ..."
 description: "These Are Ebooks, Not Book-books; They're Part of Pottermore Presents; First up, There's “Hogwarts: an Incomplete and Unreliable Guide”"
 url: "https://books.allwomenstalk.com/just-jk-hogwarts-is-back-on-our-radar-and-heres-the-magical/"
 category: "books"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Just J/K: Hogwarts is Back on Our Radar and Here's the Magical 411 ...
@@ -56,16 +56,16 @@ And on a truly serious note, if you love the HP universe 🌌 and still want to 
 
 ## Related Posts
 
-- [duplass brothers](https://celebs.allwomenstalk.com/the-time-i-met-the-duplass-brothers/)
-- [jack nicholson's birthday](https://celebs.allwomenstalk.com/lets-celebrate-jack-nicholsons-80th-birthday/)
-- [riche stylo eye enchanted](https://lifestyle.allwomenstalk.com/real-life-enchanted-roses-just-like-beauty-and-the-beast/)
-- [why did he ghost me](https://love.allwomenstalk.com/what-happens-when-mr-ghost-is-back/)
-- [shelly knotek movie where to watch](https://lifestyle.allwomenstalk.com/podcasts-about-true-crimes/)
-- [calculus videos](https://lifestyle.allwomenstalk.com/videos-in-which-a-hot-guy-completely-covers-your-calculus-i-save-it-now/)
-- [lowkey fangirling](https://celebs.allwomenstalk.com/the-stages-of-being-a-fangirl-only-hard-core-fans-can-relate-to/)
 - [provocative stories](https://books.allwomenstalk.com/a-short-story-provocative-part-one/)
 - [best short series](https://movies.allwomenstalk.com/mini-series-to-binge-watch/)
+- [jack nicholson's birthday](https://celebs.allwomenstalk.com/lets-celebrate-jack-nicholsons-80th-birthday/)
+- [duplass brothers](https://celebs.allwomenstalk.com/the-time-i-met-the-duplass-brothers/)
+- [calculus videos](https://lifestyle.allwomenstalk.com/videos-in-which-a-hot-guy-completely-covers-your-calculus-i-save-it-now/)
+- [why did he ghost me](https://love.allwomenstalk.com/what-happens-when-mr-ghost-is-back/)
 - [on screen kisses](https://movies.allwomenstalk.com/epic-on-screen-kisses-to-hit-you-in-the-feels/)
+- [riche stylo eye enchanted](https://lifestyle.allwomenstalk.com/real-life-enchanted-roses-just-like-beauty-and-the-beast/)
+- [shelly knotek movie where to watch](https://lifestyle.allwomenstalk.com/podcasts-about-true-crimes/)
+- [lowkey fangirling](https://celebs.allwomenstalk.com/the-stages-of-being-a-fangirl-only-hard-core-fans-can-relate-to/)
 - [Harry Potter to Cast a Spell in Southern Californi...](https://travel.allwomenstalk.com/could-it-be-magic-harry-potter-to-cast-a-spell-in-southern-california/)
 - [REELZCHANNEL Viewers Head to the Polls -- for Harr...](https://movies.allwomenstalk.com/reelzchannel-viewers-head-to-the-polls-for-harry-potter-movies/)
 
