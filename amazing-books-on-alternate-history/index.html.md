@@ -1,12 +1,12 @@
 ---
-title: "What Could Have Been: Amazing Books on Alternate History ..."
-description: "11/22/63 (Stephen King); The Alteration (Kingsley Amis); SS-GB (Len Deighton); The New Dinosaurs: an Alternative Evolution (Dougal Dixon)"
+title: "What Could Have Been: Amazing Books on Alternate History"
+description: "Books on alternate history are always popular because we are fascinated with what might have been."
 url: "https://books.allwomenstalk.com/amazing-books-on-alternate-history/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# What Could Have Been: Amazing Books on Alternate History ...
+# What Could Have Been: Amazing Books on Alternate History
 
 Books on alternate history are always popular because we are fascinated with what might have been. We love to speculate about what would have happened if Hitler's parents hadn't met, if JFK had survived, or if the Berlin Wall hadn't fallen. Great events in history always trace their roots back long into the past, and one small change along the way could have created a major difference. So try these books on alternate history for a taste of what might have been …
 
@@ -70,18 +70,18 @@ It's impossible to say whether any of these scenarios would have happened as des
 
 ## Related Posts
 
-- [tudors](https://books.allwomenstalk.com/amazing-books-about-the-tudors/)
 - [neil gaiman books](https://books.allwomenstalk.com/read-these-books-by-neil-gaiman-to-widen-your-imagination/)
-- [the unabridged journals of sylvia plath](https://books.allwomenstalk.com/reasons-to-read-sylvia-plath/)
-- [nightstand books](https://books.allwomenstalk.com/books-you-need-on-your-nightstand-in/)
-- [literary infographics](https://books.allwomenstalk.com/best-infographics-for-all-you-writers-out-there/)
-- [2015 books](https://books.allwomenstalk.com/books-to-put-on-your-reading-list-in/)
-- [novel dpz](https://books.allwomenstalk.com/reasons-why-youre-never-too-old-for-young-adult-fiction/)
 - [films made into books](https://books.allwomenstalk.com/famous-books-that-have-proven-impossible-to-film/)
-- [best influential books](https://books.allwomenstalk.com/influential-business-books-you-should-read-to-be-successful/)
 - [dr seuss bedtime stories](https://books.allwomenstalk.com/unforgettable-kids-books-for-bedtime-reading/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [8 Books That Changed the World ...](https://lifestyle.allwomenstalk.com/books-that-changed-the-world/)
+- [best influential books](https://books.allwomenstalk.com/influential-business-books-you-should-read-to-be-successful/)
+- [literary infographics](https://books.allwomenstalk.com/best-infographics-for-all-you-writers-out-there/)
+- [the unabridged journals of sylvia plath](https://books.allwomenstalk.com/reasons-to-read-sylvia-plath/)
+- [2015 books](https://books.allwomenstalk.com/books-to-put-on-your-reading-list-in/)
+- [tudors](https://books.allwomenstalk.com/amazing-books-about-the-tudors/)
+- [novel dpz](https://books.allwomenstalk.com/reasons-why-youre-never-too-old-for-young-adult-fiction/)
+- [nightstand books](https://books.allwomenstalk.com/books-you-need-on-your-nightstand-in/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [8 Books That Changed the World](https://lifestyle.allwomenstalk.com/books-that-changed-the-world/)
 
 ## Site Information
 

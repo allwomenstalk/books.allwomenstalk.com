@@ -1,12 +1,12 @@
 ---
-title: "7 Books to Put on Your 2014 Summer Reading List ..."
-description: "“the Fault in Our Stars”; “the Longest Ride”; “the Book Thief”; “Eleanor & Park”; “Nantucket Sisters”"
+title: "7 Books to Put on Your 2014 Summer Reading List"
+description: "Making your 2014 summer reading list is a lot of fun."
 url: "https://books.allwomenstalk.com/books-you-must-have-on-your-summer-reading-list/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-07-06"
 ---
 
-# 7 Books to Put on Your 2014 Summer Reading List ...
+# 7 Books to Put on Your 2014 Summer Reading List
 
 Making your 2014 summer reading list is a lot of fun. Everyone needs a stack of good books to read while they soak up some sun, whether on the beach or their own patio. Summer is a wonderful time to take time for reading. These are some books that you should consider putting on your 2014 summer reading list.
 
@@ -56,18 +56,18 @@ Books are something I have a passion for. I would love to know what’s on your 
 
 ## Related Posts
 
-- [7 Female Authors to Add to Your Reading List ...](https://books.allwomenstalk.com/female-authors-to-add-to-your-reading-list/)
+- [7 Books That Should Be Turned into Movies](https://books.allwomenstalk.com/books-that-should-be-turned-into-movies/)
+- [7 Top Book Releases for the Summer](https://books.allwomenstalk.com/top-book-releases-for-the-summer/)
 - [essential oils for writer's block](https://funny.allwomenstalk.com/story-prompts-to-use-when-you-have-writers-block/)
-- [8 Places to Score Free Books ...](https://books.allwomenstalk.com/places-to-score-free-books/)
-- [7 Colorful Picture Books for Toddlers ...](https://books.allwomenstalk.com/colorful-picture-books-for-toddlers/)
-- [7 Books That Should Be Turned into Movies ...](https://books.allwomenstalk.com/books-that-should-be-turned-into-movies/)
-- [7 of the Best Books of 2014 so Far ...](https://books.allwomenstalk.com/of-the-best-books-of-so-far/)
-- [7 Top Book Releases for the Summer ...](https://books.allwomenstalk.com/top-book-releases-for-the-summer/)
+- [7 of the Best Books of 2014 so Far](https://books.allwomenstalk.com/of-the-best-books-of-so-far/)
 - [best health books to read](https://books.allwomenstalk.com/health-books-you-just-have-to-read/)
-- [7 Amazing Memoirs I Need to Get My Hands on ...](https://books.allwomenstalk.com/amazing-memoirs-i-need-to-get-my-hands-on/)
-- [7 Books to Read if You Are Interested in a Plant B...](https://books.allwomenstalk.com/books-to-read-if-you-are-interested-in-a-plant-based-diet/)
-- [9 Non-Fiction Books to Read This Summer ...](https://allwomenstalk.com/9-non-fiction-books-to-read-this-summer/)
-- [Top 10 Books You Should Read This Summer ...](https://allwomenstalk.com/top-10-books-you-should-read-this-summer/)
+- [8 Places to Score Free Books](https://books.allwomenstalk.com/places-to-score-free-books/)
+- [7 Amazing Memoirs I Need to Get My Hands on](https://books.allwomenstalk.com/amazing-memoirs-i-need-to-get-my-hands-on/)
+- [7 Female Authors to Add to Your Reading List](https://books.allwomenstalk.com/female-authors-to-add-to-your-reading-list/)
+- [7 Books to Read if You Are Interested in a Plant Based Diet](https://books.allwomenstalk.com/books-to-read-if-you-are-interested-in-a-plant-based-diet/)
+- [7 Colorful Picture Books for Toddlers](https://books.allwomenstalk.com/colorful-picture-books-for-toddlers/)
+- [9 Non-Fiction Books to Read This Summer](https://allwomenstalk.com/9-non-fiction-books-to-read-this-summer/)
+- [Top 10 Books You Should Read This Summer](https://allwomenstalk.com/top-10-books-you-should-read-this-summer/)
 
 ## Site Information
 

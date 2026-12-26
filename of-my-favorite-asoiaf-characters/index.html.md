@@ -1,12 +1,12 @@
 ---
-title: "7 of My Favorite ASoIaF Characters ..."
-description: "Tyrion Lannister; Arya Stark; Sandor Clegane; Samwell Tarly; Cersei Lannister"
+title: "7 of My Favorite ASoIaF Characters"
+description: "ASoIaF Characters aren’t your typical epic fantasy material!"
 url: "https://books.allwomenstalk.com/of-my-favorite-asoiaf-characters/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 of My Favorite ASoIaF Characters ...
+# 7 of My Favorite ASoIaF Characters
 
 ASoIaF Characters aren’t your typical epic fantasy material! The good and the evil, the wicked and the gallant, handsome lords, beautiful ladies and monsters beyond count. Oh, but you’ll get your monsters and your gallantry, it’s the source of it that will come as a surprise! Every A Song of Ice and Fire character is nothing if not grey, real, timeless and oh-so-very, very mortal. Some, we hate with all of our hearts, others, we love more than any fictional character deserves and it’s these latter I’m going to share with you today. Do we have something in common, fellow readers? Well, let’s take a look! These are my favorite A Song of Ice and Fire characters…what are yours?
 
@@ -42,18 +42,18 @@ Your turn, my fellow Westerosi! Which ASoIaF character do you love the most and 
 
 ## Related Posts
 
-- [incredible abilities](https://health.allwomenstalk.com/people-with-amazing-abilities/)
-- [comedian with a weird laugh](https://celebs.allwomenstalk.com/hilarious-stand-up-comedians/)
-- [games from tv shows](https://lifestyle.allwomenstalk.com/board-games-on-tv-shows-that-should-be-real/)
-- [kingsley youtube](https://lifestyle.allwomenstalk.com/insanely-funny-youtube-channels-worth-subscribing-to/)
+- [funniest phobias](https://lifestyle.allwomenstalk.com/strange-yet-interesting-phobias/)
 - [stories](https://inspiration.allwomenstalk.com/amazing-angel-stories/)
+- [comedian with a weird laugh](https://celebs.allwomenstalk.com/hilarious-stand-up-comedians/)
+- [incredible abilities](https://health.allwomenstalk.com/people-with-amazing-abilities/)
+- [justin timberlake funny moments](https://celebs.allwomenstalk.com/funniest-justin-timberlake-moments/)
+- [kingsley youtube](https://lifestyle.allwomenstalk.com/insanely-funny-youtube-channels-worth-subscribing-to/)
 - [harmless crush](https://love.allwomenstalk.com/seemingly-innocent-but-dangerous-crushes-that-could-cause-trouble/)
 - [rugrats opposites attract](https://celebs.allwomenstalk.com/tv-bromances-that-show-the-meaning-of-friendship/)
 - [why was the great cancelled](https://lifestyle.allwomenstalk.com/great-tv-shows-that-were-cancelled-in-their-prime/)
-- [justin timberlake funny moments](https://celebs.allwomenstalk.com/funniest-justin-timberlake-moments/)
-- [funniest phobias](https://lifestyle.allwomenstalk.com/strange-yet-interesting-phobias/)
-- [7 Top Action Heros ...](https://movies.allwomenstalk.com/7-top-action-heros/)
-- [8 of My Favourite Movie Characters ...](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
+- [games from tv shows](https://lifestyle.allwomenstalk.com/board-games-on-tv-shows-that-should-be-real/)
+- [7 Top Action Heros](https://movies.allwomenstalk.com/7-top-action-heros/)
+- [8 of My Favourite Movie Characters](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
 
 ## Site Information
 

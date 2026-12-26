@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Books for Disordered Eating to Get Your Life Back on Track ..."
-description: "Unbearable Lightness; Made to Crave; The Mood Cure; The Diet Cure; Goodbye ED, Hello Me"
+title: "7 Amazing Books for Disordered Eating to Get Your Life Back on Track"
+description: "Three years ago when I embarked on a journey to recover from an eating disorder, I found myself drawn to reading many books for disordered eating."
 url: "https://books.allwomenstalk.com/amazing-books-for-disordered-eating/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 7 Amazing Books for Disordered Eating to Get Your Life Back on Track ...
+# 7 Amazing Books for Disordered Eating to Get Your Life Back on Track
 
 Three years ago when I embarked on a journey to recover from an eating disorder, I found myself drawn to reading many books for disordered eating. Perhaps for a sense of understanding of a disease that had taken some of the best years of my life from me, or maybe it was to seek help and advice from someone who could understand my suffering. As someone who lived with anorexia, binge eating and orthorexia for almost 12 years, with each different disorder occurring according to whatever was happening in my life at the time that created internal stress, I felt like a complete mess on the inside and out. After reading certain books for disordered eating, I found that not only did I feel hopeful, but I also felt understood. If you’ve ever suffered any form of disordered eating, or know someone who has, I recommend these amazing books for disordered eating, which ultimately led me to a road towards a full recovery and the peaceful life I always hoped for myself.
 
@@ -56,18 +56,18 @@ There are tons of amazing books out there for disordered eating and these are in
 
 ## Related Posts
 
-- [awesome graphic novels](https://books.allwomenstalk.com/awesome-graphic-novels-thatll-make-your-jaw-drop/)
-- [great book characters](https://books.allwomenstalk.com/famous-book-characters-that-inspire-me-every-day/)
-- [worst movies based on books](https://books.allwomenstalk.com/great-books-that-made-bad-movies/)
-- [xaviera hollander books pdf](https://books.allwomenstalk.com/provocative-novels-you-might-not-want-to-read-in-public/)
 - [hottest game characters male](https://books.allwomenstalk.com/hottest-male-book-characters-i-wish-were-real/)
+- [xaviera hollander books pdf](https://books.allwomenstalk.com/provocative-novels-you-might-not-want-to-read-in-public/)
+- [famous mystery detectives](https://books.allwomenstalk.com/greatest-fictional-detectives-that-you-should-read-about/)
 - [what are the classic books everyone should read?](https://books.allwomenstalk.com/classic-novels-with-timeless-messages-to-read-now/)
 - [example of drama book](https://books.allwomenstalk.com/dramatic-books-youll-love-this-summer/)
 - [understanding yourself book](https://books.allwomenstalk.com/inspiring-books-you-need-to-read-to-get-to-know-yourself-better/)
+- [awesome graphic novels](https://books.allwomenstalk.com/awesome-graphic-novels-thatll-make-your-jaw-drop/)
+- [worst movies based on books](https://books.allwomenstalk.com/great-books-that-made-bad-movies/)
+- [great book characters](https://books.allwomenstalk.com/famous-book-characters-that-inspire-me-every-day/)
 - [stephen kingg](https://books.allwomenstalk.com/authors-id-love-to-have-a-conversation-with/)
-- [famous mystery detectives](https://books.allwomenstalk.com/greatest-fictional-detectives-that-you-should-read-about/)
-- [Top 10 Weight Loss Books ...](https://allwomenstalk.com/top-10-weight-loss-books/)
-- [7 Ways to Repair Your Relationship with Food ...](https://diet.allwomenstalk.com/ways-to-repair-your-relationship-with-food/)
+- [Top 10 Weight Loss Books](https://allwomenstalk.com/top-10-weight-loss-books/)
+- [7 Ways to Repair Your Relationship with Food](https://diet.allwomenstalk.com/ways-to-repair-your-relationship-with-food/)
 
 ## Site Information
 

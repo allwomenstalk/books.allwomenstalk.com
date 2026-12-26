@@ -1,12 +1,12 @@
 ---
-title: "7 Great War Poets Whose Work We Should Celebrate This Year ..."
-description: "Rupert Brooke; Siegfried Sassoon; Wilfred Owen; Rudyard Kipling; Vera Brittain"
+title: "7 Great War Poets Whose Work We Should Celebrate This Year"
+description: "The Great War poets are a special group of men and women in the world of English literature."
 url: "https://books.allwomenstalk.com/great-war-poets-whose-work-we-should-celebrate-this-year/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Great War Poets Whose Work We Should Celebrate This Year ...
+# 7 Great War Poets Whose Work We Should Celebrate This Year
 
 The Great War poets are a special group of men and women in the world of English literature. Although generally describing any poet serving in the military, it has become synonymous with the British poets of the First World War. These poets wrote about their experiences of war and the battlefields, bringing to life the events for the people back home in a way newspaper reports and letters from loved ones didn’t. Some of them died in the conflict, others were left mentally scarred. Their legacy lives on and 2014, the year of the 100th Anniversary of World War I, is a good time to get acquainted with and celebrate the work of the Great War poets.
 
@@ -42,18 +42,18 @@ The Great War poets bring the battlefields to life in a different way to watchin
 
 ## Related Posts
 
-- [7 Awesome New Shows to Check out This Fall ...](https://movies.allwomenstalk.com/awesome-new-shows-to-check-out-this-fall/)
-- [the most epic safety video ever made](https://travel.allwomenstalk.com/new-zealand-airline-releases-the-most-epic-safety-video-ever-made/)
-- [Mockingjay Final Trailer Released: BURN! ...](https://movies.allwomenstalk.com/mockingjay-final-trailer-released-burn/)
-- [7 Ways to Prepare for the Final Season of Sons of ...](https://movies.allwomenstalk.com/ways-to-prepare-for-the-final-season-of-sons-of-anarchy/)
-- [7 Landmarks in the Outstanding Career of Richard A...](https://bilbr.com/landmarks-in-the-outstanding-career-of-richard-attenborough/)
-- [paris palette maximalist eyeshadow primped and pre...](https://movies.allwomenstalk.com/game-of-thrones-retro-gaming-edition/)
-- [2014's Top Guilty Pleasure Reality Shows ...](https://movies.allwomenstalk.com/reality-shows-worth-checking-out/)
-- [The First Look at Holiday Broadway Musical Event: ...](https://movies.allwomenstalk.com/the-first-look-at-holiday-broadway-musical-event-peter-pan-live/)
-- [7 Unfortunate Goofs from Politicians ...](https://funny.allwomenstalk.com/unfortunate-goofs-from-politicians/)
+- [paris palette maximalist eyeshadow primped and previous](https://movies.allwomenstalk.com/game-of-thrones-retro-gaming-edition/)
+- [7 Landmarks in the Outstanding Career of Richard Attenborough 1923-2014](https://bilbr.com/landmarks-in-the-outstanding-career-of-richard-attenborough/)
+- [7 Ways to Prepare for the Final Season of Sons of Anarchy](https://movies.allwomenstalk.com/ways-to-prepare-for-the-final-season-of-sons-of-anarchy/)
 - [tv shows like continuum](https://movies.allwomenstalk.com/reasons-to-bingewatch-continuum-on-netflix/)
-- [7 Authors to Read in Translation ...](https://allwomenstalk.com/7-authors-to-read-in-translation/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 Unfortunate Goofs from Politicians](https://funny.allwomenstalk.com/unfortunate-goofs-from-politicians/)
+- [7 Awesome New Shows to Check out This Fall](https://movies.allwomenstalk.com/awesome-new-shows-to-check-out-this-fall/)
+- [2014's Top Guilty Pleasure Reality Shows](https://movies.allwomenstalk.com/reality-shows-worth-checking-out/)
+- [the most epic safety video ever made](https://travel.allwomenstalk.com/new-zealand-airline-releases-the-most-epic-safety-video-ever-made/)
+- [Mockingjay Final Trailer Released: BURN!](https://movies.allwomenstalk.com/mockingjay-final-trailer-released-burn/)
+- [The First Look at Holiday Broadway Musical Event: Peter Pan Live!](https://movies.allwomenstalk.com/the-first-look-at-holiday-broadway-musical-event-peter-pan-live/)
+- [7 Authors to Read in Translation](https://allwomenstalk.com/7-authors-to-read-in-translation/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

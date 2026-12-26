@@ -1,12 +1,12 @@
 ---
-title: "7 Must Use Sites for Finding New Books ..."
-description: "What Should I Read Next; Shelfari; Good Reads; Library Thing; Gnooks"
+title: "7 Must Use Sites for Finding New Books"
+description: "As a major book addict, I'm always looking for sites for finding new books."
 url: "https://books.allwomenstalk.com/must-use-sites-for-finding-new-books/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Must Use Sites for Finding New Books ...
+# 7 Must Use Sites for Finding New Books
 
 As a major book addict, I'm always looking for sites for finding new books. Don't get wrong, Amazon offers up great suggestions and browsing books stores is great, but sometimes I want something more random. Over the years, I've found quite a few sites for finding new books, but these seven are some of my favorites. Use these and you'll never find yourself without something new to read again.
 
@@ -49,18 +49,18 @@ Add some fuel to your book addiction by finding some great new books to read. Wi
 
 ## Related Posts
 
-- [jane austen movie adaptations](https://movies.allwomenstalk.com/best-adaptations-of-jane-austen-novels/)
-- [best books on ww1](https://books.allwomenstalk.com/most-excellent-novels-set-in-the-first-world-war/)
-- [eco friendly books](https://books.allwomenstalk.com/great-books-about-eco-friendly-living/)
-- [short story plot twist ideas](https://books.allwomenstalk.com/plot-twists-for-writers-to-keep-your-readers-interested/)
 - [how to get free kindle](https://books.allwomenstalk.com/easy-ways-to-find-free-kindle-books-on-amazon/)
-- [a classic tale](https://books.allwomenstalk.com/famous-classic-tales-and-the-lessons-they-teach-us/)
-- [best vegan books](https://books.allwomenstalk.com/best-vegan-books-to-help-you-out-on-your-journey/)
 - [paris le smoky shadow conquest](https://parenting.allwomenstalk.com/great-chapter-books-to-read-with-your-children-over-the-summer/)
 - [most famous romance novelists](https://books.allwomenstalk.com/of-the-greatest-romance-writers/)
+- [jane austen movie adaptations](https://movies.allwomenstalk.com/best-adaptations-of-jane-austen-novels/)
+- [a classic tale](https://books.allwomenstalk.com/famous-classic-tales-and-the-lessons-they-teach-us/)
+- [eco friendly books](https://books.allwomenstalk.com/great-books-about-eco-friendly-living/)
 - [what's the longest book ever](https://books.allwomenstalk.com/longest-novels-you-will-ever-stumble-upon/)
-- [7 Massive Books for Holiday Reading ...](https://lifestyle.allwomenstalk.com/massive-books-for-holiday-reading/)
-- [5 Great Ideas for Bookworms ...](https://allwomenstalk.com/5-great-ideas-for-bookworms/)
+- [best books on ww1](https://books.allwomenstalk.com/most-excellent-novels-set-in-the-first-world-war/)
+- [short story plot twist ideas](https://books.allwomenstalk.com/plot-twists-for-writers-to-keep-your-readers-interested/)
+- [best vegan books](https://books.allwomenstalk.com/best-vegan-books-to-help-you-out-on-your-journey/)
+- [7 Massive Books for Holiday Reading](https://lifestyle.allwomenstalk.com/massive-books-for-holiday-reading/)
+- [5 Great Ideas for Bookworms](https://allwomenstalk.com/5-great-ideas-for-bookworms/)
 
 ## Site Information
 

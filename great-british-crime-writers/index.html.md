@@ -1,12 +1,12 @@
 ---
-title: "7 Great British Crime Writers ..."
-description: "Martina Cole; Ian Rankin; Agatha Christie; P. D. James; Ruth Rendell"
+title: "7 Great British Crime Writers"
+description: "I’d like to bring to your attention some of the great British crime writers."
 url: "https://books.allwomenstalk.com/great-british-crime-writers/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 7 Great British Crime Writers ...
+# 7 Great British Crime Writers
 
 I’d like to bring to your attention some of the great British crime writers. Crime and detective fiction is one of the most popular genres with many books being transferred to the screen – movie and TV. We’ve a wealth of crime writers in Britain – some parochial, others with worldwide fame. If you like crime fiction, there might be something to your taste in the works of these British crime writers.
 
@@ -56,18 +56,18 @@ There’s something for all lovers of crime fiction among the great British expo
 
 ## Related Posts
 
-- [three guilty pleasures](https://books.allwomenstalk.com/books-by-madeleine-wickham-that-are-a-guilty-pleasure-to-read/)
-- [style books](https://books.allwomenstalk.com/fabulous-books-on-style/)
 - [best books for beginning meditation](https://books.allwomenstalk.com/best-books-about-meditation-to-make-you-feel-more-zen-like/)
-- [dangerism](https://books.allwomenstalk.com/terrific-ted-books-to-read-on-your-lunch-break/)
-- [are the for dummies books helpful](https://books.allwomenstalk.com/helpful-books-that-every-wannabe-writer-must-read/)
-- [library book sections](https://books.allwomenstalk.com/inspiring-book-sections-to-browse-in-your-local-library/)
-- [nicolas sparks books](https://books.allwomenstalk.com/lovely-books-to-curl-up-with-this-fall/)
-- [books that talk about life](https://books.allwomenstalk.com/inspiring-books-about-loving-life/)
+- [three guilty pleasures](https://books.allwomenstalk.com/books-by-madeleine-wickham-that-are-a-guilty-pleasure-to-read/)
 - [saddest fiction books](https://books.allwomenstalk.com/books-with-sad-endings-you-must-read/)
+- [library book sections](https://books.allwomenstalk.com/inspiring-book-sections-to-browse-in-your-local-library/)
+- [dangerism](https://books.allwomenstalk.com/terrific-ted-books-to-read-on-your-lunch-break/)
 - [too many books not enough time](https://books.allwomenstalk.com/reasons-you-can-never-have-too-many-books/)
-- [7 Best British TV Shows to Watch ...](https://movies.allwomenstalk.com/best-british-tv-shows-to-watch/)
-- [8 Great Victorian Novelists ...](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
+- [books that talk about life](https://books.allwomenstalk.com/inspiring-books-about-loving-life/)
+- [style books](https://books.allwomenstalk.com/fabulous-books-on-style/)
+- [nicolas sparks books](https://books.allwomenstalk.com/lovely-books-to-curl-up-with-this-fall/)
+- [are the for dummies books helpful](https://books.allwomenstalk.com/helpful-books-that-every-wannabe-writer-must-read/)
+- [7 Best British TV Shows to Watch](https://movies.allwomenstalk.com/best-british-tv-shows-to-watch/)
+- [8 Great Victorian Novelists](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
 
 ## Site Information
 

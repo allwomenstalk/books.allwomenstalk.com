@@ -1,12 +1,12 @@
 ---
-title: "You Won't Want to Sleep Once You Start Reading These Mind Blowing Scifi Novels ..."
-description: "Ready Player One by Ernest Cline; Prey by Michael Crichton; Glasshouse by Charles Stross; Blackout by Connie Willis; Steel Beach by John Varley"
+title: "You Won't Want to Sleep Once You Start Reading These Mind Blowing Scifi Novels"
+description: "Science fiction gets a bad wrap."
 url: "https://books.allwomenstalk.com/you-wont-want-to-sleep-once-you-start-reading-these-mind-blowing-scifi-novels/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2015-04-26"
 ---
 
-# You Won't Want to Sleep Once You Start Reading These Mind Blowing Scifi Novels ...
+# You Won't Want to Sleep Once You Start Reading These Mind Blowing Scifi Novels
 
 Science fiction gets a bad wrap. Most people think of it as the genre filled with ridiculous stories about aliens and spaceships, but it can be so much more than that. Whether you're more interested in time travel or artificial beings, there are plenty of stories that'll keep you flipping through the pages all night long. Here are a few of the most amazing science fiction books out there that you have to read at some point:
 
@@ -56,18 +56,18 @@ Don't underestimate science fiction stories. Not all of them have to do with ali
 
 ## Related Posts
 
+- [Celeb Autobiographies You Need on Your Coffee Table](https://books.allwomenstalk.com/live-the-life-of-a-star-celeb-autobiographies-you-need-on-your-shelf/)
+- [Here Are the Books You Must Devour before You Turn 30](https://books.allwomenstalk.com/here-are-the-books-you-must-devour-before-you-turn/)
 - [Books on Kindle You Won't Believe Are Free!](https://books.allwomenstalk.com/books-on-kindle-you-wont-believe-are-free/)
-- [Fantasy Novels GOT Fans Will Love ...](https://books.allwomenstalk.com/fantasy-novels-got-fans-will-love/)
+- [7 Summer Beach Reads You Must Toss in Your Bag Today](https://books.allwomenstalk.com/summer-beach-reads-you-must-toss-in-your-bag-today/)
+- [7 Magical Books Harry Potter Fans Will Love](https://books.allwomenstalk.com/magical-books-harry-potter-fans-will-love/)
 - [books better than the movie](https://books.allwomenstalk.com/books-that-are-way-better-than-their-movie/)
-- [Here Are the Books You Must Devour before You Turn...](https://books.allwomenstalk.com/here-are-the-books-you-must-devour-before-you-turn/)
-- [7 Magical Books Harry Potter Fans Will Love ...](https://books.allwomenstalk.com/magical-books-harry-potter-fans-will-love/)
-- [Celeb Autobiographies You Need on Your Coffee Tabl...](https://books.allwomenstalk.com/live-the-life-of-a-star-celeb-autobiographies-you-need-on-your-shelf/)
+- [Fantasy Novels GOT Fans Will Love](https://books.allwomenstalk.com/fantasy-novels-got-fans-will-love/)
+- [7 Novels about the Beach to Read in the Sand](https://books.allwomenstalk.com/novels-about-the-beach-to-read-in-the-sand/)
+- [25 Kids Books You Simply Must Read Again as an Adult](https://books.allwomenstalk.com/kids-books-you-simply-must-read-again-as-an-adult/)
 - [tess gerritson](https://books.allwomenstalk.com/murder-mysteries-thatll-keep-you-on-the-edge-of-your-seat/)
-- [7 Summer Beach Reads You Must Toss in Your Bag Tod...](https://books.allwomenstalk.com/summer-beach-reads-you-must-toss-in-your-bag-today/)
-- [25 Kids Books You Simply Must Read Again as an Adu...](https://books.allwomenstalk.com/kids-books-you-simply-must-read-again-as-an-adult/)
-- [7 Novels about the Beach to Read in the Sand ...](https://books.allwomenstalk.com/novels-about-the-beach-to-read-in-the-sand/)
-- [11 Young Adult Fiction Books That Must Be Read ...](https://lifestyle.allwomenstalk.com/young-adult-fiction-books-that-must-be-read/)
-- [8 Interesting Young Adult Novels to Read ...](https://books.allwomenstalk.com/interesting-young-adult-novels-to-read/)
+- [11 Young Adult Fiction Books That Must Be Read](https://lifestyle.allwomenstalk.com/young-adult-fiction-books-that-must-be-read/)
+- [8 Interesting Young Adult Novels to Read](https://books.allwomenstalk.com/interesting-young-adult-novels-to-read/)
 
 ## Site Information
 

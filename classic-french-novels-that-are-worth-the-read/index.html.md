@@ -1,12 +1,12 @@
 ---
-title: "Classic French Novels Definitely Worth the Read ..."
-description: "Jean De Florette; The Three Musketeers; Around the World in Eighty Days; Les Liaisons Dangereuses; The Hunchback of Notre Dame"
+title: "Classic French Novels Definitely Worth the Read"
+description: "Do you think that it's about time you got around to reading some classic novels?"
 url: "https://books.allwomenstalk.com/classic-french-novels-that-are-worth-the-read/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Classic French Novels Definitely Worth the Read ...
+# Classic French Novels Definitely Worth the Read
 
 Do you think that it's about time you got around to reading some classic novels? Maybe after watching 'Les Miserables' you're curious to read the book it's based on. Victor Hugo's classic is just one of many French novels that are available translated into English, so if you love classic novels here are some that are worth the read …
 
@@ -56,18 +56,18 @@ Although it's always best to read a novel in the original language, a translatio
 
 ## Related Posts
 
-- [books like almost famous](https://books.allwomenstalk.com/lesser-known-books-by-famous-authors/)
-- [ikea book lover](https://books.allwomenstalk.com/fun-funky-and-insanely-clever-ways-to-display-books/)
-- [best books to change life](https://books.allwomenstalk.com/psychology-books-thatll-change-your-life-completely/)
-- [If Books Were Social Media, These Would Be the Tit...](https://books.allwomenstalk.com/if-books-were-social-media-these-would-be-the-titles/)
-- [artie bucco recipes](https://food.allwomenstalk.com/cookbooks-inspired-by-pop-culture/)
-- [book jacquemus](https://books.allwomenstalk.com/must-start-book-series-for-college-students/)
 - [must read intellectual books](https://books.allwomenstalk.com/books-meant-for-intellectual-women/)
 - [classic books every woman should read](https://books.allwomenstalk.com/classic-books-every-girl-must-read-at-least-once/)
-- [classic fairy tale books for adults](https://books.allwomenstalk.com/fairy-tale-books-for-adults/)
+- [best books to change life](https://books.allwomenstalk.com/psychology-books-thatll-change-your-life-completely/)
+- [books like almost famous](https://books.allwomenstalk.com/lesser-known-books-by-famous-authors/)
+- [ikea book lover](https://books.allwomenstalk.com/fun-funky-and-insanely-clever-ways-to-display-books/)
 - [must read novellas](https://books.allwomenstalk.com/novellas-you-can-read-in-one-sitting/)
-- [8 Great Romantic Novels to Read on Vacation ...](https://allwomenstalk.com/8-great-romantic-novels-to-read-on-vacation/)
-- [7 Must Read Chick-Lit Novels ...](https://allwomenstalk.com/7-must-read-chick-lit-novels/)
+- [book jacquemus](https://books.allwomenstalk.com/must-start-book-series-for-college-students/)
+- [classic fairy tale books for adults](https://books.allwomenstalk.com/fairy-tale-books-for-adults/)
+- [artie bucco recipes](https://food.allwomenstalk.com/cookbooks-inspired-by-pop-culture/)
+- [If Books Were Social Media, These Would Be the Titles](https://books.allwomenstalk.com/if-books-were-social-media-these-would-be-the-titles/)
+- [8 Great Romantic Novels to Read on Vacation](https://allwomenstalk.com/8-great-romantic-novels-to-read-on-vacation/)
+- [7 Must Read Chick-Lit Novels](https://allwomenstalk.com/7-must-read-chick-lit-novels/)
 
 ## Site Information
 

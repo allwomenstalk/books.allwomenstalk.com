@@ -1,12 +1,12 @@
 ---
-title: "A Bookworm's Guide to Forbidden Love for Romantic Readers ..."
-description: "Slammed by Colleen Hoover; The Thorn Birds by Colleen McCullough; The Truth about Forever by Sarah Dessen; Something like Fate by Susane Colasanti"
+title: "A Bookworm's Guide to Forbidden Love for Romantic Readers"
+description: "Romeo and Juliet isn't the only story out there about forbidden love. There are plenty of modern romances that are equally as intense."
 url: "https://books.allwomenstalk.com/the-most-romantic-books-about-forbidden-love/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-29"
 ---
 
-# A Bookworm's Guide to Forbidden Love for Romantic Readers ...
+# A Bookworm's Guide to Forbidden Love for Romantic Readers
 
 Romeo and Juliet isn't the only story out there about forbidden love. There are plenty of modern romances that are equally as intense. If you're interested in reading about students falling for teachers and men falling for married women, here are a few of the most [romantic books](https://books.allwomenstalk.com/the-best-books-on-the-psychology-of-love/) about forbidden love that should keep you entertained for hours on end:
 
@@ -70,18 +70,18 @@ There's nothing hotter than two people defying the odds by making their unconven
 
 ## Related Posts
 
-- [classic books every woman should read](https://books.allwomenstalk.com/classic-books-every-girl-must-read-at-least-once/)
-- [a bildungsroman novel](https://books.allwomenstalk.com/bildungsroman-novels-all-ages-can-enjoy/)
-- [thrillers font](https://books.allwomenstalk.com/psychological-thrillers-that-will-chill-and-thrill-you/)
+- [stephen king multiverse map](https://books.allwomenstalk.com/book-infographics-to-titillate-bibliophiles-of-all-tastes/)
+- [best books for twenty somethings](https://books.allwomenstalk.com/the-best-beach-reads-for-girls-in-their-twenties/)
 - [victorian era romance novels](https://books.allwomenstalk.com/most-romantic-lines-from-victorian-literature/)
+- [thrillers font](https://books.allwomenstalk.com/psychological-thrillers-that-will-chill-and-thrill-you/)
+- [greatest romantic novels](https://books.allwomenstalk.com/are-these-the-best-romantic-novels/)
+- [a bildungsroman novel](https://books.allwomenstalk.com/bildungsroman-novels-all-ages-can-enjoy/)
+- [billionaire ex wife pdf](https://books.allwomenstalk.com/the-best-books-on-the-psychology-of-love/)
 - [best classic french authors](https://books.allwomenstalk.com/classic-french-novels-that-are-worth-the-read/)
 - [must read intellectual books](https://books.allwomenstalk.com/books-meant-for-intellectual-women/)
-- [best books for twenty somethings](https://books.allwomenstalk.com/the-best-beach-reads-for-girls-in-their-twenties/)
-- [billionaire ex wife pdf](https://books.allwomenstalk.com/the-best-books-on-the-psychology-of-love/)
-- [greatest romantic novels](https://books.allwomenstalk.com/are-these-the-best-romantic-novels/)
-- [stephen king multiverse map](https://books.allwomenstalk.com/book-infographics-to-titillate-bibliophiles-of-all-tastes/)
-- [7 Great Books about Dating ...](https://love.allwomenstalk.com/great-books-about-dating/)
-- [When Obsessive Love Turns to Freaky Fatal Attracti...](https://allwomenstalk.com/when-obsessive-love-turns-to-freaky-fatal-attraction/)
+- [classic books every woman should read](https://books.allwomenstalk.com/classic-books-every-girl-must-read-at-least-once/)
+- [7 Great Books about Dating](https://love.allwomenstalk.com/great-books-about-dating/)
+- [When Obsessive Love Turns to Freaky Fatal Attraction](https://allwomenstalk.com/when-obsessive-love-turns-to-freaky-fatal-attraction/)
 
 ## Site Information
 

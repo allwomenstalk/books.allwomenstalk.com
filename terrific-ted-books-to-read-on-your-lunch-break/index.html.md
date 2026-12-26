@@ -1,12 +1,12 @@
 ---
-title: "7 Terrific TED Books to Read on Your Lunch Break ..."
-description: "Would You Stay? by Michael Forster; Weekday Vegetarian by Graham Hill and Alex Estes; Beware Dangerism! by Gever Tulley"
+title: "7 Terrific TED Books to Read on Your Lunch Break"
+description: "If you like a quick read on your lunch or coffee break then you must read one of these TED books."
 url: "https://books.allwomenstalk.com/terrific-ted-books-to-read-on-your-lunch-break/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-10-01"
 ---
 
-# 7 Terrific TED Books to Read on Your Lunch Break ...
+# 7 Terrific TED Books to Read on Your Lunch Break
 
 If you like a quick read on your lunch or coffee break then you must read one of these TED books. I only discovered TED books very recently and if you're a fan of TED talks, you may be familiar with some of the contributors. These short TED ebooks are meant to be read in just an hour and for a small price, can be downloaded onto your mobile devices from the TED books app. Here are some of the best TED books I have read so far.
 
@@ -56,18 +56,18 @@ These are some of the best TED books I have read so far. Do you have any other r
 
 ## Related Posts
 
-- [style books](https://books.allwomenstalk.com/fabulous-books-on-style/)
+- [too many books not enough time](https://books.allwomenstalk.com/reasons-you-can-never-have-too-many-books/)
 - [books that talk about life](https://books.allwomenstalk.com/inspiring-books-about-loving-life/)
-- [how to be happy being alone and single](https://books.allwomenstalk.com/books-about-being-single-and-happy/)
-- [films made into books](https://books.allwomenstalk.com/famous-books-that-have-proven-impossible-to-film/)
-- [alternative history books](https://books.allwomenstalk.com/amazing-books-on-alternate-history/)
+- [style books](https://books.allwomenstalk.com/fabulous-books-on-style/)
+- [nicolas sparks books](https://books.allwomenstalk.com/lovely-books-to-curl-up-with-this-fall/)
 - [are the for dummies books helpful](https://books.allwomenstalk.com/helpful-books-that-every-wannabe-writer-must-read/)
 - [nostalgic book series](https://books.allwomenstalk.com/vintage-books-to-make-you-nostalgic/)
-- [too many books not enough time](https://books.allwomenstalk.com/reasons-you-can-never-have-too-many-books/)
-- [nicolas sparks books](https://books.allwomenstalk.com/lovely-books-to-curl-up-with-this-fall/)
+- [how to be happy being alone and single](https://books.allwomenstalk.com/books-about-being-single-and-happy/)
+- [alternative history books](https://books.allwomenstalk.com/amazing-books-on-alternate-history/)
 - [neil gaiman books](https://books.allwomenstalk.com/read-these-books-by-neil-gaiman-to-widen-your-imagination/)
-- [10 Books You Should Read ...](https://allwomenstalk.com/10-books-you-should-read/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [films made into books](https://books.allwomenstalk.com/famous-books-that-have-proven-impossible-to-film/)
+- [10 Books You Should Read](https://allwomenstalk.com/10-books-you-should-read/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

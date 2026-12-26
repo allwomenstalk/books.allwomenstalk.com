@@ -1,12 +1,12 @@
 ---
-title: "7 Things I Love about the Mood Cure by Julia Ross ..."
-description: "Ross Knows Her Stuff; It Covers a Wide Range of Issues; It Focuses on Food; Clean Diet; Fat is Your Friend"
+title: "7 Things I Love about the Mood Cure by Julia Ross"
+description: "Three years ago I read The Mood Cure by Julia Ross, and it changed my life for good."
 url: "https://books.allwomenstalk.com/things-i-love-about-the-mood-cure-by-julia-ross/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Things I Love about the Mood Cure by Julia Ross ...
+# 7 Things I Love about the Mood Cure by Julia Ross
 
 Three years ago I read The Mood Cure by Julia Ross, and it changed my life for good. I was at the time dealing with severe depression, and in the depths of an eating disorder that I had no idea how to get myself out of. No matter what I read and tried, I couldn’t seem to shake off the depression and anxiety that led to the controlling nature of my disorder. Then, through a counselor, The Mood Cure by Ross was recommended to me. Though the counselor said it might not help all my problems, it would help me learn about why I was dealing with an uphill battle. I went home, dove into the book with open arms and an open mind. I didn’t put the book down for the next two days until I finished it front to back, and I read it three times after that to reference back to. It changed my life, and I’m here to tell you that if you’ve ever dealt with depression, anxiety, an eating disorder, OCD, or any other mood struggle you can’t seem to shake, this book will help you too. Here’s what I love about the book, and what I think you will too.
 
@@ -43,17 +43,17 @@ If you want to learn more about The Mood Cure, and even get excerpts from each c
 ## Related Posts
 
 - [what to do when you are unemployed and depressed](https://money.allwomenstalk.com/best-ways-to-overcome-unemployment-depression/)
-- [mental health mantras](https://health.allwomenstalk.com/mantras-to-keep-in-mind-when-recovering-from-mental-illness/)
 - [i feel high without being high](https://lifestyle.allwomenstalk.com/ways-to-feel-high-without-drugs-or-alcohol/)
-- [you had a long day](https://health.allwomenstalk.com/very-useful-tips-on-how-to-recover-after-a-long-day-at-work/)
-- [how to listen to your body](https://health.allwomenstalk.com/effective-ways-to-listen-to-your-body/)
 - [is venting good for you](https://lifestyle.allwomenstalk.com/ways-venting-helps-when-youre-really-frustrated/)
-- [unproductive work day](https://lifestyle.allwomenstalk.com/interesting-ways-to-rescue-an-unproductive-day/)
-- [how to heal yourself emotionally](https://inspiration.allwomenstalk.com/ways-to-emotionally-heal-yourself-and-be-set-free/)
 - [craft hobbies for anxiety](https://diy.allwomenstalk.com/art-therapy-projects-you-can-do-to-help-you-recover-from-your-mental-illness/)
 - [how to stop a meltdown](https://parenting.allwomenstalk.com/ways-to-stop-a-meltdown-in-its-tracks/)
-- [5 Things to Get You in the Mood...](https://allwomenstalk.com/5-things-to-get-you-in-the-mood/)
-- [7 Songs to Inspire a Happy Mood ...](https://allwomenstalk.com/7-songs-to-inspire-a-happy-mood/)
+- [unproductive work day](https://lifestyle.allwomenstalk.com/interesting-ways-to-rescue-an-unproductive-day/)
+- [mental health mantras](https://health.allwomenstalk.com/mantras-to-keep-in-mind-when-recovering-from-mental-illness/)
+- [how to heal yourself emotionally](https://inspiration.allwomenstalk.com/ways-to-emotionally-heal-yourself-and-be-set-free/)
+- [how to listen to your body](https://health.allwomenstalk.com/effective-ways-to-listen-to-your-body/)
+- [you had a long day](https://health.allwomenstalk.com/very-useful-tips-on-how-to-recover-after-a-long-day-at-work/)
+- [5 Things to Get You in the Mood](https://allwomenstalk.com/5-things-to-get-you-in-the-mood/)
+- [7 Songs to Inspire a Happy Mood](https://allwomenstalk.com/7-songs-to-inspire-a-happy-mood/)
 
 ## Site Information
 

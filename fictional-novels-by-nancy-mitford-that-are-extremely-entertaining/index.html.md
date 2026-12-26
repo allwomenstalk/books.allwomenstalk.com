@@ -1,12 +1,12 @@
 ---
-title: "8 Fictional Novels by Nancy Mitford That Are Extremely Entertaining ..."
-description: "Highland Fling; Christmas Pudding; Wigs on the Green; Pigeon Pie; The Pursuit of Love"
+title: "8 Fictional Novels by Nancy Mitford That Are Extremely Entertaining"
+description: "Until a few years ago I had not read any fictional novels by Nancy Mitford."
 url: "https://books.allwomenstalk.com/fictional-novels-by-nancy-mitford-that-are-extremely-entertaining/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-12-19"
 ---
 
-# 8 Fictional Novels by Nancy Mitford That Are Extremely Entertaining ...
+# 8 Fictional Novels by Nancy Mitford That Are Extremely Entertaining
 
 Until a few years ago I had not read any fictional novels by Nancy Mitford. I happened to read a review of one of her novels in a magazine and thought it sounded like something I would enjoy. I absolutely loved the book and started reading her other novels, none of which disappointed. If you haven’t read any fictional novels by Nancy Mitford, I highly recommend delving into one. Her novels are very witty and very smartly written.
 
@@ -62,18 +62,18 @@ Nancy Mitford was an extremely talented writer. Her novels are both smart and wi
 
 ## Related Posts
 
-- [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
-- [plays by jon fosse](https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/)
 - [top travel books for kids](https://books.allwomenstalk.com/books-to-get-your-kids-interested-in-travel/)
-- [alice in wonderland inspired tattoos](https://books.allwomenstalk.com/best-literary-tattoos/)
-- [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
-- [literature in the 1960s](https://books.allwomenstalk.com/books-to-read-to-boost-your-knowledge-of-the-1960s/)
 - [best novel by edith wharton](https://books.allwomenstalk.com/edith-wharton-novels-to-delve-into/)
 - [christian historical fiction male authors](https://books.allwomenstalk.com/of-my-favorite-christian-fiction-authors/)
-- [best hermann hesse books](https://books.allwomenstalk.com/amazing-books-all-teenagers-should-read/)
 - [scariest book to read](https://books.allwomenstalk.com/haunting-horror-novels-for-kindle/)
-- [8 Surprisingly Good Books by Celebrities ...](https://celebs.allwomenstalk.com/surprisingly-good-books-by-celebrities/)
-- [8 Worst Books Written by Celebs ...](https://celebs.allwomenstalk.com/8-worst-books-written-by-celebs/)
+- [best hermann hesse books](https://books.allwomenstalk.com/amazing-books-all-teenagers-should-read/)
+- [literature in the 1960s](https://books.allwomenstalk.com/books-to-read-to-boost-your-knowledge-of-the-1960s/)
+- [alice in wonderland inspired tattoos](https://books.allwomenstalk.com/best-literary-tattoos/)
+- [plays by jon fosse](https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/)
+- [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
+- [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
+- [8 Surprisingly Good Books by Celebrities](https://celebs.allwomenstalk.com/surprisingly-good-books-by-celebrities/)
+- [8 Worst Books Written by Celebs](https://celebs.allwomenstalk.com/8-worst-books-written-by-celebs/)
 
 ## Site Information
 

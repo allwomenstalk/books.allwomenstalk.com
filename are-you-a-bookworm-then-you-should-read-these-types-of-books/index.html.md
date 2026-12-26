@@ -1,12 +1,12 @@
 ---
-title: "Are You a Bookworm? then You Should Read These 11 Types of Books ..."
-description: "Romance; Historical Fiction; Fantasy; Magical Realism; Crime/thriller"
+title: "Are You a Bookworm? then You Should Read These 11 Types of Books"
+description: "Most big readers, myself included, will probably tell you that they don't like pigeon-holing a book into a particular genre."
 url: "https://books.allwomenstalk.com/are-you-a-bookworm-then-you-should-read-these-types-of-books/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Are You a Bookworm? then You Should Read These 11 Types of Books ...
+# Are You a Bookworm? then You Should Read These 11 Types of Books
 
 Most big readers, myself included, will probably tell you that they don't like pigeon-holing a book into a particular genre. Whilst there are books where the genre is an obvious choice - like crime or romance - there are many more that cross over into lots of different categories and putting them in just one doesn't always make sense. Now that I've said, they can be useful for explaining what a book is about - so, if you're looking for something new to read, here's a quick guide to some genres you might not usually read and why you might like to try them.
 
@@ -58,18 +58,18 @@ Obviously, I can't cover the entire canon of world literature in one post, so th
 
 ## Related Posts
 
-- [best books about road trips](https://books.allwomenstalk.com/best-books-to-read-on-a-road-trip/)
 - [good books to read if you hate reading](https://books.allwomenstalk.com/hate-reading-these-unbelievably-amazing-books-will-turn-any-non-reader-into-a-bookworm/)
-- [name a book that made you cry](https://books.allwomenstalk.com/novels-thatll-make-you-cry-harder-than-the-fault-in-our-stars/)
 - [amazon books to read](https://books.allwomenstalk.com/books-from-amazons-books-to-read-in-your-lifetime/)
-- [poe museum.org](https://travel.allwomenstalk.com/must-go-destinations-for-book-nerds/)
 - [steamy adult books](https://books.allwomenstalk.com/erotic-novels-that-will-make-you-blush-50-shades-of-pink/)
-- [books about being a woman](https://books.allwomenstalk.com/inspirational-books-thatll-help-you-grow-as-a-woman/)
 - [rock and roll coffee table books](https://books.allwomenstalk.com/hostess-101-look-like-a-lady-with-these-classy-coffee-table-books/)
-- [books like fairy tale stephen king](https://books.allwomenstalk.com/love-stephen-king-read-these-similar-novels/)
+- [poe museum.org](https://travel.allwomenstalk.com/must-go-destinations-for-book-nerds/)
+- [name a book that made you cry](https://books.allwomenstalk.com/novels-thatll-make-you-cry-harder-than-the-fault-in-our-stars/)
+- [best books about road trips](https://books.allwomenstalk.com/best-books-to-read-on-a-road-trip/)
+- [books about being a woman](https://books.allwomenstalk.com/inspirational-books-thatll-help-you-grow-as-a-woman/)
 - [books on living life](https://books.allwomenstalk.com/books-thatll-make-you-reevaluate-how-youre-living-your-life/)
-- [5 Great Ideas for Bookworms ...](https://allwomenstalk.com/5-great-ideas-for-bookworms/)
-- [9 Brilliant Autobiographies to Read ...](https://allwomenstalk.com/9-brilliant-autobiographies-to-read/)
+- [books like fairy tale stephen king](https://books.allwomenstalk.com/love-stephen-king-read-these-similar-novels/)
+- [5 Great Ideas for Bookworms](https://allwomenstalk.com/5-great-ideas-for-bookworms/)
+- [9 Brilliant Autobiographies to Read](https://allwomenstalk.com/9-brilliant-autobiographies-to-read/)
 
 ## Site Information
 

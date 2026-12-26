@@ -1,12 +1,12 @@
 ---
-title: "10 Types of People in a Creative Writing Class ..."
-description: "The Ego; Miss Likes; The Quiet One; Slacker with Talent; The Critic"
+title: "10 Types of People in a Creative Writing Class"
+description: "There are lots of different types of people in a creative writing class ."
 url: "https://books.allwomenstalk.com/types-of-people-in-a-creative-writing-class/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-02-22"
 ---
 
-# 10 Types of People in a Creative Writing Class ...
+# 10 Types of People in a Creative Writing Class
 
 There are lots of different **types of people in a creative writing class**. Art always attracts quirky people, but when it comes to writing, these specific characters really come out to play. Some of them will help you with your writing, and some of them will not. Some of them will be easy to work with and others will make you want to pull your hair out. By knowing about them ahead of time, you can help prepare yourself for the worst. Or, maybe you just need to reminiscence about dealing with their eccentricities. Below are the ten **types of people in a creative writing class**.
 
@@ -52,18 +52,18 @@ They’ve decided after their kids graduated college that their life was missing
 
 ## Related Posts
 
-- [5 Stigmas That Are Gone or Disappearing ...](https://lifestyle.allwomenstalk.com/stigmas-that-are-gone-or-disappearing/)
-- [authentic traits](https://inspiration.allwomenstalk.com/traits-of-authentic-people/)
-- [11th disney princess](https://inspiration.allwomenstalk.com/lessons-we-can-learn-from-disney-princesses/)
-- [10 life lessons from buddha](https://inspiration.allwomenstalk.com/lessons-we-can-learn-from-buddha-for-a-better-life/)
-- [things you will regret later in life](https://lifestyle.allwomenstalk.com/things-youll-regret-in-your-30s/)
-- [things to do alone in your 20s](https://lifestyle.allwomenstalk.com/things-you-should-do-alone-in-your-20s/)
-- [this ain t cheaters xxx](https://love.allwomenstalk.com/nobody-is-good-at-cheating/)
-- [slow reader](https://books.allwomenstalk.com/why-it-sucks-to-be-a-slow-reader/)
-- [once the sea touches your soul](https://inspiration.allwomenstalk.com/that-ocean-of-your-soul/)
 - [when times are tough](https://inspiration.allwomenstalk.com/things-to-remember-when-times-are-tough/)
+- [things to do alone in your 20s](https://lifestyle.allwomenstalk.com/things-you-should-do-alone-in-your-20s/)
+- [things you will regret later in life](https://lifestyle.allwomenstalk.com/things-youll-regret-in-your-30s/)
+- [authentic traits](https://inspiration.allwomenstalk.com/traits-of-authentic-people/)
+- [5 Stigmas That Are Gone or Disappearing](https://lifestyle.allwomenstalk.com/stigmas-that-are-gone-or-disappearing/)
+- [slow reader](https://books.allwomenstalk.com/why-it-sucks-to-be-a-slow-reader/)
+- [10 life lessons from buddha](https://inspiration.allwomenstalk.com/lessons-we-can-learn-from-buddha-for-a-better-life/)
+- [once the sea touches your soul](https://inspiration.allwomenstalk.com/that-ocean-of-your-soul/)
+- [this ain t cheaters xxx](https://love.allwomenstalk.com/nobody-is-good-at-cheating/)
+- [11th disney princess](https://inspiration.allwomenstalk.com/lessons-we-can-learn-from-disney-princesses/)
 - [Seven Semi-Serious Questions about Writing](https://allwomenstalk.com/seven-semi-serious-questions-about-writing-2/)
-- [10 Reasons I Love to Write ...](https://allwomenstalk.com/10-reasons-i-love-to-write/)
+- [10 Reasons I Love to Write](https://allwomenstalk.com/10-reasons-i-love-to-write/)
 
 ## Site Information
 

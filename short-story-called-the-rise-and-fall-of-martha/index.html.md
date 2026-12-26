@@ -1,12 +1,12 @@
 ---
-title: "Short Story : the Rise and Fall of Martha ..."
-description: "In the many years that I worked in the women’s shoes department there were many customers that I grew very close to. One of favorite customers to serve was a…"
+title: "Short Story : the Rise and Fall of Martha"
+description: "In the many years that I worked in the women’s shoes department there were many customers that I grew very close to."
 url: "https://books.allwomenstalk.com/short-story-called-the-rise-and-fall-of-martha/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
-# Short Story : the Rise and Fall of Martha ...
+# Short Story : the Rise and Fall of Martha
 
 In the many years that I worked in the women’s shoes department there were many customers that I grew very close to.
 
@@ -132,18 +132,18 @@ A Good Ending
 
 ## Related Posts
 
+- [Short Story : the German Lady](https://books.allwomenstalk.com/short-story-called-the-german-lady/)
+- [Showbiz Story: the Time I Met Vince Gilligan](https://celebs.allwomenstalk.com/the-time-i-met-vince-gilligan/)
+- [while analyzing sonia's features, you noticed that she has a double chin. how can you use makeup to reduce the appearance of her double chin?](https://love.allwomenstalk.com/what-happened-on-my-nightmare-date/)
+- [Stop the Survivor Shaming](https://lifestyle.allwomenstalk.com/why-we-should-see-victims-of-abuse-as-survivors/)
+- [Living the High Life](https://lifestyle.allwomenstalk.com/living-the-high-life/)
 - [color riche smoky pearly pink](https://books.allwomenstalk.com/distrubing-issues-in-our-favorite-fairy-tales/)
-- [while analyzing sonia's features, you noticed that...](https://love.allwomenstalk.com/what-happened-on-my-nightmare-date/)
-- [short stories about memory](https://books.allwomenstalk.com/memory-a-short-story/)
 - [just me patsy](https://inspiration.allwomenstalk.com/my-life-by-just-paty/)
-- [Showbiz Story: the Time I Met Vince Gilligan ...](https://celebs.allwomenstalk.com/the-time-i-met-vince-gilligan/)
-- [TV Shows Turning 20 in 2018 ...](https://movies.allwomenstalk.com/tv-shows-turning-20-in-2018/)
-- [Living the High Life ...](https://lifestyle.allwomenstalk.com/living-the-high-life/)
-- [Short Story : the German Lady ...](https://books.allwomenstalk.com/short-story-called-the-german-lady/)
-- [Dingo on the Plains by Aaron Solomon ...](https://inspiration.allwomenstalk.com/dingo-on-the-plains-by-aaron-solomon/)
-- [Stop the Survivor Shaming ...](https://lifestyle.allwomenstalk.com/why-we-should-see-victims-of-abuse-as-survivors/)
+- [TV Shows Turning 20 in 2018](https://movies.allwomenstalk.com/tv-shows-turning-20-in-2018/)
+- [Dingo on the Plains by Aaron Solomon](https://inspiration.allwomenstalk.com/dingo-on-the-plains-by-aaron-solomon/)
+- [short stories about memory](https://books.allwomenstalk.com/memory-a-short-story/)
 - [A Tale of Two Women](https://allwomenstalk.com/a-tale-of-two-women/)
-- [This Short Story Will Make You Feel "Okay" Again ....](https://inspiration.allwomenstalk.com/short-story-im-not-okay/)
+- [This Short Story Will Make You Feel "Okay" Again](https://inspiration.allwomenstalk.com/short-story-im-not-okay/)
 
 ## Site Information
 

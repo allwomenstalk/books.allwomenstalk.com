@@ -1,12 +1,12 @@
 ---
-title: "Must-Read Books by Women Not Originally Written in English ..."
-description: "Last Train to Istanbul by Ayse Kulin; The True Deceiver by Tove Jansson; My Brilliant Friend by Elena Ferrante; So Long a Letter by Mariama Ba"
+title: "Must-Read Books by Women Not Originally Written in English"
+description: "If you only read books written by English writers you’re missing out on some incredible literature."
 url: "https://books.allwomenstalk.com/must-read-books-by-women-not-originally-written-in-english/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# Must\-Read Books by Women Not Originally Written in English ...
+# Must\-Read Books by Women Not Originally Written in English
 
 If you only read books written by English writers you’re missing out on some incredible literature. Thanks to translations it doesn’t matter what language a book is written in – you can enjoy it just as much in English regardless of its original language. If you want to broaden your literary horizon, why not try one of these books. All are written by women but not originally in English.
 
@@ -136,18 +136,18 @@ I hope you give some of these a try. If you know of other great translations, pl
 
 ## Related Posts
 
-- [best bookstores in each state](https://books.allwomenstalk.com/the-ultimate-guide-to-the-best-bookstore-in-every-state/)
-- [what does epic love mean](https://books.allwomenstalk.com/novels-about-epic-love-that-changes-the-world/)
-- [inspirational books to read](https://books.allwomenstalk.com/inspirational-books-successful-women-have-read/)
-- [dystopian novel set in 2540](https://books.allwomenstalk.com/dystopian-novels-perfect-for-girls-who-want-to-escape/)
-- [best books for girlfriend](https://books.allwomenstalk.com/best-books-for-couples-to-read-together-to-build-their-bond/)
-- [best short books](https://books.allwomenstalk.com/the-best-short-books-to-read-this-weekend-for-bookworms/)
 - [sexy stories for woman](https://books.allwomenstalk.com/spooky-love-stories-for-women-who-love-paranormal-and-romance/)
-- [books to help with heartbreak](https://books.allwomenstalk.com/best-books-to-read-for-girls-who-are-trying-to-get-over-a-heartbreak/)
-- [quirky books for adults](https://books.allwomenstalk.com/delightfully-quirky-novels-to-remind-us-all-how-strange-the-world-is/)
 - [popular black writers](https://books.allwomenstalk.com/incredible-books-by-black-writers-to-read-when-you-seriously-need-to-lift-your-spirits/)
-- [7 Modern Feminism Books You Need to Read ...](https://lifestyle.allwomenstalk.com/modern-feminism-books-you-need-to-read/)
-- [9 Classic Novels with Timeless Messages to Read No...](https://books.allwomenstalk.com/classic-novels-with-timeless-messages-to-read-now/)
+- [books to help with heartbreak](https://books.allwomenstalk.com/best-books-to-read-for-girls-who-are-trying-to-get-over-a-heartbreak/)
+- [best books for girlfriend](https://books.allwomenstalk.com/best-books-for-couples-to-read-together-to-build-their-bond/)
+- [what does epic love mean](https://books.allwomenstalk.com/novels-about-epic-love-that-changes-the-world/)
+- [dystopian novel set in 2540](https://books.allwomenstalk.com/dystopian-novels-perfect-for-girls-who-want-to-escape/)
+- [quirky books for adults](https://books.allwomenstalk.com/delightfully-quirky-novels-to-remind-us-all-how-strange-the-world-is/)
+- [best short books](https://books.allwomenstalk.com/the-best-short-books-to-read-this-weekend-for-bookworms/)
+- [best bookstores in each state](https://books.allwomenstalk.com/the-ultimate-guide-to-the-best-bookstore-in-every-state/)
+- [inspirational books to read](https://books.allwomenstalk.com/inspirational-books-successful-women-have-read/)
+- [7 Modern Feminism Books You Need to Read](https://lifestyle.allwomenstalk.com/modern-feminism-books-you-need-to-read/)
+- [9 Classic Novels with Timeless Messages to Read Now](https://books.allwomenstalk.com/classic-novels-with-timeless-messages-to-read-now/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Best Books to Read for Girls Craving a Bad Boy Fictional Boyfriend ..."
-description: "Shattered by Elizabeth Lee; Fighting to Be Free by Kirsty Mosely; Beautiful Disaster by Jamie McGuire; The Coincidence of Kallie & Kayden by Jessica Sorensen"
+title: "5 Best Books to Read for Girls Craving a Bad Boy Fictional Boyfriend"
+description: "These are the books that when you say “one more chapter” but end up finishing the entire book… Each of these will make you wish you had your own bad boy…"
 url: "https://books.allwomenstalk.com/best-books-to-read-for-girls-craving-a-bad-boy-fictional-boyfriend/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 5 Best Books to Read for Girls Craving a Bad Boy Fictional Boyfriend ...
+# 5 Best Books to Read for Girls Craving a Bad Boy Fictional Boyfriend
 
 These are the books that when you say “one more chapter” but end up finishing the entire book… Each of these will make you wish you had your own bad boy boyfriend. And it’s also the moment when something shocking happens but you feel like you can’t read it fast enough and leave you hanging on the edge!
 
@@ -44,16 +44,16 @@ This is a typical love story about the good girls who falls in love with the bad
 
 - [harry potter miss](https://books.allwomenstalk.com/enticing-books-to-read-if-you-miss-the-harry-potter-series/)
 - [top 10 life changing books](https://books.allwomenstalk.com/books-that-will-change-your-life/)
-- [books becoming movies](https://movies.allwomenstalk.com/books-becoming-movies-in/)
+- [read everything](https://books.allwomenstalk.com/benefits-of-reading/)
 - [pitfalls of self publishing](https://books.allwomenstalk.com/common-pitfalls-of-self-publishing/)
+- [spooky books](https://books.allwomenstalk.com/spooky-books-perfect-for-halloween/)
 - [what to read after the hunger games](https://books.allwomenstalk.com/book-series-to-read-if-you-love-the-hunger-games/)
 - [literary classics for adults](https://books.allwomenstalk.com/classic-high-school-novels-you-should-read-again-as-an-adult/)
 - [leil lowndes goodreads](https://books.allwomenstalk.com/books-to-improve-your-relationships/)
-- [read everything](https://books.allwomenstalk.com/benefits-of-reading/)
-- [spooky books](https://books.allwomenstalk.com/spooky-books-perfect-for-halloween/)
+- [books becoming movies](https://movies.allwomenstalk.com/books-becoming-movies-in/)
 - [outlander like books](https://books.allwomenstalk.com/books-to-read-if-you-love-the-outlander-series/)
-- [5 Cool Vampire Books ...](https://twilight.allwomenstalk.com/5-cool-vampire-books/)
-- [7 Must Read Books for Teen Girls ...](https://allwomenstalk.com/7-must-read-books-for-teen-girls/)
+- [5 Cool Vampire Books](https://twilight.allwomenstalk.com/5-cool-vampire-books/)
+- [7 Must Read Books for Teen Girls](https://allwomenstalk.com/7-must-read-books-for-teen-girls/)
 
 ## Site Information
 

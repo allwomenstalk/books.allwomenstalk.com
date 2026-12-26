@@ -1,12 +1,12 @@
 ---
-title: "20 Delightfully Quirky Novels to Remind Us How Strange the World is ..."
-description: "'Geek Love' by Katherine Dunn; 'the Insides' by Jeremy P. Bushnell; 'the Ultimate Hitchhiker's Guide to the Galaxy' by Douglas Adams"
+title: "20 Delightfully Quirky Novels to Remind Us How Strange the World is"
+description: "com Their writers have skill in curating books into great lists. They've done it again with the one below."
 url: "https://books.allwomenstalk.com/delightfully-quirky-novels-to-remind-us-all-how-strange-the-world-is/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 20 Delightfully Quirky Novels to Remind Us How Strange the World is ...
+# 20 Delightfully Quirky Novels to Remind Us How Strange the World is
 
 One of my favorite places to source reading lists is definitely [Bustle.com](https://www.bustle.com/) Their writers have skill in curating books into great lists. They've done it again with the one below. If you're looking for a read that will take you away from the everyday, the norm, something to take you on a strange journey to, well, wherever, any of these will do it. This is a terrific collection of quirky novels, short stories and even a play.
 
@@ -134,18 +134,18 @@ Click Here To Buy_
 
 ## Related Posts
 
-- [skin short story](https://books.allwomenstalk.com/short-story-collections-for-girls-short-on-time/)
-- [best book boyfriend](https://books.allwomenstalk.com/best-books-to-read-for-girls-craving-a-bad-boy-fictional-boyfriend/)
-- [books for girls](https://books.allwomenstalk.com/books-all-girls-should-read-before-adulthood/)
-- [top 10 life changing books](https://books.allwomenstalk.com/books-that-will-change-your-life/)
-- [inspirational books to read](https://books.allwomenstalk.com/inspirational-books-successful-women-have-read/)
-- [mother reader](https://books.allwomenstalk.com/books-to-buy-your-mom-for-mothers-day-if-shes-a-reader/)
-- [harry potter miss](https://books.allwomenstalk.com/enticing-books-to-read-if-you-miss-the-harry-potter-series/)
-- [best bookstores in each state](https://books.allwomenstalk.com/the-ultimate-guide-to-the-best-bookstore-in-every-state/)
-- [heartbreaking books](https://books.allwomenstalk.com/heartbreaking-novels-to-bring-tears-to-your-eyes-for-girls-who-cant-resist-a-good-cry/)
 - [best short books](https://books.allwomenstalk.com/the-best-short-books-to-read-this-weekend-for-bookworms/)
-- [8 Books That Changed the World ...](https://lifestyle.allwomenstalk.com/books-that-changed-the-world/)
-- [8 Great Literary Lovers ...](https://love.allwomenstalk.com/great-literary-lovers/)
+- [best bookstores in each state](https://books.allwomenstalk.com/the-ultimate-guide-to-the-best-bookstore-in-every-state/)
+- [inspirational books to read](https://books.allwomenstalk.com/inspirational-books-successful-women-have-read/)
+- [books for girls](https://books.allwomenstalk.com/books-all-girls-should-read-before-adulthood/)
+- [skin short story](https://books.allwomenstalk.com/short-story-collections-for-girls-short-on-time/)
+- [mother reader](https://books.allwomenstalk.com/books-to-buy-your-mom-for-mothers-day-if-shes-a-reader/)
+- [heartbreaking books](https://books.allwomenstalk.com/heartbreaking-novels-to-bring-tears-to-your-eyes-for-girls-who-cant-resist-a-good-cry/)
+- [best book boyfriend](https://books.allwomenstalk.com/best-books-to-read-for-girls-craving-a-bad-boy-fictional-boyfriend/)
+- [harry potter miss](https://books.allwomenstalk.com/enticing-books-to-read-if-you-miss-the-harry-potter-series/)
+- [top 10 life changing books](https://books.allwomenstalk.com/books-that-will-change-your-life/)
+- [8 Books That Changed the World](https://lifestyle.allwomenstalk.com/books-that-changed-the-world/)
+- [8 Great Literary Lovers](https://love.allwomenstalk.com/great-literary-lovers/)
 
 ## Site Information
 

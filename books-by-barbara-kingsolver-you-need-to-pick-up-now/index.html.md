@@ -1,12 +1,12 @@
 ---
-title: "7 Books by Barbara Kingsolver You Need to Pick up Now ..."
-description: "The Poisonwood Bible; The Bean Trees; Pigs in Heaven; The Lacuna; Prodigal Summer"
+title: "7 Books by Barbara Kingsolver You Need to Pick up Now"
+description: "I love reading books by Barbara Kingsolver, to the point that her novels take pride of place in my collection."
 url: "https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 7 Books by Barbara Kingsolver You Need to Pick up Now ...
+# 7 Books by Barbara Kingsolver You Need to Pick up Now
 
 I love reading books by Barbara Kingsolver, to the point that her novels take pride of place in my collection. She's an excellent writer with a beautiful voice who isn't afraid to explore controversial areas. Whether she's taking you through the Belgian Congo, touring you through the beauty of Appalachia, or introducing you to the truth of the Cherokee Nation, you'll find yourself subtly – and not so subtly – changed after reading her novels. If you haven't read these books by Barbara Kingsolver, I hope you'll pick them up now.
 
@@ -42,18 +42,18 @@ Barbara Kingsolver is easily one of my favorite novelists, and not just because 
 
 ## Related Posts
 
-- [books of vampires](https://books.allwomenstalk.com/awesome-books-to-read-if-you-love-vampires/)
 - [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
-- [books for 13 yr old girls](https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/)
-- [memoirs about schizophrenia](https://books.allwomenstalk.com/memoirs-about-mental-illness-that-youve-got-to-read/)
 - [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
 - [after watched or after watching](https://books.allwomenstalk.com/reasons-why-its-okay-to-read-books-after-watching-the-movie/)
+- [books for 13 yr old girls](https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/)
+- [memoirs about schizophrenia](https://books.allwomenstalk.com/memoirs-about-mental-illness-that-youve-got-to-read/)
 - [best books on southeast asia history](https://books.allwomenstalk.com/fantastic-books-about-southeast-asia/)
-- [best place for audiobooks free](https://books.allwomenstalk.com/websites-for-free-audio-books/)
-- [kate spade great gatsby](https://fashion.allwomenstalk.com/accessories-inspired-by-books/)
 - [reading to your child every night](https://books.allwomenstalk.com/great-books-to-read-to-your-child-before-tucking-them-in-at-night/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
-- [7 John Irving Books You Should Read ...](https://allwomenstalk.com/7-john-irving-books-you-should-read/)
+- [books of vampires](https://books.allwomenstalk.com/awesome-books-to-read-if-you-love-vampires/)
+- [kate spade great gatsby](https://fashion.allwomenstalk.com/accessories-inspired-by-books/)
+- [best place for audiobooks free](https://books.allwomenstalk.com/websites-for-free-audio-books/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 John Irving Books You Should Read](https://allwomenstalk.com/7-john-irving-books-you-should-read/)
 
 ## Site Information
 

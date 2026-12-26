@@ -1,12 +1,12 @@
 ---
-title: "10 AWESOME Books THAT ARE Becoming Movies ..."
-description: "The Rhythm Section by Mark Burnell; The Knife of Never Letting Go by Patrick Ness; Where’d You Go, Bernadette by Maria Semple; Pet Sematary by Stephen King"
+title: "10 AWESOME Books THAT ARE Becoming Movies"
+description: "If there is something that you can always rely on in the world of cinema, it is that filmmakers love to get their ideas and inspiration from novels!"
 url: "https://books.allwomenstalk.com/books-becoming-movies-in-2019/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 10 AWESOME Books THAT ARE Becoming Movies ...
+# 10 AWESOME Books THAT ARE Becoming Movies
 
 If there is something that you can always rely on in the world of cinema, it is that filmmakers love to get their ideas and inspiration from novels! Some of the best movies ever made have been book adaptations, so there is no need to be snobby about them or bemoan the lack of original stories being told on the big screen. There is definitely room for both! Here are ten **books that are becoming movies in 2019**.
 
@@ -68,18 +68,18 @@ amazon.com_
 
 ## Related Posts
 
-- [Summer Reading: the River Cottage Meat Book](https://allwomenstalk.com/summer-reading-the-river-cottage-meat-book/)
-- [best books on online dating](https://love.allwomenstalk.com/love-at-few-clicks-books-about-online-dating/)
-- [Summer Reading: I'm Just Here for the Food](https://allwomenstalk.com/summer-reading-im-just-here-for-the-food/)
-- [Charleston Police Officer Writes Book on Dating .....](https://allwomenstalk.com/charleston-police-officer-writes-book-on-dating/)
-- [Weekend Reads](https://allwomenstalk.com/weekend-reads-product-girl/)
-- [harry potter therapy](https://books.allwomenstalk.com/why-reading-the-harry-potter-books-is-like-therapy/)
-- [Don't Shop without This Book!](https://allwomenstalk.com/dont-shop-without-this-book/)
-- [Summer Reading: Cupcakes!](https://allwomenstalk.com/summer-reading-cupcakes/)
-- [get caught reading](https://allwomenstalk.com/get-caught-reading/)
 - [book that changed the world](https://books.allwomenstalk.com/books-that-changed-the-world-2/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [harry potter therapy](https://books.allwomenstalk.com/why-reading-the-harry-potter-books-is-like-therapy/)
+- [best books on online dating](https://love.allwomenstalk.com/love-at-few-clicks-books-about-online-dating/)
+- [get caught reading](https://allwomenstalk.com/get-caught-reading/)
+- [Weekend Reads](https://allwomenstalk.com/weekend-reads-product-girl/)
+- [Don't Shop without This Book!](https://allwomenstalk.com/dont-shop-without-this-book/)
+- [Charleston Police Officer Writes Book on Dating](https://allwomenstalk.com/charleston-police-officer-writes-book-on-dating/)
+- [Summer Reading: the River Cottage Meat Book](https://allwomenstalk.com/summer-reading-the-river-cottage-meat-book/)
+- [Summer Reading: I'm Just Here for the Food](https://allwomenstalk.com/summer-reading-im-just-here-for-the-food/)
+- [Summer Reading: Cupcakes!](https://allwomenstalk.com/summer-reading-cupcakes/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
 
 ## Site Information
 

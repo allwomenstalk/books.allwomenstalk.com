@@ -1,12 +1,12 @@
 ---
-title: "7 Christmas Books to Read with Your Kids ..."
-description: "The Elf on the Shelf (adapted); Rudolph the Red Nosed Reindeer (adapted); Dream Snow by Eric Carle; How the Grinch Stole Christmas by Dr. Seuss"
+title: "7 Christmas Books to Read with Your Kids"
+description: "The list of Christmas books to read with your kids is likely endless, so it can be hard to make good choices."
 url: "https://books.allwomenstalk.com/christmas-books-to-read-with-your-kids/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 7 Christmas Books to Read with Your Kids ...
+# 7 Christmas Books to Read with Your Kids
 
 The list of Christmas books to read with your kids is likely endless, so it can be hard to make good choices. Store and library shelves are chock full of them this time of year, but some will be ones you or your kids don't like, while others will soon become treasures that you’ll read year after year. By choosing Christmas books to read with your kids that come recommended from other parents, you can quickly put together a set that you’ll turn to every time the holidays roll around. Here are some favorites I gathered among myself and my parent friends. I hope you find some new favorites on this list.
 
@@ -50,18 +50,18 @@ What’s your favorite Christmas book of all time? Please share any others that 
 
 ## Related Posts
 
-- [7 Struggles of Being a Bookworm ...](https://funny.allwomenstalk.com/struggles-of-being-a-bookworm/)
+- [Crack Open a Thrilling Post-Apocalyptic Novel over the Winter Break](https://books.allwomenstalk.com/thrilling-post-apocalyptic-novels-to-read-over-the-winter-break/)
+- [7 Best Books to Help You Master the Art of Happiness](https://books.allwomenstalk.com/best-books-to-help-you-master-the-art-of-happiness/)
 - [loreal paris riche le smoky timeless blue](https://books.allwomenstalk.com/series-to-speed-read-this-holiday-break/)
-- [7 Best Books to Help You Master the Art of Happine...](https://books.allwomenstalk.com/best-books-to-help-you-master-the-art-of-happiness/)
-- [7 YA Books That Flew off the Shelves in 2014 ...](https://books.allwomenstalk.com/ya-books-that-flew-off-the-shelves-in/)
-- [7 Brilliant Literary Walks to Follow in the Footst...](https://travel.allwomenstalk.com/brilliant-literary-walks-to-follow-in-the-footsteps-of-greatness/)
-- [Crack Open a Thrilling Post-Apocalyptic Novel over...](https://books.allwomenstalk.com/thrilling-post-apocalyptic-novels-to-read-over-the-winter-break/)
-- [7 Thrilling Novels Gone Girl Fans Will Adore ...](https://books.allwomenstalk.com/thrilling-novels-gone-girl-fans-will-adore/)
-- [literature classic romance novels](https://books.allwomenstalk.com/classic-books-about-love-every-girl-should-read-at-least-once/)
+- [7 YA Books That Flew off the Shelves in 2014](https://books.allwomenstalk.com/ya-books-that-flew-off-the-shelves-in/)
+- [7 Brilliant Literary Walks to Follow in the Footsteps of Greatness](https://travel.allwomenstalk.com/brilliant-literary-walks-to-follow-in-the-footsteps-of-greatness/)
+- [7 Thrilling Novels Gone Girl Fans Will Adore](https://books.allwomenstalk.com/thrilling-novels-gone-girl-fans-will-adore/)
+- [7 Struggles of Being a Bookworm](https://funny.allwomenstalk.com/struggles-of-being-a-bookworm/)
+- [7 Books to Read to Inspire You about Being a Woman in the Workplace](https://books.allwomenstalk.com/books-to-read-to-inspire-you-about-being-a-woman-in-the-workplace/)
 - [books every college student should read](https://books.allwomenstalk.com/essential-books-that-every-college-student-should-read/)
-- [7 Books to Read to Inspire You about Being a Woman...](https://books.allwomenstalk.com/books-to-read-to-inspire-you-about-being-a-woman-in-the-workplace/)
-- [7 Books for Your Child's Collection ...](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [literature classic romance novels](https://books.allwomenstalk.com/classic-books-about-love-every-girl-should-read-at-least-once/)
+- [7 Books for Your Child's Collection](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

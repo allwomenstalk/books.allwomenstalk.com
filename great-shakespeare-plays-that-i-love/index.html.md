@@ -1,12 +1,12 @@
 ---
-title: "7 Great Shakespeare Plays That I Love ..."
-description: "Hamlet; Macbeth; Henry V; Much Ado about Nothing; Twelfth Night"
+title: "7 Great Shakespeare Plays That I Love"
+description: "My high school teachers did an incredible job showing us great Shakespeare plays and learning to love them."
 url: "https://books.allwomenstalk.com/great-shakespeare-plays-that-i-love/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-02-05"
 ---
 
-# 7 Great Shakespeare Plays That I Love ...
+# 7 Great Shakespeare Plays That I Love
 
 My high school teachers did an incredible job showing us great Shakespeare plays and learning to love them. I’ve always been a fan of literature from “The Odyssey” to the Harry Potter series. Little did I know how much appreciation I would gain for, what many consider, one of the greatest writers of all time. These are some great Shakespeare plays I loved so much I wanted to share!
 
@@ -56,18 +56,18 @@ Shakespeare was an incredible writer and definitely earns his spot as one of the
 
 ## Related Posts
 
-- [7 Kids Movies You Can't Help but Love ...](https://movies.allwomenstalk.com/kids-movies-you-cant-help-but-love/)
-- [7 Movies That Are Turning 10 Years Old in 2014 ...](https://movies.allwomenstalk.com/movies-that-are-turning-years-old-in/)
+- [11 Most Memorable Philip Seymour Hoffman Movies](https://bilbr.com/most-memorable-philip-seymour-hoffman-movies/)
+- [7 Kids Movies You Can't Help but Love](https://movies.allwomenstalk.com/kids-movies-you-cant-help-but-love/)
+- [7 Top Jonah Hill Movies You Will End up Loving](https://7fun.net/top-jonah-hill-movies-you-will-end-up-loving/)
+- [7 New, Intriguing Documentaries to Watch This Year](https://bilbr.com/new-intriguing-documentaries-to-watch-this-year/)
+- [7 Travel Inspired Movies to Watch if You Can't Actually Travel](https://movies.allwomenstalk.com/travel-inspired-movies-to-watch-if-you-cant-actually-travel/)
+- [7 Fantastic Films Starring Ice Cube](https://7fun.net/fantastic-films-starring-ice-cube/)
+- [7 Movies That Are Turning 10 Years Old in 2014](https://movies.allwomenstalk.com/movies-that-are-turning-years-old-in/)
+- [9 of My Favorite Oscar Nominated Movies](https://movies.allwomenstalk.com/of-my-favorite-oscar-nominated-movies/)
 - [riche le stylo eye unforgettable](https://movies.allwomenstalk.com/movies-starring-real-life-couples-that-we-love/)
-- [7 Travel Inspired Movies to Watch if You Can't Act...](https://movies.allwomenstalk.com/travel-inspired-movies-to-watch-if-you-cant-actually-travel/)
-- [9 of My Favorite Oscar Nominated Movies ...](https://movies.allwomenstalk.com/of-my-favorite-oscar-nominated-movies/)
-- [7 New, Intriguing Documentaries to Watch This Year...](https://bilbr.com/new-intriguing-documentaries-to-watch-this-year/)
-- [11 Most Memorable Philip Seymour Hoffman Movies .....](https://bilbr.com/most-memorable-philip-seymour-hoffman-movies/)
-- [7 Fantastic Films Starring Ice Cube ...](https://7fun.net/fantastic-films-starring-ice-cube/)
-- [7 Amazing Movies Based on Classic Novels ...](https://movies.allwomenstalk.com/amazing-movies-based-on-classic-novels/)
-- [7 Top Jonah Hill Movies You Will End up Loving ...](https://7fun.net/top-jonah-hill-movies-you-will-end-up-loving/)
-- [7 of My Favorite Jane Austen Movies ...](https://lifestyle.allwomenstalk.com/of-my-favorite-jane-austen-movies/)
-- [7 Book Series I Love ...](https://allwomenstalk.com/7-book-series-i-love/)
+- [7 Amazing Movies Based on Classic Novels](https://movies.allwomenstalk.com/amazing-movies-based-on-classic-novels/)
+- [7 of My Favorite Jane Austen Movies](https://lifestyle.allwomenstalk.com/of-my-favorite-jane-austen-movies/)
+- [7 Book Series I Love](https://allwomenstalk.com/7-book-series-i-love/)
 
 ## Site Information
 

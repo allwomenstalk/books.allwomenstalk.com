@@ -1,12 +1,12 @@
 ---
-title: "7 Books Set in the 50s You Won't Be Able to Put down ..."
-description: "Wishing You Were Here by Catherine Chant; Catcher in the Rye by J.D. Salinger; Breakfast at Tifany’s by Truman Capote; Bunny Lake is Missing by Evelyn Piper"
+title: "7 Books Set in the 50s You Won't Be Able to Put down"
+description: "Some of us wish that we were born back in the 50s. Of course, things weren't as great back then as they seem."
 url: "https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-03-17"
 ---
 
-# 7 Books Set in the 50s You Won't Be Able to Put down ...
+# 7 Books Set in the 50s You Won't Be Able to Put down
 
 Some of us wish that we were born back in the 50s. Of course, things weren't as great back then as they seem. That's why it's better to read about the time period than to actually live through it. If you're a fan of poodle skirts and jukeboxes, then you'll enjoy these stories that are set in the 50s:
 
@@ -74,18 +74,18 @@ The 50s are an exciting time to read about, which is why these books are hard to
 
 ## Related Posts
 
-- [book themed bachelorette party](https://books.allwomenstalk.com/fun-fictional-books-about-bachelorette-parties/)
+- [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
+- [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
 - [cozy reads for winter](https://books.allwomenstalk.com/books-to-cozy-up-with-on-a-cold-winter-night/)
 - [novels set during christmas](https://books.allwomenstalk.com/read-these-novels-set-around-christmas-time/)
-- [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
-- [adult coloring books at michaels](https://lifestyle.allwomenstalk.com/adult-coloring-books-you-can-enjoy-at-any-age/)
-- [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
-- [funny adult picture books](https://books.allwomenstalk.com/hysterical-picture-books-for-adults/)
-- [movies like how to be single](https://books.allwomenstalk.com/read-these-books-before-they-become-movies-in/)
 - [bestseller books 2015](https://books.allwomenstalk.com/the-bestselling-books-from-every-woman-needs-to-read/)
+- [adult coloring books at michaels](https://lifestyle.allwomenstalk.com/adult-coloring-books-you-can-enjoy-at-any-age/)
+- [book themed bachelorette party](https://books.allwomenstalk.com/fun-fictional-books-about-bachelorette-parties/)
+- [funny adult picture books](https://books.allwomenstalk.com/hysterical-picture-books-for-adults/)
 - [funny inspirational books](https://books.allwomenstalk.com/inspirational-memoirs-thatll-also-make-you-laugh/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
-- [7 Must Read Literary Classics ...](https://allwomenstalk.com/7-must-read-literary-classics/)
+- [movies like how to be single](https://books.allwomenstalk.com/read-these-books-before-they-become-movies-in/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 Must Read Literary Classics](https://allwomenstalk.com/7-must-read-literary-classics/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Poems That Inspire Me to Write ..."
-description: "“Howl” – Allen Ginsberg; “Braggart” – Dorothy Parker; “Lady Lazarus” – Sylvia Plath; “the Waste Land” – T. S. Eliot; “This Be the Verse” – Philip Larkin"
+title: "8 Poems That Inspire Me to Write"
+description: "Truly inspiring poems have the power to lift you up, spark your emotions, and really make you think."
 url: "https://books.allwomenstalk.com/poems-that-inspire-me-to-write/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-06-17"
 ---
 
-# 8 Poems That Inspire Me to Write ...
+# 8 Poems That Inspire Me to Write
 
 Truly inspiring poems have the power to lift you up, spark your emotions, and really make you think. I've always turned to poetry for inspiration, not just when I'm happy, angry, or depressed, but also when I'm in need of inspiration to write. Good writers, whether they're poets or novelists, make me want to write better. So when I need a jolt, I'll turn to Janet Fitch, Thomas Harris, Jeff Lindsay, John Irving, F. Scott Fitzgerald, and similar writers – or I'll read over these inspiring poems that always make me want to write. (I apologize in advance for all the T. S. Eliot; he's my favorite.)
 
@@ -46,18 +46,18 @@ You can read whenever you need inspiration, whether you need something that will
 
 ## Related Posts
 
-- [dr seuss stand out quote](https://inspiration.allwomenstalk.com/insipiring-quotes-from-dr-seuss-to-live-by/)
-- [who is one person that you look up to and why](https://inspiration.allwomenstalk.com/inspirational-people-to-look-up-to/)
 - [hobgoblin quotes](https://books.allwomenstalk.com/well-known-quotes-you-probably-didnt-know-were-from-literature/)
-- [hold forever](https://inspiration.allwomenstalk.com/inspirational-memories-to-hold-onto-forever/)
-- [love quotes about dreams](https://inspiration.allwomenstalk.com/great-inspirational-quotes-about-following-your-dreams/)
-- [my wardrobe quotes](https://inspiration.allwomenstalk.com/quotes-to-hang-in-your-closet-for-inspiration/)
-- [tiger motivation quotes](https://fitness.allwomenstalk.com/motivational-workout-quotes-to-awaken-your-inner-tiger/)
 - [self love workout quotes](https://fitness.allwomenstalk.com/motivational-workout-quotes-that-will-change-your-life/)
 - [joybell c quotes](https://lifestyle.allwomenstalk.com/enlightening-quotes-to-hang-on-your-wall/)
+- [dr seuss stand out quote](https://inspiration.allwomenstalk.com/insipiring-quotes-from-dr-seuss-to-live-by/)
+- [hold forever](https://inspiration.allwomenstalk.com/inspirational-memories-to-hold-onto-forever/)
+- [who is one person that you look up to and why](https://inspiration.allwomenstalk.com/inspirational-people-to-look-up-to/)
+- [tiger motivation quotes](https://fitness.allwomenstalk.com/motivational-workout-quotes-to-awaken-your-inner-tiger/)
+- [my wardrobe quotes](https://inspiration.allwomenstalk.com/quotes-to-hang-in-your-closet-for-inspiration/)
+- [love quotes about dreams](https://inspiration.allwomenstalk.com/great-inspirational-quotes-about-following-your-dreams/)
 - [one's dignity may be assaulted quote](https://inspiration.allwomenstalk.com/inspirational-quotes-from-michael-j-fox-that-you-cant-help-but-love/)
-- [8 May Flowers to Celebrate ...](https://gardening.allwomenstalk.com/may-flowers-to-celebrate/)
-- [20 Most Romantic Love Poems ...](https://allwomenstalk.com/top-20-romantic-poems/)
+- [8 May Flowers to Celebrate](https://gardening.allwomenstalk.com/may-flowers-to-celebrate/)
+- [20 Most Romantic Love Poems](https://allwomenstalk.com/top-20-romantic-poems/)
 
 ## Site Information
 

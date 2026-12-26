@@ -1,12 +1,12 @@
 ---
-title: "10 Romance Books to Read if You Love Bad Boys ..."
-description: "Thoughtless by S.C. Stephens; Backstage Pass by Olivia Cunning; Undeniable by Madeline Sheehan; Rule: a Marked Man by Jay Crownover"
+title: "10 Romance Books to Read if You Love Bad Boys"
+description: "We all love bad boys. Of course, they usually don't make the best boyfriends."
 url: "https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 10 Romance Books to Read if You Love Bad Boys ...
+# 10 Romance Books to Read if You Love Bad Boys
 
 We all love bad boys. Of course, they usually don't make the best boyfriends. That's why you should aim to date a nice boy in real life, and stick to reading about sexy bad boys in your books. If you're interested in the idea, here are a few of the best romance books that contain bad boys:
 
@@ -94,18 +94,18 @@ There's something sexy about bad boys, which is why it's so exciting to read lov
 
 ## Related Posts
 
-- [funny adult picture books](https://books.allwomenstalk.com/hysterical-picture-books-for-adults/)
+- [cozy reads for winter](https://books.allwomenstalk.com/books-to-cozy-up-with-on-a-cold-winter-night/)
+- [novels set during christmas](https://books.allwomenstalk.com/read-these-novels-set-around-christmas-time/)
 - [bestseller books 2015](https://books.allwomenstalk.com/the-bestselling-books-from-every-woman-needs-to-read/)
-- [kindle paperwhite free books](https://books.allwomenstalk.com/kindle-secrets-thatll-make-reading-more-fun/)
+- [adult coloring books at michaels](https://lifestyle.allwomenstalk.com/adult-coloring-books-you-can-enjoy-at-any-age/)
+- [book themed bachelorette party](https://books.allwomenstalk.com/fun-fictional-books-about-bachelorette-parties/)
+- [funny adult picture books](https://books.allwomenstalk.com/hysterical-picture-books-for-adults/)
+- [funny inspirational books](https://books.allwomenstalk.com/inspirational-memoirs-thatll-also-make-you-laugh/)
 - [movies like how to be single](https://books.allwomenstalk.com/read-these-books-before-they-become-movies-in/)
 - [you.com how to write well](https://lifestyle.allwomenstalk.com/websites-thatll-make-you-a-better-writer/)
-- [cozy reads for winter](https://books.allwomenstalk.com/books-to-cozy-up-with-on-a-cold-winter-night/)
-- [book themed bachelorette party](https://books.allwomenstalk.com/fun-fictional-books-about-bachelorette-parties/)
-- [adult coloring books at michaels](https://lifestyle.allwomenstalk.com/adult-coloring-books-you-can-enjoy-at-any-age/)
-- [funny inspirational books](https://books.allwomenstalk.com/inspirational-memoirs-thatll-also-make-you-laugh/)
-- [novels set during christmas](https://books.allwomenstalk.com/read-these-novels-set-around-christmas-time/)
-- [5 Cool Vampire Books ...](https://twilight.allwomenstalk.com/5-cool-vampire-books/)
-- [7 Great Books about Dating ...](https://love.allwomenstalk.com/great-books-about-dating/)
+- [kindle paperwhite free books](https://books.allwomenstalk.com/kindle-secrets-thatll-make-reading-more-fun/)
+- [5 Cool Vampire Books](https://twilight.allwomenstalk.com/5-cool-vampire-books/)
+- [7 Great Books about Dating](https://love.allwomenstalk.com/great-books-about-dating/)
 
 ## Site Information
 

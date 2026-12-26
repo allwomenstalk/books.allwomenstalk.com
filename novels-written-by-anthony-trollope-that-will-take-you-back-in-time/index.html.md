@@ -1,12 +1,12 @@
 ---
-title: "7 Novels Written by Anthony Trollope That Will Take You Back in Time ..."
-description: "Miss Mackenzie; Ayala’s Angel; The Belton Estate; An Old Man’s Love; The Claverings"
+title: "7 Novels Written by Anthony Trollope That Will Take You Back in Time"
+description: "Several years ago I was in a used book store that had a large section devoted to novels written by Anthony Trollope."
 url: "https://books.allwomenstalk.com/novels-written-by-anthony-trollope-that-will-take-you-back-in-time/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Novels Written by Anthony Trollope That Will Take You Back in Time ...
+# 7 Novels Written by Anthony Trollope That Will Take You Back in Time
 
 Several years ago I was in a used book store that had a large section devoted to novels written by Anthony Trollope. On a whim I bought one of these books, and as soon as I started reading it I was so happy that I had bought it. Anthony Trollope was an English author who lived in the eighteen hundreds. Although not as well known today, he is considered to be one of the great Victorian authors, and ranks alongside the likes of Charles Dickens and Jane Austen. He was a hard-working man who traveled widely, with his travels reflected in his novels. His novels are often about the social dynamics of small English towns, and feature romance, politics, and family struggles. There are over 47 novels written by Anthony Trollope, and I am slowly reading all of them because I love his work so much. This is just a sampling of the many novels I have read and loved.
 
@@ -71,17 +71,17 @@ Anthony Trollope was an extremely talented author whose novels have stood the te
 ## Related Posts
 
 - [tuesdays with maurie](https://books.allwomenstalk.com/phenomenal-and-uplifting-authors-to-boost-your-mood/)
+- [tressie dolls](https://books.allwomenstalk.com/of-my-favorite-enid-blyton-stories-and-series/)
+- [day a novel](https://books.allwomenstalk.com/novels-with-stories-that-take-place-in-one-day/)
+- [bookstore aisle](https://books.allwomenstalk.com/aisles-of-the-bookstore-to-peruse/)
+- [interesting teen books](https://books.allwomenstalk.com/interesting-young-adult-novels-to-read/)
+- [loreal color riche stylo smoky silver couture](https://books.allwomenstalk.com/ways-to-celebrate-world-book-day/)
+- [books that every teenager should read](https://books.allwomenstalk.com/teen-novels-you-should-read-no-matter-your-age/)
 - [my favourite book little prince essay](https://books.allwomenstalk.com/reasons-why-everyone-should-read-the-little-prince/)
 - [healing books](https://books.allwomenstalk.com/best-books-on-healing-that-should-be-on-your-bookshelf/)
-- [tressie dolls](https://books.allwomenstalk.com/of-my-favorite-enid-blyton-stories-and-series/)
-- [interesting teen books](https://books.allwomenstalk.com/interesting-young-adult-novels-to-read/)
-- [day a novel](https://books.allwomenstalk.com/novels-with-stories-that-take-place-in-one-day/)
-- [loreal color riche stylo smoky silver couture](https://books.allwomenstalk.com/ways-to-celebrate-world-book-day/)
 - [judy blume fudge series order](https://books.allwomenstalk.com/amazing-books-by-judy-blume/)
-- [books that every teenager should read](https://books.allwomenstalk.com/teen-novels-you-should-read-no-matter-your-age/)
-- [bookstore aisle](https://books.allwomenstalk.com/aisles-of-the-bookstore-to-peruse/)
-- [8 Great Victorian Novelists ...](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
-- [7 Must Read Literary Classics ...](https://allwomenstalk.com/7-must-read-literary-classics/)
+- [8 Great Victorian Novelists](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
+- [7 Must Read Literary Classics](https://allwomenstalk.com/7-must-read-literary-classics/)
 
 ## Site Information
 

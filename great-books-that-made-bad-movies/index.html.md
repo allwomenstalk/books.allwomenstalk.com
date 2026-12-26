@@ -1,12 +1,12 @@
 ---
-title: "8 Great Books That Made Bad Movies ..."
-description: "The Bonfire of the Vanities; The Great Gatsby; Eragon; Gulliver's Travels; Queen of the Damned"
+title: "8 Great Books That Made Bad Movies"
+description: "There are so many great books that made bad movies that we have to wonder how excellent source material can be so different in cinematic form."
 url: "https://books.allwomenstalk.com/great-books-that-made-bad-movies/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-08-12"
 ---
 
-# 8 Great Books That Made Bad Movies ...
+# 8 Great Books That Made Bad Movies
 
 There are so many great books that made bad movies that we have to wonder how excellent source material can be so different in cinematic form. Many readers have been incensed to see books that they love being turned into poor movies. It's often due to the books being drastically changed by cutting out sections and making changes to suit the movie format. Sometimes it's bad casting or directing. Here are some of the great books that made bad movies …
 
@@ -62,18 +62,18 @@ Adapting books for cinema is something of a double-edged sword for movie makers.
 
 ## Related Posts
 
-- [books to read with your daughter](https://books.allwomenstalk.com/classic-books-to-read-with-your-daughter/)
-- [books about parties](https://books.allwomenstalk.com/books-for-theme-parties-your-guests-will-adore/)
-- [new england author](https://books.allwomenstalk.com/amazing-authors-whose-books-feature-new-england/)
-- [famous authors who were rejected](https://books.allwomenstalk.com/famous-authors-who-were-rejected-and-finally-made-it-big/)
 - [great book characters](https://books.allwomenstalk.com/famous-book-characters-that-inspire-me-every-day/)
-- [classic boy books](https://books.allwomenstalk.com/classic-books-to-read-with-your-son/)
-- [best book to boost confidence](https://books.allwomenstalk.com/amazing-books-that-boost-self-confidence/)
-- [benefits of reading science fiction](https://books.allwomenstalk.com/important-reasons-to-read-science-fiction-novels/)
-- [imagination stories](https://books.allwomenstalk.com/short-stories-that-will-get-your-imagination-going/)
 - [stephen kingg](https://books.allwomenstalk.com/authors-id-love-to-have-a-conversation-with/)
-- [8 Most Evil Movie Villains of All Time ...](https://movies.allwomenstalk.com/8-most-evil-movie-villains-of-all-time/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [books about parties](https://books.allwomenstalk.com/books-for-theme-parties-your-guests-will-adore/)
+- [famous authors who were rejected](https://books.allwomenstalk.com/famous-authors-who-were-rejected-and-finally-made-it-big/)
+- [new england author](https://books.allwomenstalk.com/amazing-authors-whose-books-feature-new-england/)
+- [imagination stories](https://books.allwomenstalk.com/short-stories-that-will-get-your-imagination-going/)
+- [best book to boost confidence](https://books.allwomenstalk.com/amazing-books-that-boost-self-confidence/)
+- [books to read with your daughter](https://books.allwomenstalk.com/classic-books-to-read-with-your-daughter/)
+- [classic boy books](https://books.allwomenstalk.com/classic-books-to-read-with-your-son/)
+- [benefits of reading science fiction](https://books.allwomenstalk.com/important-reasons-to-read-science-fiction-novels/)
+- [8 Most Evil Movie Villains of All Time](https://movies.allwomenstalk.com/8-most-evil-movie-villains-of-all-time/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
 
 ## Site Information
 

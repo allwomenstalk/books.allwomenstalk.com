@@ -1,12 +1,12 @@
 ---
-title: "The Most Toxic Relationships in Literature ..."
-description: "Romeo and Juliet; Catherine and Heathcliff; Amy and Nick; Jaime and Cercei; Hester and Dimmesdale"
+title: "The Most Toxic Relationships in Literature"
+description: "Ever wondered what the most toxic relationships in literature are?"
 url: "https://books.allwomenstalk.com/the-most-toxic-relationships-in-literature/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# The Most Toxic Relationships in Literature ...
+# The Most Toxic Relationships in Literature
 
 Ever wondered what **the most toxic relationships in literature** are? The world of literature is filled with every kind of story, character and theme you can possibly imagine. It can be read for a good old-fashioned dose of escapism, but it can also be used to explore narratives that are controversial, uncomfortable and dare we say, toxic? It might say something about our obsessions and guilty pleasures as people, but it would be fair to say that some of the most talked about and most memorable relationships in literature have been some of the most twisted and toxic. Whether your favourite genre is romance, fantasy, drama or horror, there are always terrible but tantalising toxic relationships to get involved with over the course of a few hundred pages! To give you a taste, here are some of **the most toxic relationships in literature**.
 
@@ -46,18 +46,18 @@ $10.99 at amazon.com_
 
 ## Related Posts
 
-- [womens wellness books](https://books.allwomenstalk.com/wellness-books-every-woman-should-read/)
-- [instagram book club](https://books.allwomenstalk.com/find-your-next-read-from-suggestions-in-these-instagram-book-clubs/)
 - [charles bukowski movies](https://inspiration.allwomenstalk.com/the-laughing-heart-by-charles-bukowski/)
 - [erin hanson poems book](https://inspiration.allwomenstalk.com/her-books-and-stories-by-erin-hanson/)
-- [best libraries in world](https://books.allwomenstalk.com/best-libraries-in-the-world/)
-- [donna tarte](https://books.allwomenstalk.com/must-read-books-in/)
 - [book reading hacks](https://books.allwomenstalk.com/reading-hacks-all-bookworms-should-know/)
+- [donna tarte](https://books.allwomenstalk.com/must-read-books-in/)
 - [books hard to put down](https://books.allwomenstalk.com/books-youll-find-hard-to-put-down/)
 - [popular romance novel authors](https://books.allwomenstalk.com/romance-authors-you-should-read/)
 - [the best place to read](https://books.allwomenstalk.com/the-best-places-to-read/)
+- [best libraries in world](https://books.allwomenstalk.com/best-libraries-in-the-world/)
+- [instagram book club](https://books.allwomenstalk.com/find-your-next-read-from-suggestions-in-these-instagram-book-clubs/)
+- [womens wellness books](https://books.allwomenstalk.com/wellness-books-every-woman-should-read/)
 - [Toxic Relationships - Hope and Renewal](https://allwomenstalk.com/toxic-relationships-hope-and-renewal/)
-- [When Obsessive Love Turns to Freaky Fatal Attracti...](https://allwomenstalk.com/when-obsessive-love-turns-to-freaky-fatal-attraction/)
+- [When Obsessive Love Turns to Freaky Fatal Attraction](https://allwomenstalk.com/when-obsessive-love-turns-to-freaky-fatal-attraction/)
 
 ## Site Information
 

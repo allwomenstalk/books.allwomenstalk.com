@@ -1,9 +1,9 @@
 ---
 title: "7 Plays That are Funny: The Best Humorous Plays to Read for a Laugh"
-description: "The Importance of Being Earnest; A Midsummer Night’s Dream; Private Lives; Tartuffe; The School for Scandal"
+description: "Whether you're a lifelong theater buff or just looking for a new way to enjoy literature, there’s something uniquely charming about reading a play."
 url: "https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2026-06-16"
 ---
 
 # 7 Plays That are Funny: The Best Humorous Plays to Read for a Laugh
@@ -76,18 +76,18 @@ Plays can be just as enjoyable when they’re read as when they’re watched. Th
 
 ## Related Posts
 
-- [kate spade great gatsby](https://fashion.allwomenstalk.com/accessories-inspired-by-books/)
-- [books for 13 yr old girls](https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/)
-- [books of vampires](https://books.allwomenstalk.com/awesome-books-to-read-if-you-love-vampires/)
-- [memoirs about schizophrenia](https://books.allwomenstalk.com/memoirs-about-mental-illness-that-youve-got-to-read/)
-- [after watched or after watching](https://books.allwomenstalk.com/reasons-why-its-okay-to-read-books-after-watching-the-movie/)
-- [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
-- [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
 - [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
-- [reading to your child every night](https://books.allwomenstalk.com/great-books-to-read-to-your-child-before-tucking-them-in-at-night/)
+- [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
+- [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
+- [after watched or after watching](https://books.allwomenstalk.com/reasons-why-its-okay-to-read-books-after-watching-the-movie/)
+- [books for 13 yr old girls](https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/)
+- [memoirs about schizophrenia](https://books.allwomenstalk.com/memoirs-about-mental-illness-that-youve-got-to-read/)
 - [best books on southeast asia history](https://books.allwomenstalk.com/fantastic-books-about-southeast-asia/)
-- [7 Hilarious Comedies to Rent ...](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
-- [7 Good Comedies to Watch with Friends ...](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
+- [reading to your child every night](https://books.allwomenstalk.com/great-books-to-read-to-your-child-before-tucking-them-in-at-night/)
+- [books of vampires](https://books.allwomenstalk.com/awesome-books-to-read-if-you-love-vampires/)
+- [kate spade great gatsby](https://fashion.allwomenstalk.com/accessories-inspired-by-books/)
+- [7 Hilarious Comedies to Rent](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
+- [7 Good Comedies to Watch with Friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
 
 ## Site Information
 

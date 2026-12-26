@@ -1,12 +1,12 @@
 ---
-title: "7 Novels That Are Scarier than Any Horror Movie ..."
-description: "Ticktock by Dean Koontz; The Silence of the Lambs by Thomas Harris; Hell House by Richard Matheson; House of Leaves by Mark Z. Danielewski"
+title: "7 Novels That Are Scarier than Any Horror Movie"
+description: "If you love horror movies and haunted houses, then you need to read some scary novels, too!"
 url: "https://books.allwomenstalk.com/novels-that-are-scarier-than-any-horror-movie/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-02-19"
 ---
 
-# 7 Novels That Are Scarier than Any Horror Movie ...
+# 7 Novels That Are Scarier than Any Horror Movie
 
 If you love horror movies and haunted houses, then you need to read some scary novels, too! Even though nothing will be able to jump out at you, they'll still be able to terrify you. If you want to be extra scared, make sure that you read them while you're all alone at night. If you think you're ready, here are some of the best books that will cause your skin to crawl:
 
@@ -57,17 +57,17 @@ Books can be just as scary as any movie could ever be. If you don't believe it, 
 ## Related Posts
 
 - [quotes about book clubs](https://books.allwomenstalk.com/things-to-love-about-book-clubs/)
-- [tragic love stories in literature](https://books.allwomenstalk.com/of-literatures-most-tragic-couples/)
+- [classic books teens](https://books.allwomenstalk.com/classic-books-every-teen-should-read/)
+- [books for teenage guys who don't like to read](https://books.allwomenstalk.com/books-for-teens-who-dont-like-ya-novels/)
 - [websites for used books](https://books.allwomenstalk.com/websites-to-buy-super-cheap-books-youll-love/)
-- [authors like jhumpa lahiri](https://books.allwomenstalk.com/indian-authors-you-must-absolutely-read-this-year-even-if-you-arent-indian/)
+- [art projects with old books](https://diy.allwomenstalk.com/hello-bookworm-fantastic-diy-projects-with-old-books/)
+- [tragic love stories in literature](https://books.allwomenstalk.com/of-literatures-most-tragic-couples/)
+- [devastating books](https://books.allwomenstalk.com/books-guaranteed-to-make-you-feel-uncomfortable/)
 - [best books for animal lovers](https://books.allwomenstalk.com/must-read-books-for-animal-lovers/)
 - [q&a a day 5 year journal](https://books.allwomenstalk.com/unique-paperback-books-that-allow-you-to-write-in-them/)
-- [classic books teens](https://books.allwomenstalk.com/classic-books-every-teen-should-read/)
-- [devastating books](https://books.allwomenstalk.com/books-guaranteed-to-make-you-feel-uncomfortable/)
-- [art projects with old books](https://diy.allwomenstalk.com/hello-bookworm-fantastic-diy-projects-with-old-books/)
-- [books for teenage guys who don't like to read](https://books.allwomenstalk.com/books-for-teens-who-dont-like-ya-novels/)
-- [7 Scariest Stephen King Novels ...](https://allwomenstalk.com/7-scariest-stephen-king-novels/)
-- [7 Scariest Stephen King Movies ...](https://allwomenstalk.com/7-scariest-stephen-king-movies/)
+- [authors like jhumpa lahiri](https://books.allwomenstalk.com/indian-authors-you-must-absolutely-read-this-year-even-if-you-arent-indian/)
+- [7 Scariest Stephen King Novels](https://allwomenstalk.com/7-scariest-stephen-king-novels/)
+- [7 Scariest Stephen King Movies](https://allwomenstalk.com/7-scariest-stephen-king-movies/)
 
 ## Site Information
 

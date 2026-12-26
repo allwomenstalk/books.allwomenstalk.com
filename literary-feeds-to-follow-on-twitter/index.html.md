@@ -1,12 +1,12 @@
 ---
-title: "9 Literary Feeds You Need to Follow on Twitter ..."
-description: "@MaudNewton; @Litchat; @guardianbooks; @Disneywords; @Electriclit"
+title: "9 Literary Feeds You Need to Follow on Twitter"
+description: "If you’re a book lover you might think you can’t get a reading fix from 140 characters, but Twitter literary feeds will give you great access for your…"
 url: "https://books.allwomenstalk.com/literary-feeds-to-follow-on-twitter/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 9 Literary Feeds You Need to Follow on Twitter ...
+# 9 Literary Feeds You Need to Follow on Twitter
 
 If you’re a book lover you might think you can’t get a reading fix from 140 characters, but Twitter literary feeds will give you great access for your next great reading adventure. Twitter literary feeds come from avid readers, critics, writers, reviewers and just about anyone with a passion for the written word. Check out these fellow book lovers to follow on Twitter.
 
@@ -50,18 +50,18 @@ Have you got some favorite Twitter feeds for book lovers to share?
 
 ## Related Posts
 
+- [good mystery series](https://books.allwomenstalk.com/awesome-mystery-book-series-with-recurring-characters/)
 - [burned by love movie](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
 - [20 something book](https://books.allwomenstalk.com/absolutely-amazing-books-to-read-in-your-20s/)
-- [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
-- [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
-- [good mystery series](https://books.allwomenstalk.com/awesome-mystery-book-series-with-recurring-characters/)
-- [books on compulsive eating](https://books.allwomenstalk.com/amazing-books-for-disordered-eating/)
-- [xaviera hollander books pdf](https://books.allwomenstalk.com/provocative-novels-you-might-not-want-to-read-in-public/)
-- [hottest game characters male](https://books.allwomenstalk.com/hottest-male-book-characters-i-wish-were-real/)
 - [best victorian novel](https://books.allwomenstalk.com/victorian-novels-worth-reading/)
+- [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
+- [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
+- [books on compulsive eating](https://books.allwomenstalk.com/amazing-books-for-disordered-eating/)
+- [hottest game characters male](https://books.allwomenstalk.com/hottest-male-book-characters-i-wish-were-real/)
+- [xaviera hollander books pdf](https://books.allwomenstalk.com/provocative-novels-you-might-not-want-to-read-in-public/)
 - [famous mystery detectives](https://books.allwomenstalk.com/greatest-fictional-detectives-that-you-should-read-about/)
-- [5 Gastro-Terrific Posts to BlogStalk...](https://allwomenstalk.com/5-gastro-terrific-posts-to-blogstalk/)
-- [17 Best Lifestyle Blogs ...](https://allwomenstalk.com/7-best-lifestyle-blogs/)
+- [5 Gastro-Terrific Posts to BlogStalk](https://allwomenstalk.com/5-gastro-terrific-posts-to-blogstalk/)
+- [17 Best Lifestyle Blogs](https://allwomenstalk.com/7-best-lifestyle-blogs/)
 
 ## Site Information
 

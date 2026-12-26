@@ -1,12 +1,12 @@
 ---
-title: "7 Lessons We Can Learn from Jane Austen Today ..."
-description: "The Importance of Having an Open Mind; Don't Believe Everything You Hear; True Friends Will Be Honest with You; Don't Rely on First Impressions"
+title: "7 Lessons We Can Learn from Jane Austen Today"
+description: "She may have been from another century but there are still a lot of lessons we can learn from Jane Austen."
 url: "https://books.allwomenstalk.com/lessons-we-can-learn-from-jane-austen-today/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Lessons We Can Learn from Jane Austen Today ...
+# 7 Lessons We Can Learn from Jane Austen Today
 
 She may have been from another century but there are still a lot of lessons we can learn from Jane Austen. I love her novels and I find that they're books you can come back to over and over again and still enjoy them. After all, didn't Italo Calvino say that 'a classic is a book that has never finished saying what it has to say'? With that thought in mind, I wanted to write a post on the lessons we can learn from Jane Austen and her books today, and why you shouldn't be put off by the 'classic' label if you haven't yet read them, because they're romantic, funny and surprisingly easy reading.
 
@@ -42,18 +42,18 @@ Jane Austen's work may seem outdated to some now but as you can see, we can stil
 
 ## Related Posts
 
-- [not worth my energy meaning](https://inspiration.allwomenstalk.com/things-that-are-not-worth-getting-upset-about/)
 - [mary poppins i never explain anything](https://inspiration.allwomenstalk.com/lessons-you-can-learn-from-mary-poppins/)
-- [funny points to ponder](https://funny.allwomenstalk.com/hysterical-unanswerable-questions-to-ponder-about-life/)
-- [colorgenics cube test](https://inspiration.allwomenstalk.com/personality-tests-you-can-take-online/)
-- [true facts about friendship](https://lifestyle.allwomenstalk.com/friendship-myths-that-arent-true/)
-- [garfield sarcastic quotes](https://funny.allwomenstalk.com/garfield-inspired-quotes-for-when-youre-feeling-lazy/)
-- [how to stop the fear of missing out](https://inspiration.allwomenstalk.com/ways-to-fight-fomo-fear-of-missing-out/)
-- [is being vulnerable a good thing](https://inspiration.allwomenstalk.com/surprising-benefits-of-being-vulnerable/)
 - [people are quick to judge](https://inspiration.allwomenstalk.com/categories-of-people-we-shouldnt-be-so-quick-to-judge/)
+- [true facts about friendship](https://lifestyle.allwomenstalk.com/friendship-myths-that-arent-true/)
+- [colorgenics cube test](https://inspiration.allwomenstalk.com/personality-tests-you-can-take-online/)
+- [how to stop the fear of missing out](https://inspiration.allwomenstalk.com/ways-to-fight-fomo-fear-of-missing-out/)
+- [funny points to ponder](https://funny.allwomenstalk.com/hysterical-unanswerable-questions-to-ponder-about-life/)
+- [not worth my energy meaning](https://inspiration.allwomenstalk.com/things-that-are-not-worth-getting-upset-about/)
+- [is being vulnerable a good thing](https://inspiration.allwomenstalk.com/surprising-benefits-of-being-vulnerable/)
+- [garfield sarcastic quotes](https://funny.allwomenstalk.com/garfield-inspired-quotes-for-when-youre-feeling-lazy/)
 - [glisters](https://lifestyle.allwomenstalk.com/things-that-prove-all-that-glisters-is-gold/)
-- [7 Life Lessons You Can Learn from the Great Gatsby...](https://lifestyle.allwomenstalk.com/life-lessons-you-can-learn-from-the-great-gatsby/)
-- [7 Love Lessons We Can Learn from Celebrities ...](https://7fun.net/love-lessons-we-can-learn-from-celebrities/)
+- [7 Life Lessons You Can Learn from the Great Gatsby](https://lifestyle.allwomenstalk.com/life-lessons-you-can-learn-from-the-great-gatsby/)
+- [7 Love Lessons We Can Learn from Celebrities](https://7fun.net/love-lessons-we-can-learn-from-celebrities/)
 
 ## Site Information
 

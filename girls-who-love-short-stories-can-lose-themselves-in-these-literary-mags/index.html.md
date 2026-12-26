@@ -1,12 +1,12 @@
 ---
-title: "Girls Who Love Short Stories Can Lose Themselves in These Literary Mags ..."
-description: "Carve Magazine; American Short Fiction; HOOT Review; Clarkes World; Glimmer Train Press"
+title: "Girls Who Love Short Stories Can Lose Themselves in These Literary Mags"
+description: "Novels are great but if you’re like me, you set out with the intention of just reading a chapter, which then becomes two, then three and before you know…"
 url: "https://books.allwomenstalk.com/girls-who-love-short-stories-can-lose-themselves-in-these-literary-mags/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Girls Who Love Short Stories Can Lose Themselves in These Literary Mags ...
+# Girls Who Love Short Stories Can Lose Themselves in These Literary Mags
 
 Novels are great but if you’re like me, you set out with the intention of just reading a chapter, which then becomes two, then three and before you know it you’ve read the whole book and it’s 4am. Short stories are the perfect solution for girls who love to read because you can complete them in a short time. That means they’re ideal for lunch breaks or short burst reading. One of the best ways to keep on replenishing your supply of short stories is literary magazines. Not only do you get a variety of genres but you’re also supporting new writers.
 
@@ -59,18 +59,18 @@ Literary magazines are a truly great way to feed your reading addiction.
 
 ## Related Posts
 
-- [books like slaughterhouse five](https://books.allwomenstalk.com/books-you-wont-find-on-a-syllabus-that-every-teenager-should-read/)
+- [11 Great Books to Teach Fierce Feminist Life Lessons](https://books.allwomenstalk.com/books-with-fierce-feminist-life-lessons/)
+- [10 Summer Reads for Girls Who Love Adventure Stories](https://books.allwomenstalk.com/summer-reads-for-girls-who-love-adventure/)
 - [lee hyeon seo memoir](https://books.allwomenstalk.com/autobiography-lovers-will-love-to-read-these-memoirs/)
-- [Riveting 🤗 Psychological Novels for Girls Who Lov...](https://books.allwomenstalk.com/riveting-psychological-novels-for-girls-who-love-a-good-book/)
-- [10 Summer Reads for Girls Who Love Adventure Stori...](https://books.allwomenstalk.com/summer-reads-for-girls-who-love-adventure/)
+- [books like slaughterhouse five](https://books.allwomenstalk.com/books-you-wont-find-on-a-syllabus-that-every-teenager-should-read/)
 - [books that are being turned into movies](https://movies.allwomenstalk.com/remarkable-books-that-are-being-made-into-movies/)
-- [books that girls like](https://books.allwomenstalk.com/books-that-will-change-your-life-for-girls-who-love-to-read/)
-- [uplifting books for women](https://books.allwomenstalk.com/uplifting-books-for-women-who-need-to-turbo-charge-their-mood/)
-- [11 Great Books to Teach Fierce Feminist Life Lesso...](https://books.allwomenstalk.com/books-with-fierce-feminist-life-lessons/)
 - [best non fiction books to read on vacation](https://books.allwomenstalk.com/ultimate-non-fiction-books-to-read-before-summer-is-out/)
-- [Take a Tour of America through the Eyes of a Book ...](https://books.allwomenstalk.com/take-a-tour-of-america-through-the-eyes-of-a-book-for-all-the-literary-lovers-out-there/)
-- [Fantastic Books Written by Your Favorite Funny Wom...](https://books.allwomenstalk.com/books-by-funny-women-you-must-read-soon/)
-- [The Best Beach Reads for Girls in Their Twenties ....](https://books.allwomenstalk.com/the-best-beach-reads-for-girls-in-their-twenties/)
+- [uplifting books for women](https://books.allwomenstalk.com/uplifting-books-for-women-who-need-to-turbo-charge-their-mood/)
+- [books that girls like](https://books.allwomenstalk.com/books-that-will-change-your-life-for-girls-who-love-to-read/)
+- [Riveting 🤗 Psychological Novels for Girls Who Love a Good Book](https://books.allwomenstalk.com/riveting-psychological-novels-for-girls-who-love-a-good-book/)
+- [Take a Tour of America through the Eyes of a Book for All the Literary Lovers out There](https://books.allwomenstalk.com/take-a-tour-of-america-through-the-eyes-of-a-book-for-all-the-literary-lovers-out-there/)
+- [Fantastic Books Written by Your Favorite Funny Women](https://books.allwomenstalk.com/books-by-funny-women-you-must-read-soon/)
+- [The Best Beach Reads for Girls in Their Twenties](https://books.allwomenstalk.com/the-best-beach-reads-for-girls-in-their-twenties/)
 
 ## Site Information
 

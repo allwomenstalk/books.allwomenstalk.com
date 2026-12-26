@@ -1,12 +1,12 @@
 ---
-title: "Books to Read for Women Curious about Women's Rights ..."
-description: "Jailed to Freedom: American Women Win the Vote by Doris Stevens; The Future of Feminism by Sylvia Walby"
+title: "Books to Read for Women Curious about Women's Rights"
+description: "I don’t know if it’s just me but it seems that equality and women’s rights is quite high on the media agenda in recent months."
 url: "https://books.allwomenstalk.com/read-these-books-to-learn-more-about-womens-rights/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-02-01"
 ---
 
-# Books to Read for Women Curious about Women's Rights ...
+# Books to Read for Women Curious about Women's Rights
 
 I don’t know if it’s just me but it seems that equality and women’s rights is quite high on the media agenda in recent months. Women always know this issue is out there but the media has given more and extensive coverage to bring attention to what is only right and proper – that women are considered equal to men in all ways. This has made me realize that I need (and want) to know more about the issue and I’ve got a reading list of books about women’s rights to share with you.
 
@@ -166,18 +166,18 @@ Happy reading ladies!
 
 ## Related Posts
 
-- [10 Quick and Quirky 🤗 Reads for Women Who Love a ...](https://books.allwomenstalk.com/quick-and-quirky-reads-for-women-who-love-to-laugh/)
-- [11 Great Books to Teach Fierce Feminist Life Lesso...](https://books.allwomenstalk.com/books-with-fierce-feminist-life-lessons/)
-- [uplifting books for women](https://books.allwomenstalk.com/uplifting-books-for-women-who-need-to-turbo-charge-their-mood/)
-- [best non fiction books to read on vacation](https://books.allwomenstalk.com/ultimate-non-fiction-books-to-read-before-summer-is-out/)
-- [books that are being turned into movies](https://movies.allwomenstalk.com/remarkable-books-that-are-being-made-into-movies/)
-- [books like slaughterhouse five](https://books.allwomenstalk.com/books-you-wont-find-on-a-syllabus-that-every-teenager-should-read/)
-- [Girls Who Love Short Stories Can Lose Themselves i...](https://books.allwomenstalk.com/girls-who-love-short-stories-can-lose-themselves-in-these-literary-mags/)
-- [10 Summer Reads for Girls Who Love Adventure Stori...](https://books.allwomenstalk.com/summer-reads-for-girls-who-love-adventure/)
-- [books that girls like](https://books.allwomenstalk.com/books-that-will-change-your-life-for-girls-who-love-to-read/)
+- [10 Quick and Quirky 🤗 Reads for Women Who Love a Good Laugh](https://books.allwomenstalk.com/quick-and-quirky-reads-for-women-who-love-to-laugh/)
+- [Girls Who Love Short Stories Can Lose Themselves in These Literary Mags](https://books.allwomenstalk.com/girls-who-love-short-stories-can-lose-themselves-in-these-literary-mags/)
+- [11 Great Books to Teach Fierce Feminist Life Lessons](https://books.allwomenstalk.com/books-with-fierce-feminist-life-lessons/)
+- [10 Summer Reads for Girls Who Love Adventure Stories](https://books.allwomenstalk.com/summer-reads-for-girls-who-love-adventure/)
 - [lee hyeon seo memoir](https://books.allwomenstalk.com/autobiography-lovers-will-love-to-read-these-memoirs/)
-- [7 Modern Feminism Books You Need to Read ...](https://lifestyle.allwomenstalk.com/modern-feminism-books-you-need-to-read/)
-- [7 Insanely Inspiring Books for Girls Who Need to K...](https://books.allwomenstalk.com/books-about-creativity-to-inspire-you/)
+- [books like slaughterhouse five](https://books.allwomenstalk.com/books-you-wont-find-on-a-syllabus-that-every-teenager-should-read/)
+- [books that are being turned into movies](https://movies.allwomenstalk.com/remarkable-books-that-are-being-made-into-movies/)
+- [best non fiction books to read on vacation](https://books.allwomenstalk.com/ultimate-non-fiction-books-to-read-before-summer-is-out/)
+- [uplifting books for women](https://books.allwomenstalk.com/uplifting-books-for-women-who-need-to-turbo-charge-their-mood/)
+- [books that girls like](https://books.allwomenstalk.com/books-that-will-change-your-life-for-girls-who-love-to-read/)
+- [7 Modern Feminism Books You Need to Read](https://lifestyle.allwomenstalk.com/modern-feminism-books-you-need-to-read/)
+- [7 Insanely Inspiring Books for Girls Who Need to Kickstart Their Creativity](https://books.allwomenstalk.com/books-about-creativity-to-inspire-you/)
 
 ## Site Information
 

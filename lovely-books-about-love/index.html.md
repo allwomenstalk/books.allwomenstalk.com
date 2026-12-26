@@ -1,12 +1,12 @@
 ---
-title: "7 Lovely Books about Love ..."
-description: "Other People’s Love Letters; Love Letters of Great Men; Data, a Love Story; Dear Old Love; Missed Connections: Love, Lost and Found"
+title: "7 Lovely Books about Love"
+description: "Who doesn’t love to read books about love?"
 url: "https://books.allwomenstalk.com/lovely-books-about-love/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Lovely Books about Love ...
+# 7 Lovely Books about Love
 
 Who doesn’t love to read books about love? Whether they’re about being in love, being in “friend-love,” or even simply the one that got away, everyone loves to read books about love. I personally love to read books about love, but I also think that these books in particular are great to keep on your coffee table. Most are easy to flip through, and they get conversations started when you have friends over. Whether you love to read about love, or are simply looking for some interesting books to add to your coffee table collection, there are more than a few books that should make their way into your Amazon shopping cart on this list.
 
@@ -63,18 +63,18 @@ What’s your favorite book about love? Have you read any of these? I really lov
 
 ## Related Posts
 
+- [famous writers of european literature](https://books.allwomenstalk.com/great-names-in-classic-european-literature/)
+- [qhere the heart is](https://books.allwomenstalk.com/reasons-you-should-read-billie-letts-where-the-heart-is/)
+- [other authors like james patterson](https://books.allwomenstalk.com/authors-with-breathtaking-mysteries-youve-got-to-try/)
 - [the storyteller's daughter](https://books.allwomenstalk.com/reasons-why-you-should-read-the-storytellers-daughter/)
 - [poems about ocd](https://books.allwomenstalk.com/poems-by-maggie-royer-that-you-have-to-read/)
-- [watch kite runner](https://books.allwomenstalk.com/reasons-you-should-read-the-kite-runner-today/)
-- [other authors like james patterson](https://books.allwomenstalk.com/authors-with-breathtaking-mysteries-youve-got-to-try/)
 - [young king of the black isles](https://books.allwomenstalk.com/wonderous-stories-from-nights/)
 - [best sharpe book](https://books.allwomenstalk.com/tom-sharpe-novels-that-will-put-a-smile-on-your-face/)
-- [qhere the heart is](https://books.allwomenstalk.com/reasons-you-should-read-billie-letts-where-the-heart-is/)
 - [what inspires an author](https://books.allwomenstalk.com/of-my-favorite-authors-that-have-inspired-me/)
-- [famous writers of european literature](https://books.allwomenstalk.com/great-names-in-classic-european-literature/)
+- [watch kite runner](https://books.allwomenstalk.com/reasons-you-should-read-the-kite-runner-today/)
 - [yoga for women's health](https://books.allwomenstalk.com/brilliant-books-about-yoga-for-women/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [7 Book Series I Love ...](https://allwomenstalk.com/7-book-series-i-love/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [7 Book Series I Love](https://allwomenstalk.com/7-book-series-i-love/)
 
 ## Site Information
 

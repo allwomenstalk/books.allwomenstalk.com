@@ -1,9 +1,9 @@
 ---
 title: "7 Famous New England Authors and Their Iconic Novels Set in the Region"
-description: "Stephen King; John Irving; Wally Lamb; Grace Metalious; Nathaniel Hawthorne"
+description: "There are many famous New England authors whose books feature New England, some of them perpetually enchanted by the haunted landscape and others briefly…"
 url: "https://books.allwomenstalk.com/amazing-authors-whose-books-feature-new-england/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2026-08-03"
 ---
 
 # 7 Famous New England Authors and Their Iconic Novels Set in the Region
@@ -74,18 +74,18 @@ There are many other writers whose books feature New England, of course, authors
 
 ## Related Posts
 
-- [classic boy books](https://books.allwomenstalk.com/classic-books-to-read-with-your-son/)
-- [must read thrillers](https://books.allwomenstalk.com/must-read-crime-thrillers-for-chilly-autumn-days/)
-- [books to read with your daughter](https://books.allwomenstalk.com/classic-books-to-read-with-your-daughter/)
-- [healthy books](https://books.allwomenstalk.com/great-books-about-being-healthy/)
-- [best book to boost confidence](https://books.allwomenstalk.com/amazing-books-that-boost-self-confidence/)
-- [huge eye roll gif](https://books.allwomenstalk.com/eye-roll-worthy-details-present-in-most-romance-novels/)
-- [free text book websites](https://books.allwomenstalk.com/awesome-websites-for-free-ebooks-download-away/)
 - [imagination stories](https://books.allwomenstalk.com/short-stories-that-will-get-your-imagination-going/)
+- [best book to boost confidence](https://books.allwomenstalk.com/amazing-books-that-boost-self-confidence/)
+- [books to read with your daughter](https://books.allwomenstalk.com/classic-books-to-read-with-your-daughter/)
+- [classic boy books](https://books.allwomenstalk.com/classic-books-to-read-with-your-son/)
 - [benefits of reading science fiction](https://books.allwomenstalk.com/important-reasons-to-read-science-fiction-novels/)
+- [huge eye roll gif](https://books.allwomenstalk.com/eye-roll-worthy-details-present-in-most-romance-novels/)
 - [jude deveraux time travel books](https://books.allwomenstalk.com/time-travel-romances-to-pick-up-whenever-youre-in-the-mood-for-some-magic/)
-- [7 Legends about New England ...](https://travel.allwomenstalk.com/7-legends-about-new-england/)
-- [7 Things I Love about NYC ...](https://travel.allwomenstalk.com/things-i-love-about-nyc/)
+- [must read thrillers](https://books.allwomenstalk.com/must-read-crime-thrillers-for-chilly-autumn-days/)
+- [free text book websites](https://books.allwomenstalk.com/awesome-websites-for-free-ebooks-download-away/)
+- [healthy books](https://books.allwomenstalk.com/great-books-about-being-healthy/)
+- [7 Legends about New England](https://travel.allwomenstalk.com/7-legends-about-new-england/)
+- [7 Things I Love about NYC](https://travel.allwomenstalk.com/things-i-love-about-nyc/)
 
 ## Site Information
 

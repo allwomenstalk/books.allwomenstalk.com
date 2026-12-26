@@ -1,12 +1,12 @@
 ---
-title: "7 Books Guaranteed to Make You Feel Uncomfortable ..."
-description: "Eat My Heart out by Zoe Pilger; Tampa by Alissa Nutting; The End of Alice by a M Homes; Guts by Chuck Palahnuik; The Wasp Factory by Iain Banks"
+title: "7 Books Guaranteed to Make You Feel Uncomfortable"
+description: "Novels are there, essentially, to make you feel something. They'll make you fall in love, break your heart, make you laugh and much more."
 url: "https://books.allwomenstalk.com/books-guaranteed-to-make-you-feel-uncomfortable/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 7 Books Guaranteed to Make You Feel Uncomfortable ...
+# 7 Books Guaranteed to Make You Feel Uncomfortable
 
 Novels are there, essentially, to make you feel something. They'll make you fall in love, break your heart, make you laugh and much more. But then there are the novels you almost have to look away from, like you would a gory scene in a film. Of course, that doesn't help because the words are already wriggling in your head. I really admire authors who write like this - I think it's an extraordinary skill to make a reader feel like that just through words alone. So, if you're looking for an uncomfortable but powerful read, try one of these.
 
@@ -56,18 +56,18 @@ So, I'm not suggesting you take any of those on your summer holidays this year. 
 
 ## Related Posts
 
+- [best books for animal lovers](https://books.allwomenstalk.com/must-read-books-for-animal-lovers/)
 - [q&a a day 5 year journal](https://books.allwomenstalk.com/unique-paperback-books-that-allow-you-to-write-in-them/)
+- [authors like jhumpa lahiri](https://books.allwomenstalk.com/indian-authors-you-must-absolutely-read-this-year-even-if-you-arent-indian/)
+- [all the best writing](https://lifestyle.allwomenstalk.com/journals-that-will-inspire-all-your-best-writing/)
+- [teach how to draw](https://books.allwomenstalk.com/amazing-art-books-to-teach-you-how-to-draw/)
 - [bookworm guy](https://love.allwomenstalk.com/is-your-man-a-bookworm-heres-why-hes-a-keeper/)
 - [my hockey alpha by eve](https://books.allwomenstalk.com/having-a-rough-day-books-that-are-bound-to-cheer-you-up/)
-- [read great gatsby](https://books.allwomenstalk.com/unbelievably-great-books-to-read-if-you-loved-the-great-gatsby/)
-- [teach how to draw](https://books.allwomenstalk.com/amazing-art-books-to-teach-you-how-to-draw/)
-- [best books for animal lovers](https://books.allwomenstalk.com/must-read-books-for-animal-lovers/)
-- [must read best sellers](https://books.allwomenstalk.com/best-sellers-among-bibliophiles-every-intellectual-must-read/)
-- [all the best writing](https://lifestyle.allwomenstalk.com/journals-that-will-inspire-all-your-best-writing/)
-- [authors like jhumpa lahiri](https://books.allwomenstalk.com/indian-authors-you-must-absolutely-read-this-year-even-if-you-arent-indian/)
 - [lesser known literary sequels](https://books.allwomenstalk.com/sequels-you-wont-believe-were-written-by-different-authors/)
-- [7 Books That Will Make You Cry ...](https://allwomenstalk.com/7-books-that-will-make-you-cry/)
-- [7 Books I Couldn't Stand ...](https://allwomenstalk.com/7-books-i-couldnt-stand/)
+- [must read best sellers](https://books.allwomenstalk.com/best-sellers-among-bibliophiles-every-intellectual-must-read/)
+- [read great gatsby](https://books.allwomenstalk.com/unbelievably-great-books-to-read-if-you-loved-the-great-gatsby/)
+- [7 Books That Will Make You Cry](https://allwomenstalk.com/7-books-that-will-make-you-cry/)
+- [7 Books I Couldn't Stand](https://allwomenstalk.com/7-books-i-couldnt-stand/)
 
 ## Site Information
 

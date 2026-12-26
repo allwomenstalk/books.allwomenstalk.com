@@ -1,12 +1,12 @@
 ---
-title: "9 Things You Can Learn from Calvin & Hobbes ..."
-description: "Go Exploring; Building Character is Boring; Building Snowmen is an Art Form; Cardboard Boxes Make the Best Toy; Teachers Need Divine Strength"
+title: "9 Things You Can Learn from Calvin & Hobbes"
+description: "The things you can learn from Calvin & Hobbes are so many and so varied that I’m surprised it hasn’t been made part of school syllabi yet!"
 url: "https://books.allwomenstalk.com/things-you-can-learn-from-calvin-hobbes/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 9 Things You Can Learn from Calvin & Hobbes ...
+# 9 Things You Can Learn from Calvin & Hobbes
 
 The things you can learn from Calvin & Hobbes are so many and so varied that I’m surprised it hasn’t been made part of school syllabi yet! Few things in life provide so much philosophy and fun all in the form of a comic strip. The relationship between Calvin and his stuffed tiger Hobbes is legendary and I don’t know anybody who doesn’t love the duo. Personally, I’ve learnt so many things from Calvin and Hobbes, 9 of which I’ve shared here.
 
@@ -50,18 +50,18 @@ Calvin & Hobbes is more than just a comic strip. If you really look carefully, i
 
 ## Related Posts
 
-- [fairy tales are more than true: not because they t...](https://books.allwomenstalk.com/things-fairy-tales-dont-tell-us-about-life/)
 - [wallpaper mn love images](https://love.allwomenstalk.com/terrifying-things-that-arent-scary-when-you-find-the-right-person/)
 - [winning isn't everything quotes](https://inspiration.allwomenstalk.com/important-life-lessons-from-calvin-and-hobbes/)
-- [to see situations with a silver lining](https://inspiration.allwomenstalk.com/find-the-silver-lining-here-are-bad-life-situations-that-are-actually-good-for-you/)
 - [green book moral lesson](https://books.allwomenstalk.com/lessons-to-learn-from-the-fault-in-our-stars/)
 - [dream about someone sabotaging me](https://inspiration.allwomenstalk.com/ways-others-may-sabotage-your-dreams/)
-- [money over matter](https://lifestyle.allwomenstalk.com/examples-of-mind-over-matter-that-will-blow-your-mind/)
 - [what harry potter taught us](https://books.allwomenstalk.com/important-lessons-the-harry-potter-series-has-taught-us/)
-- [stop trying to be perfect quotes](https://inspiration.allwomenstalk.com/stop-trying-to-create-the-perfect-life-and-enjoy-the-one-you-have/)
+- [money over matter](https://lifestyle.allwomenstalk.com/examples-of-mind-over-matter-that-will-blow-your-mind/)
 - [the oatmeal cat](https://funny.allwomenstalk.com/the-oatmeal-shows-us-everything-we-need-to-know-about-life/)
-- [10 Lessons from the Classroom of Life ...](https://allwomenstalk.com/10-lessons-from-the-classroom-of-life/)
-- [10 Books You Should Read ...](https://allwomenstalk.com/10-books-you-should-read/)
+- [fairy tales are more than true: not because they tell us that dragons exist, but because they tell us that dragons can be beaten](https://books.allwomenstalk.com/things-fairy-tales-dont-tell-us-about-life/)
+- [stop trying to be perfect quotes](https://inspiration.allwomenstalk.com/stop-trying-to-create-the-perfect-life-and-enjoy-the-one-you-have/)
+- [to see situations with a silver lining](https://inspiration.allwomenstalk.com/find-the-silver-lining-here-are-bad-life-situations-that-are-actually-good-for-you/)
+- [10 Lessons from the Classroom of Life](https://allwomenstalk.com/10-lessons-from-the-classroom-of-life/)
+- [10 Books You Should Read](https://allwomenstalk.com/10-books-you-should-read/)
 
 ## Site Information
 

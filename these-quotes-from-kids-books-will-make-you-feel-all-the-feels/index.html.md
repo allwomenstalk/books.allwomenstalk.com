@@ -1,12 +1,12 @@
 ---
-title: "These 24 Quotes from Kids' Books Will Make You Feel All the Feels ..."
-description: "Winnie the Pooh; Love You Forever; The Twits; The Lorax; Little Women"
+title: "These 24 Quotes from Kids' Books Will Make You Feel All the Feels"
+description: "Why is it we didn't realize how brilliant and emotional books were when we were kids? Reading them now (especially Winnie the Pooh and Dr."
 url: "https://books.allwomenstalk.com/these-quotes-from-kids-books-will-make-you-feel-all-the-feels/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# These 24 Quotes from Kids' Books Will Make You Feel All the Feels ...
+# These 24 Quotes from Kids' Books Will Make You Feel All the Feels
 
 Why is it we didn't realize how brilliant and emotional books were when we were kids? Reading them now (especially Winnie the Pooh and Dr. Seuss), they're all about the feels! Here are a few of my favorite quotes from kids' books to show you what I mean. Be prepared to feel all the feels!
 
@@ -153,18 +153,18 @@ Which quotes would you add to my list?
 
 ## Related Posts
 
-- [stephen king multiverse map](https://books.allwomenstalk.com/book-infographics-to-titillate-bibliophiles-of-all-tastes/)
-- [victorian era romance novels](https://books.allwomenstalk.com/most-romantic-lines-from-victorian-literature/)
 - [forbidden romance novels](https://books.allwomenstalk.com/the-most-romantic-books-about-forbidden-love/)
-- [thrillers font](https://books.allwomenstalk.com/psychological-thrillers-that-will-chill-and-thrill-you/)
+- [stephen king multiverse map](https://books.allwomenstalk.com/book-infographics-to-titillate-bibliophiles-of-all-tastes/)
 - [best books for twenty somethings](https://books.allwomenstalk.com/the-best-beach-reads-for-girls-in-their-twenties/)
-- [billionaire ex wife pdf](https://books.allwomenstalk.com/the-best-books-on-the-psychology-of-love/)
+- [victorian era romance novels](https://books.allwomenstalk.com/most-romantic-lines-from-victorian-literature/)
+- [thrillers font](https://books.allwomenstalk.com/psychological-thrillers-that-will-chill-and-thrill-you/)
 - [greatest romantic novels](https://books.allwomenstalk.com/are-these-the-best-romantic-novels/)
-- [best classic french authors](https://books.allwomenstalk.com/classic-french-novels-that-are-worth-the-read/)
 - [a bildungsroman novel](https://books.allwomenstalk.com/bildungsroman-novels-all-ages-can-enjoy/)
+- [billionaire ex wife pdf](https://books.allwomenstalk.com/the-best-books-on-the-psychology-of-love/)
+- [best classic french authors](https://books.allwomenstalk.com/classic-french-novels-that-are-worth-the-read/)
 - [must read intellectual books](https://books.allwomenstalk.com/books-meant-for-intellectual-women/)
-- [8 Children's Books to Read as an Adult ...](https://lifestyle.allwomenstalk.com/childrens-books-to-read-as-an-adult/)
-- [8 Funny Memoir Books to Lighten Your Mood ...](https://lifestyle.allwomenstalk.com/funny-memoir-books-to-lighten-your-mood/)
+- [8 Children's Books to Read as an Adult](https://lifestyle.allwomenstalk.com/childrens-books-to-read-as-an-adult/)
+- [8 Funny Memoir Books to Lighten Your Mood](https://lifestyle.allwomenstalk.com/funny-memoir-books-to-lighten-your-mood/)
 
 ## Site Information
 

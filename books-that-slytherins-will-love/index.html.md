@@ -1,12 +1,12 @@
 ---
-title: "7 Books That Slytherins Will Love ..."
-description: "The Count of Monte Cristo by Alexandre Dumas; Far from the Madding Crowd by Thomas Hardy; Heist Society by Ally Carter; The Martian by Andy Weir"
+title: "7 Books That Slytherins Will Love"
+description: "If you consider yourself to be a Slytherin, then Bustle has some book suggestions for you."
 url: "https://books.allwomenstalk.com/books-that-slytherins-will-love/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# 7 Books That Slytherins Will Love ...
+# 7 Books That Slytherins Will Love
 
 If you consider yourself to be a Slytherin, then [Bustle](https://www.bustle.com/articles/122788-14-books-every-slytherin-needs-to-read) has some book suggestions for you. They're right here, which means you can download them right away and start reading:
 
@@ -56,18 +56,18 @@ Have you read any of these books before?
 
 ## Related Posts
 
+- [kate spade biography book](https://books.allwomenstalk.com/books-you-need-on-your-coffee-table-right-now/)
+- [best short story anthologies](https://books.allwomenstalk.com/short-story-anthologies-you-need-on-your-bookshelf/)
+- [books that will shatter you](https://books.allwomenstalk.com/books-that-will-shatter-your-heart-in-to-smithereens/)
+- [highlighted lines from books](https://books.allwomenstalk.com/the-most-highlighted-lines-in-e-books/)
+- [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
+- [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
+- [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
 - [cozy reads for winter](https://books.allwomenstalk.com/books-to-cozy-up-with-on-a-cold-winter-night/)
 - [novels set during christmas](https://books.allwomenstalk.com/read-these-novels-set-around-christmas-time/)
-- [highlighted lines from books](https://books.allwomenstalk.com/the-most-highlighted-lines-in-e-books/)
-- [books that will shatter you](https://books.allwomenstalk.com/books-that-will-shatter-your-heart-in-to-smithereens/)
-- [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
 - [bestseller books 2015](https://books.allwomenstalk.com/the-bestselling-books-from-every-woman-needs-to-read/)
-- [best short story anthologies](https://books.allwomenstalk.com/short-story-anthologies-you-need-on-your-bookshelf/)
-- [kate spade biography book](https://books.allwomenstalk.com/books-you-need-on-your-coffee-table-right-now/)
-- [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
-- [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
-- [7 Books for Your Child's Collection ...](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 Books for Your Child's Collection](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

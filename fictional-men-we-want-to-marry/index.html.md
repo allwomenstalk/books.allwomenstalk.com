@@ -1,12 +1,12 @@
 ---
-title: "8 Fictional Men We Want to Marry ..."
-description: "Mr Darcy; Mr Rochester; James Bond; Romeo Montague; Count Dracula"
+title: "8 Fictional Men We Want to Marry"
+description: "There are so many fictional men we want to marry out there that I’m really starting to think we’re doomed to disappointment in reality."
 url: "https://books.allwomenstalk.com/fictional-men-we-want-to-marry/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Fictional Men We Want to Marry ...
+# 8 Fictional Men We Want to Marry
 
 There are so many fictional men we want to marry out there that I’m really starting to think we’re doomed to disappointment in reality. I don't know about you, but attractive men have been rather thin on the ground for me recently. We all know that it takes a lot of effort and a lot of tears to find that one man that you know is 'the one.' However, I know a place where you can find the men of your wildest dreams - and it's between the pages of your favourite books. Okay, so a book isn't going to literally keep you warm at night, but a beautiful book can warm your soul - especially when it contains a dashing hero, full to the brim with honour and chivalry, complete with the kind of richly imagined beard that only comes from nineteenth century literature. So, here are the fictional men we want to marry, beards and all.
 
@@ -46,18 +46,18 @@ Of course, there are a couple of obvious ones I could have included on this list
 
 ## Related Posts
 
-- [should i tell her my feelings](https://love.allwomenstalk.com/ways-men-express-their-feelings-that-you-should-know-about/)
-- [7 rules of dating a rich man](https://love.allwomenstalk.com/reasons-to-only-date-wealthy-men/)
-- [men who dont date](https://love.allwomenstalk.com/absolutely-worst-types-of-men-to-date/)
-- [types of guys to date](https://love.allwomenstalk.com/types-of-men-to-avoid/)
-- [dating websites for men](https://love.allwomenstalk.com/types-of-guys-youll-meet-on-online-dating-websites/)
-- [7 Biggest Misconceptions Most People Have about Bi...](https://lifestyle.allwomenstalk.com/big-misconceptions-about-bisexual-women/)
 - [what do girls love](https://love.allwomenstalk.com/common-ways-girls-use-men/)
+- [7 Biggest Misconceptions Most People Have about Bisexual Women](https://lifestyle.allwomenstalk.com/big-misconceptions-about-bisexual-women/)
+- [7 rules of dating a rich man](https://love.allwomenstalk.com/reasons-to-only-date-wealthy-men/)
+- [should i tell her my feelings](https://love.allwomenstalk.com/ways-men-express-their-feelings-that-you-should-know-about/)
+- [types of guys to date](https://love.allwomenstalk.com/types-of-men-to-avoid/)
+- [men who dont date](https://love.allwomenstalk.com/absolutely-worst-types-of-men-to-date/)
 - [what do you love most about your partner](https://love.allwomenstalk.com/great-personality-traits-that-make-a-guy-perfect-boyfriend-material/)
-- [how to roll sleeves female](https://love.allwomenstalk.com/strange-things-we-find-sexy-about-guys/)
 - [woman are amazing](https://love.allwomenstalk.com/qualities-of-an-amazing-woman-to-attract-the-man-of-your-dreams/)
-- [5 Hot Vampire Guys from the Twilight Series ...](https://twilight.allwomenstalk.com/5-hot-vampire-guys-from-the-twilight-series/)
-- [7 Inspiring Male Characters from Movies ...](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
+- [dating websites for men](https://love.allwomenstalk.com/types-of-guys-youll-meet-on-online-dating-websites/)
+- [how to roll sleeves female](https://love.allwomenstalk.com/strange-things-we-find-sexy-about-guys/)
+- [5 Hot Vampire Guys from the Twilight Series](https://twilight.allwomenstalk.com/5-hot-vampire-guys-from-the-twilight-series/)
+- [7 Inspiring Male Characters from Movies](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Important Basics That Every Writer Should Know ..."
-description: "Proper Punctuation; Annoying Adverbs; Variety; POV, Tense, and Tone; Choose Carefully"
+title: "7 Important Basics That Every Writer Should Know"
+description: "Whether you like to write as a hobby or are forced to do so in school, there are basics that every writer should know."
 url: "https://books.allwomenstalk.com/important-basics-that-every-writer-should-know/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# 7 Important Basics That Every Writer Should Know ...
+# 7 Important Basics That Every Writer Should Know
 
 Whether you like to write as a hobby or are forced to do so in school, there are basics that every writer should know. Some claim that writing is a natural talent, but there’s always room for improvement. Even if you think you’re the worst writer ever, you can enhance your skills until you’re proud of your work. The next time you pick up a pen or tap on your keyboard, remember these basics that every writer should know.
 
@@ -42,18 +42,18 @@ The next time you’re writing, keep these in mind. What do you struggle with th
 
 ## Related Posts
 
-- [how do we adapt to the environment](https://inspiration.allwomenstalk.com/tips-for-adapting-to-a-new-environment/)
 - [creative ways to write](https://books.allwomenstalk.com/creative-ways-to-improve-your-fiction-writing/)
-- [you're running late with all your makeup on](https://lifestyle.allwomenstalk.com/tips-to-get-ready-when-youre-running-late/)
-- [how to quit social media for good](https://lifestyle.allwomenstalk.com/tips-on-how-to-quit-social-media/)
 - [how to act mature in public](https://inspiration.allwomenstalk.com/helpful-and-great-tips-on-how-to-be-more-mature/)
+- [how do we adapt to the environment](https://inspiration.allwomenstalk.com/tips-for-adapting-to-a-new-environment/)
 - [giving an impression](https://inspiration.allwomenstalk.com/tips-on-how-to-avoid-giving-the-wrong-impression/)
 - [in any situation](https://inspiration.allwomenstalk.com/tips-on-how-to-be-yourself-in-any-situation/)
-- [tips and tricks for braces](https://health.allwomenstalk.com/helpful-braces-tips-and-tricks-to-remember-always/)
-- [how to make my phone battery last longer](https://lifestyle.allwomenstalk.com/ways-to-make-your-cell-phone-battery-last-longer/)
 - [what to do after failing a test](https://lifestyle.allwomenstalk.com/points-to-encourage-you-if-you-failed-your-driving-test/)
-- [7 Tips for Writing a Great Resume ...](https://allwomenstalk.com/7-tips-for-writing-a-great-resume/)
-- [7 Tips Every Teacher Should Have ...](https://allwomenstalk.com/7-tips-every-teacher-should-have/)
+- [how to quit social media for good](https://lifestyle.allwomenstalk.com/tips-on-how-to-quit-social-media/)
+- [how to make my phone battery last longer](https://lifestyle.allwomenstalk.com/ways-to-make-your-cell-phone-battery-last-longer/)
+- [tips and tricks for braces](https://health.allwomenstalk.com/helpful-braces-tips-and-tricks-to-remember-always/)
+- [you're running late with all your makeup on](https://lifestyle.allwomenstalk.com/tips-to-get-ready-when-youre-running-late/)
+- [7 Tips for Writing a Great Resume](https://allwomenstalk.com/7-tips-for-writing-a-great-resume/)
+- [7 Tips Every Teacher Should Have](https://allwomenstalk.com/7-tips-every-teacher-should-have/)
 
 ## Site Information
 

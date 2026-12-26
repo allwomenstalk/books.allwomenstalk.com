@@ -1,12 +1,12 @@
 ---
-title: "Hostess 101: Look like a Lady with These Classy Coffee Table Books ..."
-description: "Artists in Love by Veronica Kavass; Satchmo: the Wonderful Life and Art of Louis Armstrong by Steven Brower"
+title: "Hostess 101: Look like a Lady with These Classy Coffee Table Books"
+description: "Coffee table books should be more than just an item of décor. Your guests should be captivated by the title and enthralled by the contents."
 url: "https://books.allwomenstalk.com/hostess-101-look-like-a-lady-with-these-classy-coffee-table-books/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# Hostess 101: Look like a Lady with These Classy Coffee Table Books ...
+# Hostess 101: Look like a Lady with These Classy Coffee Table Books
 
 Coffee table books should be more than just an item of décor. Your guests should be captivated by the title and enthralled by the contents. By their very nature, they should be a visual feast. They should also represent you and your interests. Need some help picking and choosing some choice tomes for your table?
 
@@ -292,18 +292,18 @@ Take a peek at American life in the 1950s with the help of this photography book
 
 ## Related Posts
 
-- [books about being a woman](https://books.allwomenstalk.com/inspirational-books-thatll-help-you-grow-as-a-woman/)
-- [books like fairy tale stephen king](https://books.allwomenstalk.com/love-stephen-king-read-these-similar-novels/)
-- [what is fan stories website](https://books.allwomenstalk.com/websites-thatll-teach-you-how-to-write-fan-fiction/)
 - [poe museum.org](https://travel.allwomenstalk.com/must-go-destinations-for-book-nerds/)
-- [best free books in kindle](https://books.allwomenstalk.com/the-best-free-mystery-books-on-kindle/)
-- [best books about road trips](https://books.allwomenstalk.com/best-books-to-read-on-a-road-trip/)
-- [books on living life](https://books.allwomenstalk.com/books-thatll-make-you-reevaluate-how-youre-living-your-life/)
-- [swamplandia controversy](https://books.allwomenstalk.com/essentials-for-your-summer-reading-list/)
-- [steam punk novels](https://books.allwomenstalk.com/steampunk-novels-thatll-make-you-crazy-about-the-genre/)
 - [name a book that made you cry](https://books.allwomenstalk.com/novels-thatll-make-you-cry-harder-than-the-fault-in-our-stars/)
-- [7 Sexy Jewel-Toned Party Dresses That Will Make Yo...](https://fashion.allwomenstalk.com/sexy-jewel-toned-party-dresses-that-will-make-you-the-queen-of-the-party/)
-- [Tasteful Nudes ...](https://allwomenstalk.com/tasteful-nudes/)
+- [best books about road trips](https://books.allwomenstalk.com/best-books-to-read-on-a-road-trip/)
+- [books about being a woman](https://books.allwomenstalk.com/inspirational-books-thatll-help-you-grow-as-a-woman/)
+- [books on living life](https://books.allwomenstalk.com/books-thatll-make-you-reevaluate-how-youre-living-your-life/)
+- [books like fairy tale stephen king](https://books.allwomenstalk.com/love-stephen-king-read-these-similar-novels/)
+- [steam punk novels](https://books.allwomenstalk.com/steampunk-novels-thatll-make-you-crazy-about-the-genre/)
+- [best free books in kindle](https://books.allwomenstalk.com/the-best-free-mystery-books-on-kindle/)
+- [swamplandia controversy](https://books.allwomenstalk.com/essentials-for-your-summer-reading-list/)
+- [what is fan stories website](https://books.allwomenstalk.com/websites-thatll-teach-you-how-to-write-fan-fiction/)
+- [7 Sexy Jewel-Toned Party Dresses That Will Make You the Queen of the Party](https://fashion.allwomenstalk.com/sexy-jewel-toned-party-dresses-that-will-make-you-the-queen-of-the-party/)
+- [Tasteful Nudes](https://allwomenstalk.com/tasteful-nudes/)
 
 ## Site Information
 

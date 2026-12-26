@@ -1,12 +1,12 @@
 ---
-title: "9 Best Literary Tattoos ..."
-description: "The Lord of the Rings; Pride and Prejudice; Harry Potter; Peter Pan; Alice in Wonderland"
+title: "9 Best Literary Tattoos"
+description: "Literary tattoos are just perfect, at least in my opinion. I’m a self-described bookworm, and when you read a good book it definitely stays with you."
 url: "https://books.allwomenstalk.com/best-literary-tattoos/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-01-12"
 ---
 
-# 9 Best Literary Tattoos ...
+# 9 Best Literary Tattoos
 
 Literary tattoos are just perfect, at least in my opinion. I’m a self-described bookworm, and when you read a good book it definitely stays with you. It can change your life and change the way you see things! So if you’re thinking of a new tattoo, why not find some inspiration from your favourite piece of literature? Here is my list of 9 best literary tattoos to give you some inspiration.
 
@@ -69,17 +69,17 @@ I love tattoos that have a deeper meaning; it’s always such a good story that 
 ## Related Posts
 
 - [plays by jon fosse](https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/)
-- [books of vampires](https://books.allwomenstalk.com/awesome-books-to-read-if-you-love-vampires/)
-- [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
-- [memoirs about schizophrenia](https://books.allwomenstalk.com/memoirs-about-mental-illness-that-youve-got-to-read/)
-- [reading to your child every night](https://books.allwomenstalk.com/great-books-to-read-to-your-child-before-tucking-them-in-at-night/)
 - [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
-- [books for 13 yr old girls](https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/)
-- [best books on southeast asia history](https://books.allwomenstalk.com/fantastic-books-about-southeast-asia/)
 - [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
+- [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
 - [after watched or after watching](https://books.allwomenstalk.com/reasons-why-its-okay-to-read-books-after-watching-the-movie/)
-- [15 Best Fiction Books ...](https://allwomenstalk.com/15-best-fiction-books/)
-- [10 Holiday Must Reads ...](https://allwomenstalk.com/10-holiday-must-reads/)
+- [books for 13 yr old girls](https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/)
+- [memoirs about schizophrenia](https://books.allwomenstalk.com/memoirs-about-mental-illness-that-youve-got-to-read/)
+- [best books on southeast asia history](https://books.allwomenstalk.com/fantastic-books-about-southeast-asia/)
+- [reading to your child every night](https://books.allwomenstalk.com/great-books-to-read-to-your-child-before-tucking-them-in-at-night/)
+- [books of vampires](https://books.allwomenstalk.com/awesome-books-to-read-if-you-love-vampires/)
+- [15 Best Fiction Books](https://allwomenstalk.com/15-best-fiction-books/)
+- [10 Holiday Must Reads](https://allwomenstalk.com/10-holiday-must-reads/)
 
 ## Site Information
 

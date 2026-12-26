@@ -1,12 +1,12 @@
 ---
-title: "7 Underrated Books with Interesting Plots ..."
-description: "Speak, Memory; Briar Rose; Dombey and Son; Hawksong (the Kiesha'ra #1); To Catch a Pirate"
+title: "7 Underrated Books with Interesting Plots"
+description: "As someone who roots for the underdogs, I always find myself drawn to underrated books that aren't as well known (or receive less than stellar ratings)."
 url: "https://books.allwomenstalk.com/underrated-books-with-interesting-plots/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-04-01"
 ---
 
-# 7 Underrated Books with Interesting Plots ...
+# 7 Underrated Books with Interesting Plots
 
 As someone who roots for the underdogs, I always find myself drawn to underrated books that aren't as well known (or receive less than stellar ratings). Whether this is due to my secret love of a good challenge or because my curiosity gets the best of me, I'm pretty open-minded when it comes to reading stories that are foreign to me. Check out these underrated books that contain both an enticing plot and conclusion.
 
@@ -56,18 +56,18 @@ Whether they are underrated or overrated, these novels will stand the test of ti
 
 ## Related Posts
 
-- [young king of the black isles](https://books.allwomenstalk.com/wonderous-stories-from-nights/)
-- [qhere the heart is](https://books.allwomenstalk.com/reasons-you-should-read-billie-letts-where-the-heart-is/)
-- [famous writers of european literature](https://books.allwomenstalk.com/great-names-in-classic-european-literature/)
-- [poems about ocd](https://books.allwomenstalk.com/poems-by-maggie-royer-that-you-have-to-read/)
-- [lovley books](https://books.allwomenstalk.com/lovely-books-about-love/)
-- [other authors like james patterson](https://books.allwomenstalk.com/authors-with-breathtaking-mysteries-youve-got-to-try/)
-- [what inspires an author](https://books.allwomenstalk.com/of-my-favorite-authors-that-have-inspired-me/)
-- [the storyteller's daughter](https://books.allwomenstalk.com/reasons-why-you-should-read-the-storytellers-daughter/)
-- [best sharpe book](https://books.allwomenstalk.com/tom-sharpe-novels-that-will-put-a-smile-on-your-face/)
 - [alex cross series list](https://books.allwomenstalk.com/james-patterson-novels-to-add-to-your-book-list/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [lovley books](https://books.allwomenstalk.com/lovely-books-about-love/)
+- [famous writers of european literature](https://books.allwomenstalk.com/great-names-in-classic-european-literature/)
+- [qhere the heart is](https://books.allwomenstalk.com/reasons-you-should-read-billie-letts-where-the-heart-is/)
+- [other authors like james patterson](https://books.allwomenstalk.com/authors-with-breathtaking-mysteries-youve-got-to-try/)
+- [the storyteller's daughter](https://books.allwomenstalk.com/reasons-why-you-should-read-the-storytellers-daughter/)
+- [poems about ocd](https://books.allwomenstalk.com/poems-by-maggie-royer-that-you-have-to-read/)
+- [young king of the black isles](https://books.allwomenstalk.com/wonderous-stories-from-nights/)
+- [best sharpe book](https://books.allwomenstalk.com/tom-sharpe-novels-that-will-put-a-smile-on-your-face/)
+- [what inspires an author](https://books.allwomenstalk.com/of-my-favorite-authors-that-have-inspired-me/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

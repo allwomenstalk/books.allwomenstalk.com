@@ -1,12 +1,12 @@
 ---
-title: "Just J/K: Hogwarts is Back on Our Radar and Here's the Magical 411 ..."
-description: "These Are Ebooks, Not Book-books; They're Part of Pottermore Presents; First up, There's “Hogwarts: an Incomplete and Unreliable Guide”"
+title: "Just J/K: Hogwarts is Back on Our Radar and Here's the Magical 411"
+description: "Oh, you thought Harry Potter ⚡️ was over, finished, done with?"
 url: "https://books.allwomenstalk.com/just-jk-hogwarts-is-back-on-our-radar-and-heres-the-magical/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Just J/K: Hogwarts is Back on Our Radar and Here's the Magical 411 ...
+# Just J/K: Hogwarts is Back on Our Radar and Here's the Magical 411
 
 Oh, you thought Harry Potter ⚡️ was over, finished, done with? You thought 💬 we all had to be satisfied 😌 with Pottermore and a selection of one-off movies, short stories, and plays? Not so, my fellow Potterheads, not so at all. Back in August, Jo let all of us know j/k, our adventures at Hogwarts aren't over after all, and the world 🌏 (or the Harry Potter-loving portions of it, anyway) went insane. The books 📚 became available in September, but here it is October, and I haven't heard 👂 a lot about their actual contents. Have you? Since the witching season is upon us, it seems like as good a time 🕧 as easy to start dissecting these gifts from our goddess, J. K. Rowling.
 
@@ -56,18 +56,18 @@ And on a truly serious note, if you love the HP universe 🌌 and still want to 
 
 ## Related Posts
 
-- [provocative stories](https://books.allwomenstalk.com/a-short-story-provocative-part-one/)
-- [best short series](https://movies.allwomenstalk.com/mini-series-to-binge-watch/)
-- [jack nicholson's birthday](https://celebs.allwomenstalk.com/lets-celebrate-jack-nicholsons-80th-birthday/)
-- [duplass brothers](https://celebs.allwomenstalk.com/the-time-i-met-the-duplass-brothers/)
 - [calculus videos](https://lifestyle.allwomenstalk.com/videos-in-which-a-hot-guy-completely-covers-your-calculus-i-save-it-now/)
 - [why did he ghost me](https://love.allwomenstalk.com/what-happens-when-mr-ghost-is-back/)
-- [on screen kisses](https://movies.allwomenstalk.com/epic-on-screen-kisses-to-hit-you-in-the-feels/)
 - [riche stylo eye enchanted](https://lifestyle.allwomenstalk.com/real-life-enchanted-roses-just-like-beauty-and-the-beast/)
-- [shelly knotek movie where to watch](https://lifestyle.allwomenstalk.com/podcasts-about-true-crimes/)
+- [jack nicholson's birthday](https://celebs.allwomenstalk.com/lets-celebrate-jack-nicholsons-80th-birthday/)
 - [lowkey fangirling](https://celebs.allwomenstalk.com/the-stages-of-being-a-fangirl-only-hard-core-fans-can-relate-to/)
-- [Harry Potter to Cast a Spell in Southern Californi...](https://travel.allwomenstalk.com/could-it-be-magic-harry-potter-to-cast-a-spell-in-southern-california/)
-- [REELZCHANNEL Viewers Head to the Polls -- for Harr...](https://movies.allwomenstalk.com/reelzchannel-viewers-head-to-the-polls-for-harry-potter-movies/)
+- [on screen kisses](https://movies.allwomenstalk.com/epic-on-screen-kisses-to-hit-you-in-the-feels/)
+- [provocative stories](https://books.allwomenstalk.com/a-short-story-provocative-part-one/)
+- [best short series](https://movies.allwomenstalk.com/mini-series-to-binge-watch/)
+- [shelly knotek movie where to watch](https://lifestyle.allwomenstalk.com/podcasts-about-true-crimes/)
+- [duplass brothers](https://celebs.allwomenstalk.com/the-time-i-met-the-duplass-brothers/)
+- [Harry Potter to Cast a Spell in Southern California](https://travel.allwomenstalk.com/could-it-be-magic-harry-potter-to-cast-a-spell-in-southern-california/)
+- [REELZCHANNEL Viewers Head to the Polls -- for Harry Potter Movies](https://movies.allwomenstalk.com/reelzchannel-viewers-head-to-the-polls-for-harry-potter-movies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Take a Tour of America through the Eyes of a Book for All the Literary Lovers out There ..."
-description: "Alabama: to Kill a Mockingbird by Harper Lee; Alaska: into the Wild by Jon Krakauer; Arizona: the Host by Stephenie Meyer"
+title: "Take a Tour of America through the Eyes of a Book for All the Literary Lovers out There"
+description: "Looking for something new to read? All sorts can influence our decision on the next book we delve into so how about choosing a book from your state?"
 url: "https://books.allwomenstalk.com/take-a-tour-of-america-through-the-eyes-of-a-book-for-all-the-literary-lovers-out-there/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Take a Tour of America through the Eyes of a Book for All the Literary Lovers out There ...
+# Take a Tour of America through the Eyes of a Book for All the Literary Lovers out There
 
 Looking for something new to read? All sorts can influence our decision on the next book we delve into so how about choosing a book from your state? It might be your native state or the state you currently call home but it's interesting to read something you have a personal connection with. Popsugar.com put together this terrific list of 50 books for 50 states. Book lovers - get ready for a literary tour through the USA.
 
@@ -360,18 +360,18 @@ Buy [amazon.com](https://www.amazon.com?ref=allwomenstalk.com)
 
 ## Related Posts
 
-- [loreal paris riche stylo smoky azure](https://books.allwomenstalk.com/beauty-through-the-mist-by-cristen-rogers/)
-- [Exceptional Reasons to Read Margaret Atwood ...](https://books.allwomenstalk.com/reasons-to-read-margaret-atwood/)
-- [7 Awesome New Books to Read This Month ...](https://books.allwomenstalk.com/new-books-to-read-this-month/)
-- [3 Books to Read if You're Thinking 🤔 of Quitting ...](https://books.allwomenstalk.com/books-to-read-if-youre-thinking-of-quitting-work/)
-- [all the light we cannot see madame manec](https://books.allwomenstalk.com/books-to-put-on-your-summer-reading-list/)
-- [Books to Get You in the Mood for Fall ...](https://books.allwomenstalk.com/books-to-get-you-in-the-mood-for-fall/)
-- [Short Books for Busy People ⏰ Who Want to Read 🤓 ...](https://books.allwomenstalk.com/short-books-for-busy-people/)
 - [first line of great gatsby](https://books.allwomenstalk.com/opening-lines-that-hook-you-right-in-to-read-the-whole-book/)
-- [6 Books about Personal Growth to Read 🤓 in 2018 f...](https://books.allwomenstalk.com/books-about-personal-growth/)
-- [20 Best Books from 2017 You Won't Be Able to Put d...](https://books.allwomenstalk.com/best-books-of-2017/)
-- [8 Iconic Travel Trips to Help You on Adventures ar...](https://travel.allwomenstalk.com/iconic-travel-trips/)
-- [10 Scintillatingly Interesting and Useful Travel B...](https://travel.allwomenstalk.com/scintillatingly-interesting-and-useful-travel-books-everyone-should-own/)
+- [Books to Get You in the Mood for Fall](https://books.allwomenstalk.com/books-to-get-you-in-the-mood-for-fall/)
+- [20 Best Books from 2017 You Won't Be Able to Put down](https://books.allwomenstalk.com/best-books-of-2017/)
+- [loreal paris riche stylo smoky azure](https://books.allwomenstalk.com/beauty-through-the-mist-by-cristen-rogers/)
+- [6 Books about Personal Growth to Read 🤓 in 2018 for a Better You](https://books.allwomenstalk.com/books-about-personal-growth/)
+- [7 Awesome New Books to Read This Month](https://books.allwomenstalk.com/new-books-to-read-this-month/)
+- [Exceptional Reasons to Read Margaret Atwood](https://books.allwomenstalk.com/reasons-to-read-margaret-atwood/)
+- [3 Books to Read if You're Thinking 🤔 of Quitting Your Job](https://books.allwomenstalk.com/books-to-read-if-youre-thinking-of-quitting-work/)
+- [Short Books for Busy People ⏰ Who Want to Read 🤓 More](https://books.allwomenstalk.com/short-books-for-busy-people/)
+- [all the light we cannot see madame manec](https://books.allwomenstalk.com/books-to-put-on-your-summer-reading-list/)
+- [8 Iconic Travel Trips to Help You on Adventures around the Globe](https://travel.allwomenstalk.com/iconic-travel-trips/)
+- [10 Scintillatingly Interesting and Useful Travel Books Everyone Should Own](https://travel.allwomenstalk.com/scintillatingly-interesting-and-useful-travel-books-everyone-should-own/)
 
 ## Site Information
 

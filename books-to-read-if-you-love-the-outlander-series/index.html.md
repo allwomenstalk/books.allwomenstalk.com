@@ -1,12 +1,12 @@
 ---
-title: "5 Books to Read if You Love the Outlander Series ..."
-description: "Seven Stones to Stand or Fall: a Collection of Outlander Fiction; Clandara; Hard-Hearted Highlander; Stars over Clear Lake; Into the Wilderness"
+title: "5 Books to Read if You Love the Outlander Series"
+description: "Are you looking for some books to read if you love the Outlander series ."
 url: "https://books.allwomenstalk.com/books-to-read-if-you-love-the-outlander-series/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-11-09"
 ---
 
-# 5 Books to Read if You Love the Outlander Series ...
+# 5 Books to Read if You Love the Outlander Series
 
 Are you looking for some **books to read if you love the Outlander series**. Now that the critically-acclaimed and popular Outlander series is officially on hiatus, it is best to spend the coming months reading instead of indulging in heated political debates. While we won’t have to wait for a decade for the show’s season four, there is still some time before we see Sam Heughan’s Jamie Fraser and Caitriona Balfe’s Claire again.
 
@@ -43,18 +43,18 @@ $14.45 at amazon.com_
 
 ## Related Posts
 
+- [no less than the trees and the stars](https://books.allwomenstalk.com/desiderata-by-max-ehrmann/)
+- [erin hanson quotes](https://inspiration.allwomenstalk.com/finding-hope-in-the-broken-by-erin-hanson/)
+- [poets like rupi kaur](https://books.allwomenstalk.com/current-poets-you-should-be-reading/)
+- [best graphic novels to start with](https://books.allwomenstalk.com/best-graphic-novels-or-comic-books-for-newbies-to-the-genre/)
+- [erin hanson author](https://inspiration.allwomenstalk.com/bookshelf-in-her-heart-by-erin-hanson/)
+- [subscription book services](https://books.allwomenstalk.com/benefits-of-a-book-subscription-service/)
 - [best books about toxic relationships](https://books.allwomenstalk.com/the-most-toxic-relationships-in-literature/)
 - [charles bukowski movies](https://inspiration.allwomenstalk.com/the-laughing-heart-by-charles-bukowski/)
 - [erin hanson poems book](https://inspiration.allwomenstalk.com/her-books-and-stories-by-erin-hanson/)
-- [subscription book services](https://books.allwomenstalk.com/benefits-of-a-book-subscription-service/)
-- [erin hanson author](https://inspiration.allwomenstalk.com/bookshelf-in-her-heart-by-erin-hanson/)
-- [poets like rupi kaur](https://books.allwomenstalk.com/current-poets-you-should-be-reading/)
-- [best graphic novels to start with](https://books.allwomenstalk.com/best-graphic-novels-or-comic-books-for-newbies-to-the-genre/)
-- [erin hanson quotes](https://inspiration.allwomenstalk.com/finding-hope-in-the-broken-by-erin-hanson/)
 - [book reading hacks](https://books.allwomenstalk.com/reading-hacks-all-bookworms-should-know/)
-- [no less than the trees and the stars](https://books.allwomenstalk.com/desiderata-by-max-ehrmann/)
-- [5 Cool Vampire Books ...](https://twilight.allwomenstalk.com/5-cool-vampire-books/)
-- [5 Books for a Wide Reader ...](https://allwomenstalk.com/5-books-for-a-wide-reader/)
+- [5 Cool Vampire Books](https://twilight.allwomenstalk.com/5-cool-vampire-books/)
+- [5 Books for a Wide Reader](https://allwomenstalk.com/5-books-for-a-wide-reader/)
 
 ## Site Information
 

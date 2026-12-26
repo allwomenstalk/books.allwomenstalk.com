@@ -1,12 +1,12 @@
 ---
-title: "10 Books to Get You in the Mood for Halloween ..."
-description: "The Woman in the Window by a.J. Finn; Providence by Caroline Kepnes; Genuine Fraud by E. Lockhart; The River at Night by Erica Ferencik"
+title: "10 Books to Get You in the Mood for Halloween"
+description: "Other than movies and carving your pumpkin, there's nothing like a spooky book to get you in the mood for Halloween."
 url: "https://books.allwomenstalk.com/books-to-get-you-in-the-mood-for-halloween/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 10 Books to Get You in the Mood for Halloween ...
+# 10 Books to Get You in the Mood for Halloween
 
 Other than movies and carving your pumpkin, there's nothing like a spooky book to get you in the mood for Halloween. You can lose yourself in stories of the paranormal, things that go bump in the night, all manner of weird creatures, and anything else that makes your spine tingle or your hair stand on end. Here are ten **books to get you in the mood for Halloween**.
 
@@ -72,18 +72,18 @@ Buy here: amazon.com_
 
 ## Related Posts
 
-- [5 Cool Creatures to Be during Halloween ...](https://twilight.allwomenstalk.com/5-cool-creatures-to-be-during-halloween/)
-- [5 Spooky Pumpkin Designs ...](https://twilight.allwomenstalk.com/5-spooky-pumpkin-designs/)
-- [5 Awesome Spooky Party Themes ...](https://twilight.allwomenstalk.com/5-awesome-spooky-party-themes/)
-- [5 Tips on Halloween Safety ...](https://twilight.allwomenstalk.com/5-tips-on-halloween-safety/)
+- [twilight theme dress](https://twilight.allwomenstalk.com/5-cool-twilight-costumes/)
+- [5 Cool Halloween Themes](https://twilight.allwomenstalk.com/5-cool-halloween-themes/)
+- [5 Spooky Pumpkin Designs](https://twilight.allwomenstalk.com/5-spooky-pumpkin-designs/)
 - [loreal paris stylo icon](https://twilight.allwomenstalk.com/5-spooky-icons/)
-- [5 Cool Pumpkin Decorating Ideas ...](https://twilight.allwomenstalk.com/5-cool-pumpkin-decorating-ideas/)
+- [5 Cool Pumpkin Decorating Ideas](https://twilight.allwomenstalk.com/5-cool-pumpkin-decorating-ideas/)
+- [5 Cool Creatures to Be during Halloween](https://twilight.allwomenstalk.com/5-cool-creatures-to-be-during-halloween/)
+- [5 Tips on Halloween Safety](https://twilight.allwomenstalk.com/5-tips-on-halloween-safety/)
+- [5 Awesome Spooky Party Themes](https://twilight.allwomenstalk.com/5-awesome-spooky-party-themes/)
 - [love costume ideas](https://parenting.allwomenstalk.com/fun-halloween-costumes-your-kids-will-love/)
 - [halloween costumes celebrities](https://celebs.allwomenstalk.com/25-awesome-celebrity-halloween-costumes/)
-- [5 Cool Halloween Themes ...](https://twilight.allwomenstalk.com/5-cool-halloween-themes/)
-- [twilight theme dress](https://twilight.allwomenstalk.com/5-cool-twilight-costumes/)
-- [10 Best Children's Books ...](https://allwomenstalk.com/10-best-childrens-books/)
-- [10 Books You Should Read ...](https://allwomenstalk.com/10-books-you-should-read/)
+- [10 Best Children's Books](https://allwomenstalk.com/10-best-childrens-books/)
+- [10 Books You Should Read](https://allwomenstalk.com/10-books-you-should-read/)
 
 ## Site Information
 

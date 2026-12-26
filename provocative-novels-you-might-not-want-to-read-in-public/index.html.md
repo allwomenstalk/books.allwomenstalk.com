@@ -1,12 +1,12 @@
 ---
-title: "7 Provocative Novels You Might Not Want to Read in Public ..."
-description: "Peyton Place by Grace Metalious; Fifty Shades of Grey by E. L. James; Lolita by Vladimir Nabokov; Lady Chatterly's Lover by D. H. Lawrence"
+title: "7 Provocative Novels You Might Not Want to Read in Public"
+description: "It's surprising that in 2013, there are still some provocative novels you might not want to read in public."
 url: "https://books.allwomenstalk.com/provocative-novels-you-might-not-want-to-read-in-public/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 7 Provocative Novels You Might Not Want to Read in Public ...
+# 7 Provocative Novels You Might Not Want to Read in Public
 
 It's surprising that in 2013, there are still some provocative novels you might not want to read in public. Sure, you shouldn't give a damn what anyone thinks of you, especially if you're getting lost in your favorite book on the train or in the park, but the truth of the matter is that there are many provocative novels, both new and old, that might inspire some strange looks or smirks if someone spies you reading them out in the open. The question is, would you really care?
 
@@ -56,18 +56,18 @@ Some of these really shouldn't qualify as provocative novels any longer, but the
 
 ## Related Posts
 
-- [understanding yourself book](https://books.allwomenstalk.com/inspiring-books-you-need-to-read-to-get-to-know-yourself-better/)
-- [worst movies based on books](https://books.allwomenstalk.com/great-books-that-made-bad-movies/)
-- [example of drama book](https://books.allwomenstalk.com/dramatic-books-youll-love-this-summer/)
-- [stephen kingg](https://books.allwomenstalk.com/authors-id-love-to-have-a-conversation-with/)
-- [famous authors who were rejected](https://books.allwomenstalk.com/famous-authors-who-were-rejected-and-finally-made-it-big/)
-- [what are the classic books everyone should read?](https://books.allwomenstalk.com/classic-novels-with-timeless-messages-to-read-now/)
 - [famous mystery detectives](https://books.allwomenstalk.com/greatest-fictional-detectives-that-you-should-read-about/)
+- [what are the classic books everyone should read?](https://books.allwomenstalk.com/classic-novels-with-timeless-messages-to-read-now/)
+- [example of drama book](https://books.allwomenstalk.com/dramatic-books-youll-love-this-summer/)
+- [understanding yourself book](https://books.allwomenstalk.com/inspiring-books-you-need-to-read-to-get-to-know-yourself-better/)
 - [awesome graphic novels](https://books.allwomenstalk.com/awesome-graphic-novels-thatll-make-your-jaw-drop/)
-- [books about parties](https://books.allwomenstalk.com/books-for-theme-parties-your-guests-will-adore/)
+- [worst movies based on books](https://books.allwomenstalk.com/great-books-that-made-bad-movies/)
 - [great book characters](https://books.allwomenstalk.com/famous-book-characters-that-inspire-me-every-day/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
-- [7 Books I Wish I Had Not Wasted My Time Reading .....](https://allwomenstalk.com/7-books-i-wish-i-had-not-wasted-my-time-reading/)
+- [stephen kingg](https://books.allwomenstalk.com/authors-id-love-to-have-a-conversation-with/)
+- [books about parties](https://books.allwomenstalk.com/books-for-theme-parties-your-guests-will-adore/)
+- [famous authors who were rejected](https://books.allwomenstalk.com/famous-authors-who-were-rejected-and-finally-made-it-big/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 Books I Wish I Had Not Wasted My Time Reading](https://allwomenstalk.com/7-books-i-wish-i-had-not-wasted-my-time-reading/)
 
 ## Site Information
 

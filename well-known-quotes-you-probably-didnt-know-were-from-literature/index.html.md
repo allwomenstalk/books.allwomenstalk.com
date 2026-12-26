@@ -1,12 +1,12 @@
 ---
-title: "9 Well-Known Quotes You Probably Didn't Know Were from Literature ..."
-description: "\"…and Therefore Never Send to Know for Whom the Bell Tolls; It Tolls for Thee.\""
+title: "9 Well-Known Quotes You Probably Didn't Know Were from Literature"
+description: "We've all heard well known quotes thrown around, but how often do we know the source of those quotes?"
 url: "https://books.allwomenstalk.com/well-known-quotes-you-probably-didnt-know-were-from-literature/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Well\-Known Quotes You Probably Didn't Know Were from Literature ...
+# 9 Well\-Known Quotes You Probably Didn't Know Were from Literature
 
 We've all heard well known quotes thrown around, but how often do we know the source of those quotes? Much of the time the source of well known quotes is literature -- popular essays, speeches, books, poems, and so on. There are some quotes we all know come from literature, such as "To be or not to be", which is from Shakespeare's 'Hamlet,' but what about the popular quotes that aren't so easily traced back to their literary sources? Below are 9 well known quotes that you probably didn't know were from literature.
 
@@ -52,18 +52,18 @@ It's fun learning new quotes, but it's even more fun learning where they came fr
 
 ## Related Posts
 
-- [dr seuss stand out quote](https://inspiration.allwomenstalk.com/insipiring-quotes-from-dr-seuss-to-live-by/)
-- [one's dignity may be assaulted quote](https://inspiration.allwomenstalk.com/inspirational-quotes-from-michael-j-fox-that-you-cant-help-but-love/)
-- [hold forever](https://inspiration.allwomenstalk.com/inspirational-memories-to-hold-onto-forever/)
-- [joybell c quotes](https://lifestyle.allwomenstalk.com/enlightening-quotes-to-hang-on-your-wall/)
-- [love quotes about dreams](https://inspiration.allwomenstalk.com/great-inspirational-quotes-about-following-your-dreams/)
 - [self love workout quotes](https://fitness.allwomenstalk.com/motivational-workout-quotes-that-will-change-your-life/)
-- [tiger motivation quotes](https://fitness.allwomenstalk.com/motivational-workout-quotes-to-awaken-your-inner-tiger/)
-- [charles manson funny quotes](https://inspiration.allwomenstalk.com/thought-provoking-marilyn-manson-quotes-thatll-make-you-change-the-way-you-think-about-him/)
-- [my wardrobe quotes](https://inspiration.allwomenstalk.com/quotes-to-hang-in-your-closet-for-inspiration/)
+- [joybell c quotes](https://lifestyle.allwomenstalk.com/enlightening-quotes-to-hang-on-your-wall/)
+- [dr seuss stand out quote](https://inspiration.allwomenstalk.com/insipiring-quotes-from-dr-seuss-to-live-by/)
+- [hold forever](https://inspiration.allwomenstalk.com/inspirational-memories-to-hold-onto-forever/)
 - [who is one person that you look up to and why](https://inspiration.allwomenstalk.com/inspirational-people-to-look-up-to/)
-- [8 Worst Books Written by Celebs ...](https://celebs.allwomenstalk.com/8-worst-books-written-by-celebs/)
-- [10 Fun Harry Potter Facts You Didn't Know ...](https://lifestyle.allwomenstalk.com/fun-harry-potter-facts-you-didnt-know/)
+- [tiger motivation quotes](https://fitness.allwomenstalk.com/motivational-workout-quotes-to-awaken-your-inner-tiger/)
+- [my wardrobe quotes](https://inspiration.allwomenstalk.com/quotes-to-hang-in-your-closet-for-inspiration/)
+- [love quotes about dreams](https://inspiration.allwomenstalk.com/great-inspirational-quotes-about-following-your-dreams/)
+- [one's dignity may be assaulted quote](https://inspiration.allwomenstalk.com/inspirational-quotes-from-michael-j-fox-that-you-cant-help-but-love/)
+- [charles manson funny quotes](https://inspiration.allwomenstalk.com/thought-provoking-marilyn-manson-quotes-thatll-make-you-change-the-way-you-think-about-him/)
+- [8 Worst Books Written by Celebs](https://celebs.allwomenstalk.com/8-worst-books-written-by-celebs/)
+- [10 Fun Harry Potter Facts You Didn't Know](https://lifestyle.allwomenstalk.com/fun-harry-potter-facts-you-didnt-know/)
 
 ## Site Information
 

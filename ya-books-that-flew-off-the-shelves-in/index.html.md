@@ -1,12 +1,12 @@
 ---
-title: "7 YA Books That Flew off the Shelves in 2014 ..."
-description: "The Fault in Our Stars by John Green; If I Stay by Gayle Forman; We Were Liars by E. Lockhart; Panic by Lauren Oliver"
+title: "7 YA Books That Flew off the Shelves in 2014"
+description: "There are 2014 YA books that you need to read if you haven't already."
 url: "https://books.allwomenstalk.com/ya-books-that-flew-off-the-shelves-in/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2015-01-14"
 ---
 
-# 7 YA Books That Flew off the Shelves in 2014 ...
+# 7 YA Books That Flew off the Shelves in 2014
 
 There are 2014 YA books that you need to read if you haven't already. These books may not have been written in 2014, but they reached their peak in popularity during the year. Most of them have landed a spot on the best selling list and have gained respect in their field. So the next time that you're bored, pick up one of the following popular 2014 YA books:
 
@@ -56,18 +56,18 @@ There's no reason to wait for new books in 2015 when there are so many great one
 
 ## Related Posts
 
-- [Want to Be a Writer? Here's How to Publish Your Ow...](https://books.allwomenstalk.com/want-to-be-a-writer-heres-how-to-publish-your-own-e-book/)
-- [7 Literary Inspired Dates Bookworms Will Love ...](https://love.allwomenstalk.com/literary-inspired-dates-bookworms-will-love/)
+- [7 Brilliant Literary Walks to Follow in the Footsteps of Greatness](https://travel.allwomenstalk.com/brilliant-literary-walks-to-follow-in-the-footsteps-of-greatness/)
+- [7 Thrilling Novels Gone Girl Fans Will Adore](https://books.allwomenstalk.com/thrilling-novels-gone-girl-fans-will-adore/)
+- [7 Struggles of Being a Bookworm](https://funny.allwomenstalk.com/struggles-of-being-a-bookworm/)
+- [7 Books to Read to Inspire You about Being a Woman in the Workplace](https://books.allwomenstalk.com/books-to-read-to-inspire-you-about-being-a-woman-in-the-workplace/)
 - [books every college student should read](https://books.allwomenstalk.com/essential-books-that-every-college-student-should-read/)
 - [literature classic romance novels](https://books.allwomenstalk.com/classic-books-about-love-every-girl-should-read-at-least-once/)
-- [You Won't Want to Sleep Once You Start Reading The...](https://books.allwomenstalk.com/you-wont-want-to-sleep-once-you-start-reading-these-mind-blowing-scifi-novels/)
-- [Love the Divergent Series? then You'll Love These ...](https://books.allwomenstalk.com/love-the-divergent-series-then-youll-love-these-books-too/)
-- [7 Brilliant Literary Walks to Follow in the Footst...](https://travel.allwomenstalk.com/brilliant-literary-walks-to-follow-in-the-footsteps-of-greatness/)
-- [7 Books to Read to Inspire You about Being a Woman...](https://books.allwomenstalk.com/books-to-read-to-inspire-you-about-being-a-woman-in-the-workplace/)
-- [7 Thrilling Novels Gone Girl Fans Will Adore ...](https://books.allwomenstalk.com/thrilling-novels-gone-girl-fans-will-adore/)
-- [7 Struggles of Being a Bookworm ...](https://funny.allwomenstalk.com/struggles-of-being-a-bookworm/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [10 Best Children's Books ...](https://allwomenstalk.com/10-best-childrens-books/)
+- [Want to Be a Writer? Here's How to Publish Your Own E-Book](https://books.allwomenstalk.com/want-to-be-a-writer-heres-how-to-publish-your-own-e-book/)
+- [7 Literary Inspired Dates Bookworms Will Love](https://love.allwomenstalk.com/literary-inspired-dates-bookworms-will-love/)
+- [Love the Divergent Series? then You'll Love These Books, Too](https://books.allwomenstalk.com/love-the-divergent-series-then-youll-love-these-books-too/)
+- [You Won't Want to Sleep Once You Start Reading These Mind Blowing Scifi Novels](https://books.allwomenstalk.com/you-wont-want-to-sleep-once-you-start-reading-these-mind-blowing-scifi-novels/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [10 Best Children's Books](https://allwomenstalk.com/10-best-childrens-books/)
 
 ## Site Information
 

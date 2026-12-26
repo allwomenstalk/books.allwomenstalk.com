@@ -1,12 +1,12 @@
 ---
-title: "Read These Books before They Become Movies in 2016 ..."
-description: "The Girl on the Train by Paula Hawkins; Fantastic Beasts and Where to Find Them by Newt Scamander; Me before You by Jojo Moyes"
+title: "Read These Books before They Become Movies in 2016"
+description: "The book is usually better than the movie. That's why you should do a little bit of reading before you visit the cinema."
 url: "https://books.allwomenstalk.com/read-these-books-before-they-become-movies-in/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# Read These Books before They Become Movies in 2016 ...
+# Read These Books before They Become Movies in 2016
 
 The book is usually better than the movie. That's why you should do a little bit of reading before you visit the cinema. According to [Good Housekeeping,](https://www.goodhousekeeping.com/life/entertainment/news/a36434/books-turning-into-movies-2016/) here are a few books to read before their movies come out later in the year:
 
@@ -55,15 +55,15 @@ Read it here: [amazon.com](http://www.amazon.com?ref=allwomenstalk.com)
 - [you.com how to write well](https://lifestyle.allwomenstalk.com/websites-thatll-make-you-a-better-writer/)
 - [kindle paperwhite free books](https://books.allwomenstalk.com/kindle-secrets-thatll-make-reading-more-fun/)
 - [fit book it](https://books.allwomenstalk.com/how-to-fit-more-reading-into-your-schedule-this-year/)
-- [best wine book](https://lifestyle.allwomenstalk.com/the-best-book-and-wine-pairings-for-a-quiet-night-in/)
-- [detective scott young lapd](https://books.allwomenstalk.com/these-mystery-books-will-engage-your-inner-detective/)
-- [hot scenes in books](https://books.allwomenstalk.com/literary-books-that-actually-have-amazing-sex-scenes/)
-- [taboo reading](https://books.allwomenstalk.com/retro-reads-that-the-world-once-considered-taboo/)
 - [funniest novels](https://books.allwomenstalk.com/the-funniest-book-dedications-ever-written/)
-- [book with different endings](https://books.allwomenstalk.com/books-that-will-blow-your-mind-with-their-surprise-endings/)
+- [hot scenes in books](https://books.allwomenstalk.com/literary-books-that-actually-have-amazing-sex-scenes/)
 - [famous opening lines of children's books](https://books.allwomenstalk.com/the-best-opening-lines-from-childrens-books/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [taboo reading](https://books.allwomenstalk.com/retro-reads-that-the-world-once-considered-taboo/)
+- [detective scott young lapd](https://books.allwomenstalk.com/these-mystery-books-will-engage-your-inner-detective/)
+- [book with different endings](https://books.allwomenstalk.com/books-that-will-blow-your-mind-with-their-surprise-endings/)
+- [best wine book](https://lifestyle.allwomenstalk.com/the-best-book-and-wine-pairings-for-a-quiet-night-in/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

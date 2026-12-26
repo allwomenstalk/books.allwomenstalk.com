@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Mystery Book Series with Recurring Characters ..."
-description: "Patricia Cornwell and Kay Scarpetta; James Patterson and Alex Cross; Jonathan Kellerman and Alex Delaware; John Sanford and Lucas Davenport"
+title: "7 Awesome Mystery Book Series with Recurring Characters"
+description: "There is nothing more relaxing than reading, and I especially enjoy mystery book series with recurring characters."
 url: "https://books.allwomenstalk.com/awesome-mystery-book-series-with-recurring-characters/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 7 Awesome Mystery Book Series with Recurring Characters ...
+# 7 Awesome Mystery Book Series with Recurring Characters
 
 There is nothing more relaxing than reading, and I especially enjoy mystery book series with recurring characters. I think you grow to appreciate the characters and their jobs, their personal issues and quirks. Alex Cross has such a love of his family. Lucas Davenport sounds super sexy with his scarred face. And while not necessarily a mystery series, there is intrigue with Louis and Lestat. Take a look at my own personal list of favorite mystery book series (in no particular order) with recurring characters. Share your favorites, too!
 
@@ -49,18 +49,18 @@ I hope you will give these books a try and enjoy them as much as I have and do. 
 
 ## Related Posts
 
-- [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
-- [books on compulsive eating](https://books.allwomenstalk.com/amazing-books-for-disordered-eating/)
 - [burned by love movie](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
 - [20 something book](https://books.allwomenstalk.com/absolutely-amazing-books-to-read-in-your-20s/)
-- [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
 - [best victorian novel](https://books.allwomenstalk.com/victorian-novels-worth-reading/)
-- [famous mystery detectives](https://books.allwomenstalk.com/greatest-fictional-detectives-that-you-should-read-about/)
+- [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
+- [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
+- [books on compulsive eating](https://books.allwomenstalk.com/amazing-books-for-disordered-eating/)
 - [hottest game characters male](https://books.allwomenstalk.com/hottest-male-book-characters-i-wish-were-real/)
-- [what are the classic books everyone should read?](https://books.allwomenstalk.com/classic-novels-with-timeless-messages-to-read-now/)
 - [xaviera hollander books pdf](https://books.allwomenstalk.com/provocative-novels-you-might-not-want-to-read-in-public/)
-- [8 Surprisingly Good Books by Celebrities ...](https://celebs.allwomenstalk.com/surprisingly-good-books-by-celebrities/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [famous mystery detectives](https://books.allwomenstalk.com/greatest-fictional-detectives-that-you-should-read-about/)
+- [what are the classic books everyone should read?](https://books.allwomenstalk.com/classic-novels-with-timeless-messages-to-read-now/)
+- [8 Surprisingly Good Books by Celebrities](https://celebs.allwomenstalk.com/surprisingly-good-books-by-celebrities/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
 
 ## Site Information
 

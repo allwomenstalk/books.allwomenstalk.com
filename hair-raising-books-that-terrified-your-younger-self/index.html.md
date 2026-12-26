@@ -1,12 +1,12 @@
 ---
-title: "7 Hair-Raising Books That Terrified Your Younger Self ..."
-description: "The Legend of Sleepy Hollow by Washington Irving; Scary Stories to Tell in the Dark by Alvin Schwartz and Brett Helquist; The Witches by Roald Dahl"
+title: "7 Hair-Raising Books That Terrified Your Younger Self"
+description: "Hair raising books were my secret thrill when I was younger – even when I read something so scary and nightmarish that it made me sneak into my parents'…"
 url: "https://books.allwomenstalk.com/hair-raising-books-that-terrified-your-younger-self/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-10-26"
 ---
 
-# 7 Hair\-Raising Books That Terrified Your Younger Self ...
+# 7 Hair\-Raising Books That Terrified Your Younger Self
 
 Hair raising books were my secret thrill when I was younger – even when I read something so scary and nightmarish that it made me sneak into my parents' room in the middle of the night. I still love to be scared, which is why I'm such a huge fan of horror movies and novels by authors such as Stephen King. Now, however, I don't lie awake nights thinking that the little girl from The Ring is going to crawl through my TV or that Pennywise the Clown might start whispering to me through the drain. When I was a youngster reading the following hair raising books, however, I was never quite sure...
 
@@ -56,18 +56,18 @@ Obviously these books didn't quell my urge to be scared, because I moved on to S
 
 ## Related Posts
 
-- [7 Brilliant Dystopian Books Worth Checking out ...](https://books.allwomenstalk.com/brilliant-dystopian-books-worth-checking-out/)
-- [books to read when you feel stuck](https://books.allwomenstalk.com/inspirational-books-to-pick-up-if-youre-in-a-job-rut/)
-- [7 Much-Loved Books to Share with Your Child ...](https://parenting.allwomenstalk.com/much-loved-books-to-share-with-your-child/)
-- [mindy kaling jk rowling](https://inspiration.allwomenstalk.com/writers-to-look-at-for-inspiration-when-youre-in-a-rut/)
-- [7 of the Best Christian Books on Marriage I Have H...](https://books.allwomenstalk.com/of-the-best-christian-books-on-marriage-i-have-had-the-pleasure-of-reading/)
-- [7 Awesome Reads for Your Next Book Club ...](https://books.allwomenstalk.com/awesome-reads-for-your-next-book-club/)
-- [9 Things You Should Know about the 'Divergent' Ser...](https://bilbr.com/things-you-should-know-about-the-divergent-series/)
-- [10 Great 2013 Books for Every Book Lover ...](https://books.allwomenstalk.com/great-books-for-every-book-lover/)
+- [7 of the Best Christian Books on Marriage I Have Had the Pleasure of Reading](https://books.allwomenstalk.com/of-the-best-christian-books-on-marriage-i-have-had-the-pleasure-of-reading/)
+- [7 Fascinating Autobiographies with Compelling Tales You've Got to Read](https://books.allwomenstalk.com/fascinating-autobiographies-with-compelling-tales-youve-got-to-read/)
 - [john kennedy o'toole](https://books.allwomenstalk.com/authors-who-only-wrote-one-book-but-oh-what-books/)
-- [7 Fascinating Autobiographies with Compelling Tale...](https://books.allwomenstalk.com/fascinating-autobiographies-with-compelling-tales-youve-got-to-read/)
-- [7 Scariest Stephen King Novels ...](https://allwomenstalk.com/7-scariest-stephen-king-novels/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 Brilliant Dystopian Books Worth Checking out](https://books.allwomenstalk.com/brilliant-dystopian-books-worth-checking-out/)
+- [7 Awesome Reads for Your Next Book Club](https://books.allwomenstalk.com/awesome-reads-for-your-next-book-club/)
+- [mindy kaling jk rowling](https://inspiration.allwomenstalk.com/writers-to-look-at-for-inspiration-when-youre-in-a-rut/)
+- [books to read when you feel stuck](https://books.allwomenstalk.com/inspirational-books-to-pick-up-if-youre-in-a-job-rut/)
+- [7 Much-Loved Books to Share with Your Child](https://parenting.allwomenstalk.com/much-loved-books-to-share-with-your-child/)
+- [9 Things You Should Know about the 'Divergent' Series](https://bilbr.com/things-you-should-know-about-the-divergent-series/)
+- [10 Great 2013 Books for Every Book Lover](https://books.allwomenstalk.com/great-books-for-every-book-lover/)
+- [7 Scariest Stephen King Novels](https://allwomenstalk.com/7-scariest-stephen-king-novels/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

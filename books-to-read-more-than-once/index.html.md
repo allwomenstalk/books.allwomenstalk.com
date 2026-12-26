@@ -1,12 +1,12 @@
 ---
-title: "7 Books to Read More than Once ..."
-description: "Pride and Prejudice by Jane Austen; A Song of Ice and Fire by George R.R. Martin; The Alchemist by Paulo Coelho; The Red Tent by Anita Diamant"
+title: "7 Books to Read More than Once"
+description: "Books to read more than once are my favorite kind because, let’s face it, a great work of literature should enable you to enjoy it over and over again…"
 url: "https://books.allwomenstalk.com/books-to-read-more-than-once/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-01-05"
 ---
 
-# 7 Books to Read More than Once ...
+# 7 Books to Read More than Once
 
 Books to read more than once are my favorite kind because, let’s face it, a great work of literature should enable you to enjoy it over and over again despite the fact that you already know how it ends. It reveals itself to you a bit more each time, making more, less or different sense with each read. Yes, I’m obsessed with my favorite reads like that and am constantly on a mission to find a new-to-me book that I could read, love, enjoy then promptly add to my list of books to reread, rediscover and enjoy some more. And these are some of my favorite books to read more than once.
 
@@ -42,18 +42,18 @@ Have you read and reread any of these and what are you favorite reads?
 
 ## Related Posts
 
-- [natural beauty booksy](https://books.allwomenstalk.com/great-natural-beauty-books/)
-- [raw vegan recipe book](https://books.allwomenstalk.com/fabulous-raw-food-books-to-read/)
-- [the lost series books](https://books.allwomenstalk.com/book-series-to-get-lost-in-this-summer/)
 - [peter pan decoration ideas](https://parenting.allwomenstalk.com/cute-baby-shower-ideas-based-on-books/)
-- [popular children book series](https://books.allwomenstalk.com/book-series-that-are-great-for-kids/)
-- [good mystery series](https://books.allwomenstalk.com/awesome-mystery-book-series-with-recurring-characters/)
-- [good books for young woman](https://books.allwomenstalk.com/career-books-every-young-woman-should-read/)
+- [raw vegan recipe book](https://books.allwomenstalk.com/fabulous-raw-food-books-to-read/)
 - [uses for old books](https://diy.allwomenstalk.com/creative-things-to-do-with-old-books/)
+- [natural beauty booksy](https://books.allwomenstalk.com/great-natural-beauty-books/)
+- [popular children book series](https://books.allwomenstalk.com/book-series-that-are-great-for-kids/)
 - [fiction writing site](https://books.allwomenstalk.com/websites-to-use-when-writing-fiction/)
+- [the lost series books](https://books.allwomenstalk.com/book-series-to-get-lost-in-this-summer/)
+- [good books for young woman](https://books.allwomenstalk.com/career-books-every-young-woman-should-read/)
 - [twitter account reader](https://books.allwomenstalk.com/literary-feeds-to-follow-on-twitter/)
-- [7 Children’s Books Every Adult Should Read …](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [good mystery series](https://books.allwomenstalk.com/awesome-mystery-book-series-with-recurring-characters/)
+- [7 Children’s Books Every Adult Should Read](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

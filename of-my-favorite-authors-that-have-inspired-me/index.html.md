@@ -1,12 +1,12 @@
 ---
-title: "7 of My Favorite Authors That Have Inspired Me ..."
-description: "Edgar Allan Poe; Junot Diaz; Sir Arthur Conan Doyle; John Steinbeck; Sandra Cisneros"
+title: "7 of My Favorite Authors That Have Inspired Me"
+description: "As a bibliophile, reading novels by many of my favorite authors actually inspired me to pursue a career in the writing field."
 url: "https://books.allwomenstalk.com/of-my-favorite-authors-that-have-inspired-me/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-04-05"
 ---
 
-# 7 of My Favorite Authors That Have Inspired Me ...
+# 7 of My Favorite Authors That Have Inspired Me
 
 As a bibliophile, reading novels by many of my favorite authors actually inspired me to pursue a career in the writing field. From John Steinbeck to Edgar Allan Poe, I attribute my eclectic taste in books to the amount of intricately detailed books that I've stumbled across since my childhood. When I was younger, I had an English teacher who would encourage me to read a variety of books in different genres, something that I am more than grateful for. Here are a few of my favorite authors that have motivated me in diverse ways.
 
@@ -56,18 +56,18 @@ This barely scratches the surface of the amount of compelling authors that have 
 
 ## Related Posts
 
-- [guide for teens](https://teen.allwomenstalk.com/things-a-teenager-must-know-your-ultimate-teenage-survival-guide/)
-- [authors similar to ted dekker](https://books.allwomenstalk.com/christian-book-authors-to-inspire-you/)
-- [yoga for women's health](https://books.allwomenstalk.com/brilliant-books-about-yoga-for-women/)
-- [amazing autobiographies](https://books.allwomenstalk.com/amazing-autobiographies-that-deal-with-tough-issues/)
 - [watch kite runner](https://books.allwomenstalk.com/reasons-you-should-read-the-kite-runner-today/)
+- [yoga for women's health](https://books.allwomenstalk.com/brilliant-books-about-yoga-for-women/)
+- [authors similar to ted dekker](https://books.allwomenstalk.com/christian-book-authors-to-inspire-you/)
+- [guide for teens](https://teen.allwomenstalk.com/things-a-teenager-must-know-your-ultimate-teenage-survival-guide/)
 - [alligator spaghetti children's book](https://parenting.allwomenstalk.com/fun-sing-along-books-that-your-kids-will-love/)
-- [books the wealthy read](https://money.allwomenstalk.com/best-finance-books-rich-people-read/)
+- [amazing autobiographies](https://books.allwomenstalk.com/amazing-autobiographies-that-deal-with-tough-issues/)
 - [who is the giver in the book](https://books.allwomenstalk.com/reasons-you-should-read-the-book-before-seeing-the-giver-in-theaters/)
-- [dog man 13](https://books.allwomenstalk.com/influential-books-that-have-been-banned/)
 - [incenstual](https://celebs.allwomenstalk.com/great-books-loved-by-celebrities/)
-- [7 Book Series I Love ...](https://allwomenstalk.com/7-book-series-i-love/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [dog man 13](https://books.allwomenstalk.com/influential-books-that-have-been-banned/)
+- [books the wealthy read](https://money.allwomenstalk.com/best-finance-books-rich-people-read/)
+- [7 Book Series I Love](https://allwomenstalk.com/7-book-series-i-love/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

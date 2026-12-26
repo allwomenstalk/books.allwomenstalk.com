@@ -1,12 +1,12 @@
 ---
-title: "7 Tattoos Inspired by Books ..."
-description: "The Giving Tree; Harry Potter; Alice’s Adventures in Wonderland; The Lord of the Rings; Where the Wild Things Are"
+title: "7 Tattoos Inspired by Books"
+description: "Tattoos inspired by books are some of my favorite tattoos to learn about because they always have so much meaning behind them!"
 url: "https://books.allwomenstalk.com/tattoos-inspired-by-books/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-06-02"
 ---
 
-# 7 Tattoos Inspired by Books ...
+# 7 Tattoos Inspired by Books
 
 Tattoos inspired by books are some of my favorite tattoos to learn about because they always have so much meaning behind them! Whenever you ask someone what their tattoo means, there is always a really awesome story behind it! Whether you love lots of books or a specific one really stuck with you, tattoos are awesome ways to express your love for those printed beauties! Here are some of my favorite tattoos inspired by books that I have read!
 
@@ -56,18 +56,18 @@ Tattoos inspired by books are some of the coolest and most creative tattoos I ha
 
 ## Related Posts
 
-- [fiction writing site](https://books.allwomenstalk.com/websites-to-use-when-writing-fiction/)
-- [natural beauty booksy](https://books.allwomenstalk.com/great-natural-beauty-books/)
-- [jokes aside artinya](https://books.allwomenstalk.com/books-to-read-more-than-once/)
-- [uses for old books](https://diy.allwomenstalk.com/creative-things-to-do-with-old-books/)
-- [popular children book series](https://books.allwomenstalk.com/book-series-that-are-great-for-kids/)
-- [booksontape](https://books.allwomenstalk.com/beautifully-read-books-on-tape/)
 - [what books do they make you read in high school](https://books.allwomenstalk.com/books-from-high-school-you-should-re-read/)
-- [raw vegan recipe book](https://books.allwomenstalk.com/fabulous-raw-food-books-to-read/)
 - [reading inspirational books](https://books.allwomenstalk.com/inspirational-books-to-read-this-summer/)
+- [booksontape](https://books.allwomenstalk.com/beautifully-read-books-on-tape/)
+- [jokes aside artinya](https://books.allwomenstalk.com/books-to-read-more-than-once/)
 - [peter pan decoration ideas](https://parenting.allwomenstalk.com/cute-baby-shower-ideas-based-on-books/)
-- [7 Book Series I Love ...](https://allwomenstalk.com/7-book-series-i-love/)
-- [7 Cool Celebrity Tattoos ...](https://allwomenstalk.com/7-cool-celebrity-tattoos/)
+- [raw vegan recipe book](https://books.allwomenstalk.com/fabulous-raw-food-books-to-read/)
+- [uses for old books](https://diy.allwomenstalk.com/creative-things-to-do-with-old-books/)
+- [natural beauty booksy](https://books.allwomenstalk.com/great-natural-beauty-books/)
+- [popular children book series](https://books.allwomenstalk.com/book-series-that-are-great-for-kids/)
+- [fiction writing site](https://books.allwomenstalk.com/websites-to-use-when-writing-fiction/)
+- [7 Book Series I Love](https://allwomenstalk.com/7-book-series-i-love/)
+- [7 Cool Celebrity Tattoos](https://allwomenstalk.com/7-cool-celebrity-tattoos/)
 
 ## Site Information
 

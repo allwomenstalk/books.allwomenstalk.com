@@ -1,12 +1,12 @@
 ---
-title: "17 Music Memoirs to Put on Your Reading List ..."
-description: "Rat Girl by Kristin Hersh; Just Kids by Patti Smith; Cash by Johnny Cash; Coal Miner’s Daughter by Loretta Lynn; Life by Keith Richards"
+title: "17 Music Memoirs to Put on Your Reading List"
+description: "If you've ever wondered what it's really like to be a rock star, now's your chance: there are so many memoirs out there!"
 url: "https://books.allwomenstalk.com/music-memoirs-to-put-on-your-reading-list/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# 17 Music Memoirs to Put on Your Reading List ...
+# 17 Music Memoirs to Put on Your Reading List
 
 If you've ever wondered what it's really like to be a rock star, now's your chance: there are so many memoirs out there! From the godmother of punk, Patti Smith, to the husband of Beyonce (and a musician in his own right) Jay-Z, every musician with his or her salt is telling all. Here are some excellent music memoirs to add to your must-read list.
 
@@ -131,18 +131,18 @@ An amazing read, even if you aren't a music fan in any genre at all.
 
 ## Related Posts
 
-- [highlighted lines from books](https://books.allwomenstalk.com/the-most-highlighted-lines-in-e-books/)
-- [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
+- [curled up dog tattoo](https://books.allwomenstalk.com/books-youll-want-to-curl-up-in-bed-with/)
 - [books for slytherins](https://books.allwomenstalk.com/books-that-slytherins-will-love/)
 - [kate spade biography book](https://books.allwomenstalk.com/books-you-need-on-your-coffee-table-right-now/)
-- [curled up dog tattoo](https://books.allwomenstalk.com/books-youll-want-to-curl-up-in-bed-with/)
-- [books that will shatter you](https://books.allwomenstalk.com/books-that-will-shatter-your-heart-in-to-smithereens/)
-- [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
-- [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
 - [best short story anthologies](https://books.allwomenstalk.com/short-story-anthologies-you-need-on-your-bookshelf/)
+- [books that will shatter you](https://books.allwomenstalk.com/books-that-will-shatter-your-heart-in-to-smithereens/)
+- [highlighted lines from books](https://books.allwomenstalk.com/the-most-highlighted-lines-in-e-books/)
+- [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
+- [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
+- [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
 - [cozy reads for winter](https://books.allwomenstalk.com/books-to-cozy-up-with-on-a-cold-winter-night/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
-- [10 Holiday Must Reads ...](https://allwomenstalk.com/10-holiday-must-reads/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
+- [10 Holiday Must Reads](https://allwomenstalk.com/10-holiday-must-reads/)
 
 ## Site Information
 

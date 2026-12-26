@@ -1,12 +1,12 @@
 ---
-title: "7 Sensational Books by Charles Dickens ..."
-description: "Great Expectations; A Tale of Two Cities; A Christmas Carol; Oliver Twist; Bleak House"
+title: "7 Sensational Books by Charles Dickens"
+description: "If given the chance, I would talk about all of the wonderful books by Charles Dickens every single day."
 url: "https://books.allwomenstalk.com/sensational-books-by-charles-dickens/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-12-18"
 ---
 
-# 7 Sensational Books by Charles Dickens ...
+# 7 Sensational Books by Charles Dickens
 
 If given the chance, I would talk about all of the wonderful books by Charles Dickens every single day. His intricate writing style has never failed to leave me breathless; in the feat of his marvelous words, I always find myself being in sync with his complex yet relatable characters. He somehow manages to embed both a level of distance and comfort in every story, allowing his audience to feel as if they are close to the text. These sensational books by Charles Dickens are certainly classic in their own right.
 
@@ -56,18 +56,18 @@ Charles Dickens is rightfully considered to be one of the greatest literary figu
 
 ## Related Posts
 
-- [christian historical fiction male authors](https://books.allwomenstalk.com/of-my-favorite-christian-fiction-authors/)
+- [books like mitford series](https://books.allwomenstalk.com/fictional-novels-by-nancy-mitford-that-are-extremely-entertaining/)
+- [top travel books for kids](https://books.allwomenstalk.com/books-to-get-your-kids-interested-in-travel/)
 - [best novel by edith wharton](https://books.allwomenstalk.com/edith-wharton-novels-to-delve-into/)
+- [christian historical fiction male authors](https://books.allwomenstalk.com/of-my-favorite-christian-fiction-authors/)
 - [scariest book to read](https://books.allwomenstalk.com/haunting-horror-novels-for-kindle/)
 - [best hermann hesse books](https://books.allwomenstalk.com/amazing-books-all-teenagers-should-read/)
-- [plays by jon fosse](https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/)
-- [alice in wonderland inspired tattoos](https://books.allwomenstalk.com/best-literary-tattoos/)
 - [literature in the 1960s](https://books.allwomenstalk.com/books-to-read-to-boost-your-knowledge-of-the-1960s/)
+- [alice in wonderland inspired tattoos](https://books.allwomenstalk.com/best-literary-tattoos/)
+- [plays by jon fosse](https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/)
 - [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
-- [top travel books for kids](https://books.allwomenstalk.com/books-to-get-your-kids-interested-in-travel/)
-- [books like mitford series](https://books.allwomenstalk.com/fictional-novels-by-nancy-mitford-that-are-extremely-entertaining/)
-- [8 Great Victorian Novelists ...](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [8 Great Victorian Novelists](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
 
 ## Site Information
 

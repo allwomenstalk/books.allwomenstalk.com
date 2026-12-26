@@ -1,12 +1,12 @@
 ---
-title: "Explosive Novels Set in WW1 That Will Tug at Your Emotions ..."
-description: "Parade’s End by Ford Madox Ford (1924 – 1928); Birdsong by Sebastian Faulks (1993); A Farewell to Arms by Ernest Hemingway (1929)"
+title: "Explosive Novels Set in WW1 That Will Tug at Your Emotions"
+description: "Novels set in the First World War are set in one of history’s most turbulent eras."
 url: "https://books.allwomenstalk.com/most-excellent-novels-set-in-the-first-world-war/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-06-26"
 ---
 
-# Explosive Novels Set in WW1 That Will Tug at Your Emotions ...
+# Explosive Novels Set in WW1 That Will Tug at Your Emotions
 
 Novels set in the First World War are set in one of history’s most turbulent eras. On 28th July 1914, one calendar month after the assassination of Archduke Franz Ferdinand, Austria declared war on Serbia, setting in motion events to change the world forever. Novels set in the First World War deal with the conflict, the bloodshed, the suffering and the lives of servicemen and the people the war touched. The centenary year of the bloodiest battle of WWI - The Somme - seems a perfectly apt time to pick up a novel to learn more and to honor the memory of those lost.
 
@@ -70,18 +70,18 @@ Any of these novels set in World War I will leave you emotional, charged with wo
 
 ## Related Posts
 
-- [books to inspire creativity](https://books.allwomenstalk.com/books-about-creativity-to-inspire-you/)
-- [charles dickens novels list chronological order](https://books.allwomenstalk.com/reasons-to-read-at-least-one-charles-dickens-novel/)
-- [mr mercedes amazon](https://books.allwomenstalk.com/bestselling-audio-books-on-amazon-to-check-out-soon/)
-- [is the wizard of oz a banned book](https://books.allwomenstalk.com/childrens-books-that-have-been-banned/)
-- [tailchaser's song movie](https://books.allwomenstalk.com/amazing-books-about-cats/)
 - [short story plot twist ideas](https://books.allwomenstalk.com/plot-twists-for-writers-to-keep-your-readers-interested/)
+- [best vegan books](https://books.allwomenstalk.com/best-vegan-books-to-help-you-out-on-your-journey/)
+- [books to inspire creativity](https://books.allwomenstalk.com/books-about-creativity-to-inspire-you/)
+- [mr mercedes amazon](https://books.allwomenstalk.com/bestselling-audio-books-on-amazon-to-check-out-soon/)
 - [top coming of age books](https://books.allwomenstalk.com/fantastic-coming-of-age-novels-to-read-this-summer/)
+- [charles dickens novels list chronological order](https://books.allwomenstalk.com/reasons-to-read-at-least-one-charles-dickens-novel/)
+- [is the wizard of oz a banned book](https://books.allwomenstalk.com/childrens-books-that-have-been-banned/)
 - [books millennials grew up with](https://books.allwomenstalk.com/books-that-have-defined-this-generation/)
 - [famous writers from france](https://books.allwomenstalk.com/best-writers-whove-written-books-inspired-by-paris/)
-- [best vegan books](https://books.allwomenstalk.com/best-vegan-books-to-help-you-out-on-your-journey/)
-- [Great American Novel ...](https://allwomenstalk.com/great-american-novel/)
-- [7 Romantic Novels to Read This Summer ...](https://allwomenstalk.com/7-romantic-novels-to-read-this-summer/)
+- [tailchaser's song movie](https://books.allwomenstalk.com/amazing-books-about-cats/)
+- [Great American Novel](https://allwomenstalk.com/great-american-novel/)
+- [7 Romantic Novels to Read This Summer](https://allwomenstalk.com/7-romantic-novels-to-read-this-summer/)
 
 ## Site Information
 

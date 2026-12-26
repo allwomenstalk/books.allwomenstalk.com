@@ -1,12 +1,12 @@
 ---
-title: "21 Retro Reads That Were Once Taboo to Add to Your List ..."
-description: "Peyton Place; Return to Peyton Place; Lolita; Valley of the Dolls; Lady Chatterley's Lover"
+title: "21 Retro Reads That Were Once Taboo to Add to Your List"
+description: "The tides of popular opinion change, as do society's morals, its prudish quirks, and its general openness in matters of sex, gender, sexuality, race, and…"
 url: "https://books.allwomenstalk.com/retro-reads-that-the-world-once-considered-taboo/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-03-05"
 ---
 
-# 21 Retro Reads That Were Once Taboo to Add to Your List ...
+# 21 Retro Reads That Were Once Taboo to Add to Your List
 
 The tides of popular opinion change, as do society's morals, its prudish quirks, and its general openness in matters of sex, gender, sexuality, race, and diversity. As such, things that were once considered taboo become, with the passage of time, tame and even innocent, if not a bit kitsch in some cases. Consider, for instance, that Harry Potter, Twilight, and 50 Shades of Grey were and are all considered taboo in some areas. That makes it a bit easier to understand why it took so long for the world to come around on the subject of the following risque retro reads.
 
@@ -140,18 +140,18 @@ What are your favorite banned or taboo books?
 
 ## Related Posts
 
+- [detective scott young lapd](https://books.allwomenstalk.com/these-mystery-books-will-engage-your-inner-detective/)
+- [book with different endings](https://books.allwomenstalk.com/books-that-will-blow-your-mind-with-their-surprise-endings/)
+- [best wine book](https://lifestyle.allwomenstalk.com/the-best-book-and-wine-pairings-for-a-quiet-night-in/)
+- [best foodie books](https://books.allwomenstalk.com/books-about-food-that-arent-cookbooks/)
+- [divine secrets of the ya-ya sisterhood quotes](https://books.allwomenstalk.com/what-books-should-you-base-your-life-on/)
+- [most weird books](https://books.allwomenstalk.com/these-weird-books-will-blow-your-mind/)
+- [books that make you see the world differently](https://books.allwomenstalk.com/these-childrens-books-will-make-you-see-the-world-differently/)
 - [famous chinese female authors](https://books.allwomenstalk.com/authors-from-the-90s-that-deserve-your-attention-today/)
 - [best chick flick books to read](https://books.allwomenstalk.com/chick-lit-books-that-every-woman-should-pick-up/)
 - [authors similar to dean koontz](https://books.allwomenstalk.com/books-for-women-who-want-to-become-authors-too/)
-- [detective scott young lapd](https://books.allwomenstalk.com/these-mystery-books-will-engage-your-inner-detective/)
-- [best foodie books](https://books.allwomenstalk.com/books-about-food-that-arent-cookbooks/)
-- [divine secrets of the ya-ya sisterhood quotes](https://books.allwomenstalk.com/what-books-should-you-base-your-life-on/)
-- [book with different endings](https://books.allwomenstalk.com/books-that-will-blow-your-mind-with-their-surprise-endings/)
-- [best wine book](https://lifestyle.allwomenstalk.com/the-best-book-and-wine-pairings-for-a-quiet-night-in/)
-- [most weird books](https://books.allwomenstalk.com/these-weird-books-will-blow-your-mind/)
-- [books that make you see the world differently](https://books.allwomenstalk.com/these-childrens-books-will-make-you-see-the-world-differently/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
-- [8 Controversial Books That You Must Read Now ...](https://allwomenstalk.com/8-controversial-books-that-you-must-read-now/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
+- [8 Controversial Books That You Must Read Now](https://allwomenstalk.com/8-controversial-books-that-you-must-read-now/)
 
 ## Site Information
 

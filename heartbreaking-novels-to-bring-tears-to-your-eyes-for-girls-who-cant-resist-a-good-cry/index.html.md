@@ -1,12 +1,12 @@
 ---
-title: "8 Heartbreaking Novels to Bring Tears to Your Eyes for Girls Who Can't Resist a Good Cry ..."
-description: "All the Bright Places by Jennifer Niven; Eleanor & Park by Rainbow Rowell; Looking for Alaska by John Green; Before I Fall by Lauren Oliver"
+title: "8 Heartbreaking Novels to Bring Tears to Your Eyes for Girls Who Can't Resist a Good Cry"
+description: "Get the tissues ready because these 8 novels will leave you drenched in tears!"
 url: "https://books.allwomenstalk.com/heartbreaking-novels-to-bring-tears-to-your-eyes-for-girls-who-cant-resist-a-good-cry/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2020-12-16"
 ---
 
-# 8 Heartbreaking Novels to Bring Tears to Your Eyes for Girls Who Can't Resist a Good Cry ...
+# 8 Heartbreaking Novels to Bring Tears to Your Eyes for Girls Who Can't Resist a Good Cry
 
 Get the tissues ready because these 8 novels will leave you drenched in tears! For the girls that love to curl up with a good book these well-written novels, although very different, all hold a similar theme. They're tear jerking stories either about love, life, or death, that will leave you breathless and make you ponder life. (Synopsis by Goodreads)
 
@@ -102,18 +102,18 @@ A love story for this generation, Me Before You brings to life two people who co
 
 ## Related Posts
 
-- [read everything](https://books.allwomenstalk.com/benefits-of-reading/)
-- [top 10 life changing books](https://books.allwomenstalk.com/books-that-will-change-your-life/)
-- [spooky books](https://books.allwomenstalk.com/spooky-books-perfect-for-halloween/)
-- [leil lowndes goodreads](https://books.allwomenstalk.com/books-to-improve-your-relationships/)
-- [harry potter miss](https://books.allwomenstalk.com/enticing-books-to-read-if-you-miss-the-harry-potter-series/)
-- [what to read after the hunger games](https://books.allwomenstalk.com/book-series-to-read-if-you-love-the-hunger-games/)
-- [pitfalls of self publishing](https://books.allwomenstalk.com/common-pitfalls-of-self-publishing/)
 - [best book boyfriend](https://books.allwomenstalk.com/best-books-to-read-for-girls-craving-a-bad-boy-fictional-boyfriend/)
+- [harry potter miss](https://books.allwomenstalk.com/enticing-books-to-read-if-you-miss-the-harry-potter-series/)
+- [top 10 life changing books](https://books.allwomenstalk.com/books-that-will-change-your-life/)
+- [read everything](https://books.allwomenstalk.com/benefits-of-reading/)
+- [pitfalls of self publishing](https://books.allwomenstalk.com/common-pitfalls-of-self-publishing/)
+- [spooky books](https://books.allwomenstalk.com/spooky-books-perfect-for-halloween/)
+- [what to read after the hunger games](https://books.allwomenstalk.com/book-series-to-read-if-you-love-the-hunger-games/)
 - [literary classics for adults](https://books.allwomenstalk.com/classic-high-school-novels-you-should-read-again-as-an-adult/)
+- [leil lowndes goodreads](https://books.allwomenstalk.com/books-to-improve-your-relationships/)
 - [books becoming movies](https://movies.allwomenstalk.com/books-becoming-movies-in/)
-- [Top 10 Books Every Woman Should Read ...](https://allwomenstalk.com/top-10-books-every-woman-should-read/)
-- [7 Teen Books about Relationships ...](https://allwomenstalk.com/7-teen-books-about-relationships/)
+- [Top 10 Books Every Woman Should Read](https://allwomenstalk.com/top-10-books-every-woman-should-read/)
+- [7 Teen Books about Relationships](https://allwomenstalk.com/7-teen-books-about-relationships/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Classic Great Literature Works Every Student Should Read ..."
-description: "Animal Farm; Fahrenheit 451; The Adventures of Huckleberry Finn; The Age of Innocence; The Crying of Lot 49"
+title: "10 Classic Great Literature Works Every Student Should Read"
+description: "As a student, there are certain books that your teachers are going to make you read. They will ask you to analyze them and find the meanings in them."
 url: "https://books.allwomenstalk.com/classic-great-literature-works-every-student-should-read/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-01-05"
 ---
 
-# 10 Classic Great Literature Works Every Student Should Read ...
+# 10 Classic Great Literature Works Every Student Should Read
 
 As a student, there are certain books that your teachers are going to make you read. They will ask you to analyze them and find the meanings in them. You are essentially looking to write down the answers that your teacher thinks are right, since artistic works are supposed to be personal, in that you should be able to draw from them what you wish. Here are 10 **classic books every student should read**.
 
@@ -62,18 +62,18 @@ _amazon.com_
 
 ## Related Posts
 
-- [best books on online dating](https://love.allwomenstalk.com/love-at-few-clicks-books-about-online-dating/)
-- [harry potter therapy](https://books.allwomenstalk.com/why-reading-the-harry-potter-books-is-like-therapy/)
-- [Weekend Reads](https://allwomenstalk.com/weekend-reads-product-girl/)
-- [get caught reading](https://allwomenstalk.com/get-caught-reading/)
-- [Summer Reading: the River Cottage Meat Book](https://allwomenstalk.com/summer-reading-the-river-cottage-meat-book/)
-- [book that changed the world](https://books.allwomenstalk.com/books-that-changed-the-world-2/)
-- [Don't Shop without This Book!](https://allwomenstalk.com/dont-shop-without-this-book/)
-- [Charleston Police Officer Writes Book on Dating .....](https://allwomenstalk.com/charleston-police-officer-writes-book-on-dating/)
-- [books to become movies](https://books.allwomenstalk.com/books-becoming-movies-in-2019/)
 - [e-books vs paper books](https://books.allwomenstalk.com/paper-books-vs-e-books/)
-- [7 Children’s Books Every Adult Should Read …](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
-- [10 Best Children's Books ...](https://allwomenstalk.com/10-best-childrens-books/)
+- [books to become movies](https://books.allwomenstalk.com/books-becoming-movies-in-2019/)
+- [book that changed the world](https://books.allwomenstalk.com/books-that-changed-the-world-2/)
+- [harry potter therapy](https://books.allwomenstalk.com/why-reading-the-harry-potter-books-is-like-therapy/)
+- [best books on online dating](https://love.allwomenstalk.com/love-at-few-clicks-books-about-online-dating/)
+- [get caught reading](https://allwomenstalk.com/get-caught-reading/)
+- [Weekend Reads](https://allwomenstalk.com/weekend-reads-product-girl/)
+- [Don't Shop without This Book!](https://allwomenstalk.com/dont-shop-without-this-book/)
+- [Charleston Police Officer Writes Book on Dating](https://allwomenstalk.com/charleston-police-officer-writes-book-on-dating/)
+- [Summer Reading: the River Cottage Meat Book](https://allwomenstalk.com/summer-reading-the-river-cottage-meat-book/)
+- [7 Children’s Books Every Adult Should Read](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
+- [10 Best Children's Books](https://allwomenstalk.com/10-best-childrens-books/)
 
 ## Site Information
 

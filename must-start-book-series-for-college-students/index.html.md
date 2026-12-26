@@ -1,12 +1,12 @@
 ---
-title: "Must Start Book Series for College Students ..."
-description: "Black Dagger Brotherhood by J.P. Ward; Bride Quartet by Nora Roberts; The Dark Tower by Stephen King; Michael Bennett by James Patterson"
+title: "Must Start Book Series for College Students"
+description: "If you have time between classes to read books that you actually want to read, there are plenty of series that you can pick from."
 url: "https://books.allwomenstalk.com/must-start-book-series-for-college-students/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-12-26"
 ---
 
-# Must Start Book Series for College Students ...
+# Must Start Book Series for College Students
 
 If you have time between classes to read books that you actually want to read, there are plenty of series that you can pick from. There's no need to waste hours looking through the bookstore when there's a list right here for you to read. No matter what genre you're interested in, you should be able to find something that captures your interest. Here are a few book series for college students that you should start reading right away:
 
@@ -70,18 +70,18 @@ If you read one of these stories, you'll never have to worry about picking out a
 
 ## Related Posts
 
-- [memoirs of musicians](https://books.allwomenstalk.com/music-memoirs-to-put-on-your-reading-list/)
-- [curled up dog tattoo](https://books.allwomenstalk.com/books-youll-want-to-curl-up-in-bed-with/)
+- [classic fairy tale books for adults](https://books.allwomenstalk.com/fairy-tale-books-for-adults/)
+- [artie bucco recipes](https://food.allwomenstalk.com/cookbooks-inspired-by-pop-culture/)
+- [If Books Were Social Media, These Would Be the Titles](https://books.allwomenstalk.com/if-books-were-social-media-these-would-be-the-titles/)
+- [best vampire romance](https://books.allwomenstalk.com/the-best-vampire-books-to-sink-your-teeth-into/)
 - [books on getting women](https://books.allwomenstalk.com/books-youre-bound-to-get-lost-in/)
 - [oscar hijuelos quotes](https://books.allwomenstalk.com/books-to-cozy-up-on-the-couch-with-this-fall/)
+- [memoirs of musicians](https://books.allwomenstalk.com/music-memoirs-to-put-on-your-reading-list/)
+- [curled up dog tattoo](https://books.allwomenstalk.com/books-youll-want-to-curl-up-in-bed-with/)
 - [books for slytherins](https://books.allwomenstalk.com/books-that-slytherins-will-love/)
-- [best vampire romance](https://books.allwomenstalk.com/the-best-vampire-books-to-sink-your-teeth-into/)
 - [kate spade biography book](https://books.allwomenstalk.com/books-you-need-on-your-coffee-table-right-now/)
-- [classic fairy tale books for adults](https://books.allwomenstalk.com/fairy-tale-books-for-adults/)
-- [If Books Were Social Media, These Would Be the Tit...](https://books.allwomenstalk.com/if-books-were-social-media-these-would-be-the-titles/)
-- [artie bucco recipes](https://food.allwomenstalk.com/cookbooks-inspired-by-pop-culture/)
-- [Ban More Books ...](https://allwomenstalk.com/ban-more-books-2/)
-- [15 Best Fiction Books ...](https://allwomenstalk.com/15-best-fiction-books/)
+- [Ban More Books](https://allwomenstalk.com/ban-more-books-2/)
+- [15 Best Fiction Books](https://allwomenstalk.com/15-best-fiction-books/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Greatest Fictional Detectives That You Should Read about ..."
-description: "C. Auguste Dupin; Sherlock Holmes; Nero Wolfe; Nancy Drew; Hardy Boys"
+title: "7 Greatest Fictional Detectives That You Should Read about"
+description: "If your favorite books revolve around detectives who show competency when solving mysteries and crimes, then you may have already encountered some of the…"
 url: "https://books.allwomenstalk.com/greatest-fictional-detectives-that-you-should-read-about/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Greatest Fictional Detectives That You Should Read about ...
+# 7 Greatest Fictional Detectives That You Should Read about
 
 If your favorite books revolve around detectives who show competency when solving mysteries and crimes, then you may have already encountered some of the greatest fictional detectives. Did you know that Edgar Allan Poe is said to be the creator of the detective story? The detective genre promotes critical thinking, making educated inferences and problem-solving. Keeping that in mind, this list will point you in the direction of the greatest fictional detectives that you should be reading about!
 
@@ -43,17 +43,17 @@ Reading about these fictional detectives is an excellent way to sharpen your own
 ## Related Posts
 
 - [what are the classic books everyone should read?](https://books.allwomenstalk.com/classic-novels-with-timeless-messages-to-read-now/)
-- [stephen kingg](https://books.allwomenstalk.com/authors-id-love-to-have-a-conversation-with/)
 - [example of drama book](https://books.allwomenstalk.com/dramatic-books-youll-love-this-summer/)
 - [understanding yourself book](https://books.allwomenstalk.com/inspiring-books-you-need-to-read-to-get-to-know-yourself-better/)
-- [famous authors who were rejected](https://books.allwomenstalk.com/famous-authors-who-were-rejected-and-finally-made-it-big/)
 - [awesome graphic novels](https://books.allwomenstalk.com/awesome-graphic-novels-thatll-make-your-jaw-drop/)
-- [great book characters](https://books.allwomenstalk.com/famous-book-characters-that-inspire-me-every-day/)
-- [books about parties](https://books.allwomenstalk.com/books-for-theme-parties-your-guests-will-adore/)
-- [new england author](https://books.allwomenstalk.com/amazing-authors-whose-books-feature-new-england/)
 - [worst movies based on books](https://books.allwomenstalk.com/great-books-that-made-bad-movies/)
-- [7 Best Movie Spies ...](https://allwomenstalk.com/7-best-movie-spies/)
-- [8 Top TV Detectives ...](https://allwomenstalk.com/8-top-tv-detectives/)
+- [great book characters](https://books.allwomenstalk.com/famous-book-characters-that-inspire-me-every-day/)
+- [stephen kingg](https://books.allwomenstalk.com/authors-id-love-to-have-a-conversation-with/)
+- [books about parties](https://books.allwomenstalk.com/books-for-theme-parties-your-guests-will-adore/)
+- [famous authors who were rejected](https://books.allwomenstalk.com/famous-authors-who-were-rejected-and-finally-made-it-big/)
+- [new england author](https://books.allwomenstalk.com/amazing-authors-whose-books-feature-new-england/)
+- [7 Best Movie Spies](https://allwomenstalk.com/7-best-movie-spies/)
+- [8 Top TV Detectives](https://allwomenstalk.com/8-top-tv-detectives/)
 
 ## Site Information
 

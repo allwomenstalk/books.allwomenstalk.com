@@ -1,12 +1,12 @@
 ---
-title: "7 of My Favorite Enid Blyton Stories and Series ..."
-description: "The Enchanted Wood; The Wishing Chair; The Secret Seven; Bimbo and Topsy; Malory Towers"
+title: "7 of My Favorite Enid Blyton Stories and Series"
+description: "While in the US you grew up with Dr Seuss, for many children in England it is the Enid Blyton stories that captivate our attention and imagination."
 url: "https://books.allwomenstalk.com/of-my-favorite-enid-blyton-stories-and-series/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-02-21"
 ---
 
-# 7 of My Favorite Enid Blyton Stories and Series ...
+# 7 of My Favorite Enid Blyton Stories and Series
 
 While in the US you grew up with Dr Seuss, for many children in England it is the Enid Blyton stories that captivate our attention and imagination. Enid Blyton wrote 762 books, some as stand-alone stories, others as series featuring recurring characters. What I am so impressed with is that the Enid Blyton stories take you from your very first reading years through to your teens (as long as you’re happy reading tales of simpler times – no modern mayhem involved). They are just pure and simple entertainment, and if you want your kids to read something wholesome and escapist, you can’t go wrong with Enid Blyton stories.
 
@@ -56,18 +56,18 @@ In all truthfulness, I can’t see anyone in their mid-teens reading Enid Blyton
 
 ## Related Posts
 
-- [my favourite book little prince essay](https://books.allwomenstalk.com/reasons-why-everyone-should-read-the-little-prince/)
 - [day a novel](https://books.allwomenstalk.com/novels-with-stories-that-take-place-in-one-day/)
 - [bookstore aisle](https://books.allwomenstalk.com/aisles-of-the-bookstore-to-peruse/)
 - [interesting teen books](https://books.allwomenstalk.com/interesting-young-adult-novels-to-read/)
-- [healing books](https://books.allwomenstalk.com/best-books-on-healing-that-should-be-on-your-bookshelf/)
-- [john irving children](https://books.allwomenstalk.com/memorable-characters-from-john-irvings-novels/)
-- [books that every teenager should read](https://books.allwomenstalk.com/teen-novels-you-should-read-no-matter-your-age/)
-- [judy blume fudge series order](https://books.allwomenstalk.com/amazing-books-by-judy-blume/)
 - [loreal color riche stylo smoky silver couture](https://books.allwomenstalk.com/ways-to-celebrate-world-book-day/)
+- [books that every teenager should read](https://books.allwomenstalk.com/teen-novels-you-should-read-no-matter-your-age/)
+- [my favourite book little prince essay](https://books.allwomenstalk.com/reasons-why-everyone-should-read-the-little-prince/)
+- [healing books](https://books.allwomenstalk.com/best-books-on-healing-that-should-be-on-your-bookshelf/)
+- [judy blume fudge series order](https://books.allwomenstalk.com/amazing-books-by-judy-blume/)
+- [john irving children](https://books.allwomenstalk.com/memorable-characters-from-john-irvings-novels/)
 - [books from school](https://books.allwomenstalk.com/popular-books-that-have-been-banned-in-schools/)
-- [My 7 Favourite Cartoons ...](https://movies.allwomenstalk.com/my-favourite-cartoons/)
-- [7 Tween Series I Read as a Kid ...](https://lifestyle.allwomenstalk.com/tween-series-i-read-as-a-kid/)
+- [My 7 Favourite Cartoons](https://movies.allwomenstalk.com/my-favourite-cartoons/)
+- [7 Tween Series I Read as a Kid](https://lifestyle.allwomenstalk.com/tween-series-i-read-as-a-kid/)
 
 ## Site Information
 

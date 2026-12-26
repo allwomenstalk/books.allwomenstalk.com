@@ -1,12 +1,12 @@
 ---
-title: "7 James Patterson Novels to Add to Your Book List ..."
-description: "Private Series; Zoo; The Postcard Killers; Guilty Wives; Sail"
+title: "7 James Patterson Novels to Add to Your Book List"
+description: "James Patterson novels top my list of great reads."
 url: "https://books.allwomenstalk.com/james-patterson-novels-to-add-to-your-book-list/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-04-03"
 ---
 
-# 7 James Patterson Novels to Add to Your Book List ...
+# 7 James Patterson Novels to Add to Your Book List
 
 James Patterson novels top my list of great reads. In fact, I watch his website closely so I can put my name on the list at the library any time a new one comes out. His novels are fast reads, but they’ll suck you in and you won’t be able to put them down. At the same time, he keeps his chapters short, so you can read a bit here and there without losing the thread of the story. So without further ado, here is my list of the top seven James Patterson novels you absolutely have to read.
 
@@ -56,18 +56,18 @@ What’s your favorite James Patterson book? Will you add any of these to your l
 
 ## Related Posts
 
-- [qhere the heart is](https://books.allwomenstalk.com/reasons-you-should-read-billie-letts-where-the-heart-is/)
-- [famous writers of european literature](https://books.allwomenstalk.com/great-names-in-classic-european-literature/)
 - [lovley books](https://books.allwomenstalk.com/lovely-books-about-love/)
-- [best sharpe book](https://books.allwomenstalk.com/tom-sharpe-novels-that-will-put-a-smile-on-your-face/)
-- [the storyteller's daughter](https://books.allwomenstalk.com/reasons-why-you-should-read-the-storytellers-daughter/)
-- [what inspires an author](https://books.allwomenstalk.com/of-my-favorite-authors-that-have-inspired-me/)
-- [young king of the black isles](https://books.allwomenstalk.com/wonderous-stories-from-nights/)
+- [famous writers of european literature](https://books.allwomenstalk.com/great-names-in-classic-european-literature/)
+- [qhere the heart is](https://books.allwomenstalk.com/reasons-you-should-read-billie-letts-where-the-heart-is/)
 - [other authors like james patterson](https://books.allwomenstalk.com/authors-with-breathtaking-mysteries-youve-got-to-try/)
-- [watch kite runner](https://books.allwomenstalk.com/reasons-you-should-read-the-kite-runner-today/)
+- [the storyteller's daughter](https://books.allwomenstalk.com/reasons-why-you-should-read-the-storytellers-daughter/)
 - [poems about ocd](https://books.allwomenstalk.com/poems-by-maggie-royer-that-you-have-to-read/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [young king of the black isles](https://books.allwomenstalk.com/wonderous-stories-from-nights/)
+- [best sharpe book](https://books.allwomenstalk.com/tom-sharpe-novels-that-will-put-a-smile-on-your-face/)
+- [what inspires an author](https://books.allwomenstalk.com/of-my-favorite-authors-that-have-inspired-me/)
+- [watch kite runner](https://books.allwomenstalk.com/reasons-you-should-read-the-kite-runner-today/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

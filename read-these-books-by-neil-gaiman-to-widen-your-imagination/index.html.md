@@ -1,12 +1,12 @@
 ---
-title: "Feed Your Imagination with a Neil Gaiman Novel ..."
-description: "The Graveyard Book; Smoke and Mirrors; The Ocean at the End of the Lane; Coraline; Stardust"
+title: "Feed Your Imagination with a Neil Gaiman Novel"
+description: "I recently restocked my personal library with books by Neil Gaiman after reading a transcript of his talk where he emphasized the importance of reading…"
 url: "https://books.allwomenstalk.com/read-these-books-by-neil-gaiman-to-widen-your-imagination/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-12-13"
 ---
 
-# Feed Your Imagination with a Neil Gaiman Novel ...
+# Feed Your Imagination with a Neil Gaiman Novel
 
 I recently restocked my personal library with books by Neil Gaiman after reading a transcript of his talk where he emphasized the importance of reading fiction to widen the imagination. I couldn't agree more about this and about reading in general; it's a life skill that is as important as learning to swim. Here are seven books by Neil Gaiman that I currently have and why you should read them:
 
@@ -57,17 +57,17 @@ Are their other children's book authors that you can recommend? Feel free to sha
 ## Related Posts
 
 - [films made into books](https://books.allwomenstalk.com/famous-books-that-have-proven-impossible-to-film/)
-- [2015 books](https://books.allwomenstalk.com/books-to-put-on-your-reading-list-in/)
-- [nightstand books](https://books.allwomenstalk.com/books-you-need-on-your-nightstand-in/)
-- [literary infographics](https://books.allwomenstalk.com/best-infographics-for-all-you-writers-out-there/)
 - [dr seuss bedtime stories](https://books.allwomenstalk.com/unforgettable-kids-books-for-bedtime-reading/)
-- [the unabridged journals of sylvia plath](https://books.allwomenstalk.com/reasons-to-read-sylvia-plath/)
-- [novel dpz](https://books.allwomenstalk.com/reasons-why-youre-never-too-old-for-young-adult-fiction/)
-- [tudors](https://books.allwomenstalk.com/amazing-books-about-the-tudors/)
-- [baby reading corner ideas](https://books.allwomenstalk.com/love-books-heres-a-reading-nook-or-27-for-you/)
 - [best influential books](https://books.allwomenstalk.com/influential-business-books-you-should-read-to-be-successful/)
-- [Great American Novel ...](https://allwomenstalk.com/great-american-novel/)
-- [15 Best Fiction Books ...](https://allwomenstalk.com/15-best-fiction-books/)
+- [literary infographics](https://books.allwomenstalk.com/best-infographics-for-all-you-writers-out-there/)
+- [the unabridged journals of sylvia plath](https://books.allwomenstalk.com/reasons-to-read-sylvia-plath/)
+- [2015 books](https://books.allwomenstalk.com/books-to-put-on-your-reading-list-in/)
+- [tudors](https://books.allwomenstalk.com/amazing-books-about-the-tudors/)
+- [novel dpz](https://books.allwomenstalk.com/reasons-why-youre-never-too-old-for-young-adult-fiction/)
+- [nightstand books](https://books.allwomenstalk.com/books-you-need-on-your-nightstand-in/)
+- [baby reading corner ideas](https://books.allwomenstalk.com/love-books-heres-a-reading-nook-or-27-for-you/)
+- [Great American Novel](https://allwomenstalk.com/great-american-novel/)
+- [15 Best Fiction Books](https://allwomenstalk.com/15-best-fiction-books/)
 
 ## Site Information
 

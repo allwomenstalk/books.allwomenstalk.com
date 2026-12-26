@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Biographies to Read on the Beach ..."
-description: "Lady Gaga; Martha Stewart; Anna Wintour; Princess Diana; Elizabeth Taylor"
+title: "7 Awesome Biographies to Read on the Beach"
+description: "When choosing their reading material, many women won’t consider looking for biographies to read on the beach this summer, as they often consider them to…"
 url: "https://books.allwomenstalk.com/awesome-biographies-to-read-on-the-beach/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Awesome Biographies to Read on the Beach ...
+# 7 Awesome Biographies to Read on the Beach
 
 When choosing their reading material, many women won’t consider looking for biographies to read on the beach this summer, as they often consider them to be boring. But as long as you choose interesting people, biographies are usually far from being boring. So get yourself inspired this summer and check out these awesome biographies to read on the beach!
 
@@ -42,18 +42,18 @@ Now you’ve got such a great choice of biographies to read on the beach, there�
 
 ## Related Posts
 
+- [7 Amazing Plays I Love to Read Again and Again](https://books.allwomenstalk.com/amazing-plays-i-love-to-read-again-and-again/)
 - [shebra meaning](https://books.allwomenstalk.com/old-school-ya-books-that-transport-you-to-your-childhood/)
-- [7 Amazing Plays I Love to Read Again and Again ...](https://books.allwomenstalk.com/amazing-plays-i-love-to-read-again-and-again/)
-- [7 Classic Children's Books Everyone Can Appreciate...](https://books.allwomenstalk.com/classic-childrens-books-everyone-can-appreciate/)
+- [7 Awesome Prize Winning Female Authors to Consider Reading](https://books.allwomenstalk.com/awesome-prize-winning-female-authors-to-consider-reading/)
+- [7 Amazing Health Books That Will Change Your Life Forever](https://health.allwomenstalk.com/amazing-health-books-that-will-change-your-life-forever/)
+- [7 Books to Read before They're Made into Movies](https://books.allwomenstalk.com/books-to-read-before-theyre-made-into-movies/)
+- [7 Biographies You'll Want to Read](https://books.allwomenstalk.com/biographies-youll-want-to-read/)
 - [pros and cons of digital books](https://books.allwomenstalk.com/pros-and-cons-of-electronic-books-over-regular-books/)
-- [7 Awesome Prize Winning Female Authors to Consider...](https://books.allwomenstalk.com/awesome-prize-winning-female-authors-to-consider-reading/)
-- [7 Books to Read before They're Made into Movies .....](https://books.allwomenstalk.com/books-to-read-before-theyre-made-into-movies/)
-- [7 Biographies You'll Want to Read ...](https://books.allwomenstalk.com/biographies-youll-want-to-read/)
-- [7 Fascinating True Crime Books to Add to Your Read...](https://books.allwomenstalk.com/fascinating-true-crime-books-to-add-to-your-reading-list/)
-- [7 Amazing Health Books That Will Change Your Life ...](https://health.allwomenstalk.com/amazing-health-books-that-will-change-your-life-forever/)
+- [7 Classic Children's Books Everyone Can Appreciate](https://books.allwomenstalk.com/classic-childrens-books-everyone-can-appreciate/)
 - [i absolutely love it](https://books.allwomenstalk.com/books-i-absolutely-love/)
-- [9 Non-Fiction Books to Read This Summer ...](https://allwomenstalk.com/9-non-fiction-books-to-read-this-summer/)
-- [9 Brilliant Autobiographies to Read ...](https://allwomenstalk.com/9-brilliant-autobiographies-to-read/)
+- [7 Fascinating True Crime Books to Add to Your Reading List](https://books.allwomenstalk.com/fascinating-true-crime-books-to-add-to-your-reading-list/)
+- [9 Non-Fiction Books to Read This Summer](https://allwomenstalk.com/9-non-fiction-books-to-read-this-summer/)
+- [9 Brilliant Autobiographies to Read](https://allwomenstalk.com/9-brilliant-autobiographies-to-read/)
 
 ## Site Information
 

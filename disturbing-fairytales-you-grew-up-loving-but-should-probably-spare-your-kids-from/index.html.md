@@ -1,12 +1,12 @@
 ---
-title: "7 Disturbing Fairytales You Grew up Loving but Should Probably Spare Your Kids from ..."
-description: "Sleeping Beauty; The Little Mermaid; Little Red Riding Hood; Cinderella; The Old Woman Who Was Skinned Alive"
+title: "7 Disturbing Fairytales You Grew up Loving but Should Probably Spare Your Kids from"
+description: "Fairytales are generally kept for children - used as a scaring tactics to keep them away from strangers and as incentives to hurry to bed for a bedtime…"
 url: "https://books.allwomenstalk.com/disturbing-fairytales-you-grew-up-loving-but-should-probably-spare-your-kids-from/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2015-03-19"
 ---
 
-# 7 Disturbing Fairytales You Grew up Loving but Should Probably Spare Your Kids from ...
+# 7 Disturbing Fairytales You Grew up Loving but Should Probably Spare Your Kids from
 
 Fairytales are generally kept for children - used as a scaring tactics to keep them away from strangers and as incentives to hurry to bed for a bedtime story. But, take away the fluffy Disney version and fairytales are most definitely not for kids. The original stories are so much darker than the PG-versions we have today. Maybe it's reflective of the fact that life was so much harder and more brutal when they were written than it is now. Whatever the reason, the original versions of these well-loved classics will keep you up at night - no matter how old you are.
 
@@ -42,18 +42,18 @@ As you can see, not every fairytale has a happy ending. Not many do, in fact. Pe
 
 ## Related Posts
 
-- [family story writing](https://lifestyle.allwomenstalk.com/touching-family-stories-that-will-make-you-cry/)
-- [sunset reflection on water](https://lifestyle.allwomenstalk.com/time-to-stand-and-stare-mesmerizing-reflections-in-water/)
-- [the future of civilization](https://lifestyle.allwomenstalk.com/scenarios-about-the-future-of-civilization/)
-- [most inspiring athletes](https://celebs.allwomenstalk.com/inspiring-athletes-through-the-ages/)
 - [smile cartoons](https://lifestyle.allwomenstalk.com/these-imaginative-cartoons-will-make-you-smile/)
-- [kiss marry smash](https://funny.allwomenstalk.com/the-hardest-kiss-marry-kill-game-youll-ever-play/)
-- [toronto bungee jumping](https://travel.allwomenstalk.com/get-ready-to-scream-the-most-spine-tingling-bungee-jumps-in-the-world/)
+- [the future of civilization](https://lifestyle.allwomenstalk.com/scenarios-about-the-future-of-civilization/)
+- [family story writing](https://lifestyle.allwomenstalk.com/touching-family-stories-that-will-make-you-cry/)
 - [retro shower tile](https://diy.allwomenstalk.com/this-is-what-happens-when-you-go-retro-in-the-bathroom/)
+- [most inspiring athletes](https://celebs.allwomenstalk.com/inspiring-athletes-through-the-ages/)
+- [sunset reflection on water](https://lifestyle.allwomenstalk.com/time-to-stand-and-stare-mesmerizing-reflections-in-water/)
+- [kiss marry smash](https://funny.allwomenstalk.com/the-hardest-kiss-marry-kill-game-youll-ever-play/)
 - [short faced bear vs t rex](https://lifestyle.allwomenstalk.com/wait-till-you-see-these-giant-animals-that-succeeded-the-dinosaurs/)
+- [toronto bungee jumping](https://travel.allwomenstalk.com/get-ready-to-scream-the-most-spine-tingling-bungee-jumps-in-the-world/)
 - [weird things to send to your friend](https://funny.allwomenstalk.com/weird-wacky-things-all-best-friends-do/)
-- [7 Fairytales That Your Daughter Should Know ...](https://parenting.allwomenstalk.com/7-fairytales-that-your-daughter-should-know/)
-- [7 Children’s Books Every Adult Should Read …](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
+- [7 Fairytales That Your Daughter Should Know](https://parenting.allwomenstalk.com/7-fairytales-that-your-daughter-should-know/)
+- [7 Children’s Books Every Adult Should Read](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
 
 ## Site Information
 

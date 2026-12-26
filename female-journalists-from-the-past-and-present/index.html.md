@@ -1,12 +1,12 @@
 ---
-title: "7 Female Journalists from the past and Present ..."
-description: "Nellie Bly; Djuna Barnes; Sylvia Pankhurst; Christina Lamb; Mary McCarthy"
+title: "7 Female Journalists from the past and Present"
+description: "If you like journalism then you'll love this selection of female journalists from the past and present."
 url: "https://books.allwomenstalk.com/female-journalists-from-the-past-and-present/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-04-13"
 ---
 
-# 7 Female Journalists from the past and Present ...
+# 7 Female Journalists from the past and Present
 
 If you like journalism then you'll love this selection of female journalists from the past and present. There is still a stark disparity between the number of male journalists and the number of females represented in the field. And whilst it is all about talent and perseverance - two attributes that women have in abundance - in such a competitive field, women still remain underrepresented. If you haven't experienced many women in journalism, here is a flavor of some prominent female journalists from the past and present to whet your literary appetite.
 
@@ -57,17 +57,17 @@ These are just a few of the wonderful female writers from the past and present w
 ## Related Posts
 
 - [alicia florrick mother](https://teen.allwomenstalk.com/reasons-why-alicia-florrick-should-be-a-role-model-for-young-women/)
-- [oporah winfrey](https://inspiration.allwomenstalk.com/successful-women-to-inspire-you-in-your-career/)
-- [famous fictional women](https://inspiration.allwomenstalk.com/of-the-best-fictional-heroines/)
-- [protective animal mothers](https://parenting.allwomenstalk.com/truly-admirable-mothers-in-the-animal-kingdom/)
-- [female mom remember](https://lifestyle.allwomenstalk.com/wonderful-women-to-remember-on-mothers-day/)
-- [female serial killers in the 1800s](https://lifestyle.allwomenstalk.com/freakiest-female-serial-killers/)
-- [current blues guitarists](https://music.allwomenstalk.com/amazing-female-blues-guitarists-you-have-to-hear/)
-- [female 80s rock stars](https://music.allwomenstalk.com/amazing-rocker-chicks-from-the-80s/)
-- [saturday night live armpits](https://celebs.allwomenstalk.com/hilarious-ladies-from-saturday-night-live/)
 - [super female heroes](https://funny.allwomenstalk.com/female-super-heroes-that-seriously-kick-butt/)
-- [7 Most Influential Women of the Last Decade ...](https://celebs.allwomenstalk.com/7-most-influential-women-of-the-last-decade/)
-- [10 Influential Women Throughout History ...](https://lifestyle.allwomenstalk.com/influential-women-throughout-history/)
+- [female mom remember](https://lifestyle.allwomenstalk.com/wonderful-women-to-remember-on-mothers-day/)
+- [oporah winfrey](https://inspiration.allwomenstalk.com/successful-women-to-inspire-you-in-your-career/)
+- [current blues guitarists](https://music.allwomenstalk.com/amazing-female-blues-guitarists-you-have-to-hear/)
+- [famous fictional women](https://inspiration.allwomenstalk.com/of-the-best-fictional-heroines/)
+- [female serial killers in the 1800s](https://lifestyle.allwomenstalk.com/freakiest-female-serial-killers/)
+- [saturday night live armpits](https://celebs.allwomenstalk.com/hilarious-ladies-from-saturday-night-live/)
+- [female 80s rock stars](https://music.allwomenstalk.com/amazing-rocker-chicks-from-the-80s/)
+- [protective animal mothers](https://parenting.allwomenstalk.com/truly-admirable-mothers-in-the-animal-kingdom/)
+- [7 Most Influential Women of the Last Decade](https://celebs.allwomenstalk.com/7-most-influential-women-of-the-last-decade/)
+- [10 Influential Women Throughout History](https://lifestyle.allwomenstalk.com/influential-women-throughout-history/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Series to Speed Read This Holiday Break ..."
-description: "Vampire Academy; Blue Bloods; Delirium; Maze Runner; Hunger Games"
+title: "7 Series to Speed Read This Holiday Break"
+description: "If you're a book worm, I'm sure you're always looking for a great book series to read quickly before school starts back up again and \"mandatory reading…"
 url: "https://books.allwomenstalk.com/series-to-speed-read-this-holiday-break/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2021-11-30"
 ---
 
-# 7 Series to Speed Read This Holiday Break ...
+# 7 Series to Speed Read This Holiday Break
 
 If you're a book worm, I'm sure you're always looking for a great book series to read quickly before school starts back up again and "mandatory reading lists" take the place of fun reading! Take the time over winter break to enjoy these amazing book series. You can speed read them in a jiffy, just to get your bibliophile fix for the season!
 
@@ -57,18 +57,18 @@ Winter break would not be winter break without cuddling up with a good book in f
 
 ## Related Posts
 
+- [7 YA Books That Flew off the Shelves in 2014](https://books.allwomenstalk.com/ya-books-that-flew-off-the-shelves-in/)
+- [7 Brilliant Literary Walks to Follow in the Footsteps of Greatness](https://travel.allwomenstalk.com/brilliant-literary-walks-to-follow-in-the-footsteps-of-greatness/)
+- [7 Thrilling Novels Gone Girl Fans Will Adore](https://books.allwomenstalk.com/thrilling-novels-gone-girl-fans-will-adore/)
+- [7 Struggles of Being a Bookworm](https://funny.allwomenstalk.com/struggles-of-being-a-bookworm/)
+- [7 Books to Read to Inspire You about Being a Woman in the Workplace](https://books.allwomenstalk.com/books-to-read-to-inspire-you-about-being-a-woman-in-the-workplace/)
 - [books every college student should read](https://books.allwomenstalk.com/essential-books-that-every-college-student-should-read/)
-- [Want to Be a Writer? Here's How to Publish Your Ow...](https://books.allwomenstalk.com/want-to-be-a-writer-heres-how-to-publish-your-own-e-book/)
-- [Love the Divergent Series? then You'll Love These ...](https://books.allwomenstalk.com/love-the-divergent-series-then-youll-love-these-books-too/)
 - [literature classic romance novels](https://books.allwomenstalk.com/classic-books-about-love-every-girl-should-read-at-least-once/)
-- [7 Literary Inspired Dates Bookworms Will Love ...](https://love.allwomenstalk.com/literary-inspired-dates-bookworms-will-love/)
-- [7 Books to Read to Inspire You about Being a Woman...](https://books.allwomenstalk.com/books-to-read-to-inspire-you-about-being-a-woman-in-the-workplace/)
-- [7 Struggles of Being a Bookworm ...](https://funny.allwomenstalk.com/struggles-of-being-a-bookworm/)
-- [7 Thrilling Novels Gone Girl Fans Will Adore ...](https://books.allwomenstalk.com/thrilling-novels-gone-girl-fans-will-adore/)
-- [7 Brilliant Literary Walks to Follow in the Footst...](https://travel.allwomenstalk.com/brilliant-literary-walks-to-follow-in-the-footsteps-of-greatness/)
-- [7 YA Books That Flew off the Shelves in 2014 ...](https://books.allwomenstalk.com/ya-books-that-flew-off-the-shelves-in/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [10 Holiday Must Reads ...](https://allwomenstalk.com/10-holiday-must-reads/)
+- [Want to Be a Writer? Here's How to Publish Your Own E-Book](https://books.allwomenstalk.com/want-to-be-a-writer-heres-how-to-publish-your-own-e-book/)
+- [7 Literary Inspired Dates Bookworms Will Love](https://love.allwomenstalk.com/literary-inspired-dates-bookworms-will-love/)
+- [Love the Divergent Series? then You'll Love These Books, Too](https://books.allwomenstalk.com/love-the-divergent-series-then-youll-love-these-books-too/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [10 Holiday Must Reads](https://allwomenstalk.com/10-holiday-must-reads/)
 
 ## Site Information
 

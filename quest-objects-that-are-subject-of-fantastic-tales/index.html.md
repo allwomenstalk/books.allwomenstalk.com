@@ -1,12 +1,12 @@
 ---
-title: "7 Quest Objects That Are Subject of Fantastic Tales ..."
-description: "The Holy Grail; The Ring; The Emerald City; The Golden Fleece; The Philosopher’s Stone"
+title: "7 Quest Objects That Are Subject of Fantastic Tales"
+description: "We have been fascinated by quest objects since, like forever."
 url: "https://books.allwomenstalk.com/quest-objects-that-are-subject-of-fantastic-tales/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Quest Objects That Are Subject of Fantastic Tales ...
+# 7 Quest Objects That Are Subject of Fantastic Tales
 
 We have been fascinated by quest objects since, like forever. A quest object is a thing, a place or a person – usually of great repute, myth or legend that entices people to seek it. It may purport to hold a secret, hide a treasure, impart a power or just be of significance, such as having a deeply spiritual meaning. Stories about quest objects abound – in history, in books and the movies.
 
@@ -42,18 +42,18 @@ Other quest objects include Shangri-la - the place of eternal happiness, the Fou
 
 ## Related Posts
 
-- [st. nicholas day germany](https://lifestyle.allwomenstalk.com/all-hail-saint-nicholas-day/)
 - [the grey movie trailer](https://movies.allwomenstalk.com/mr-grey-will-see-you-now-the-first-fifty-shades-trailer-is-finally-here/)
-- [the terminator movie trailer](https://movies.allwomenstalk.com/the-terminator-is-back-in-new-genisys-trailer/)
 - [disneyland rainbow caverns](https://lifestyle.allwomenstalk.com/wonderful-former-disney-rides-we-still-miss/)
-- [do you want to build a methlab](https://funny.allwomenstalk.com/hilarious-frozen-x-breaking-bad-parody-do-you-want-to-build-a-meth-lab/)
-- [mashup movies](https://music.allwomenstalk.com/watch-the-ultimate-disney-movie-mashup-characters-sing-jingle-bells/)
-- [divergent insurgent trailer](https://movies.allwomenstalk.com/faction-fans-the-first-insurgent-movie-trailer-is-finally-here/)
 - [husband films wife](https://music.allwomenstalk.com/lol-man-secretly-tapes-his-wife-rapping-to-salt-n-peppa/)
 - [macys music festival](https://lifestyle.allwomenstalk.com/cool-things-youll-see-at-the-macys-thanksgiving-parade/)
+- [do you want to build a methlab](https://funny.allwomenstalk.com/hilarious-frozen-x-breaking-bad-parody-do-you-want-to-build-a-meth-lab/)
+- [mashup movies](https://music.allwomenstalk.com/watch-the-ultimate-disney-movie-mashup-characters-sing-jingle-bells/)
+- [st. nicholas day germany](https://lifestyle.allwomenstalk.com/all-hail-saint-nicholas-day/)
 - [i wish you'd get with me](https://music.allwomenstalk.com/wish-youd-met-me-first/)
-- [5 Monsters of the Deep ...](https://twilight.allwomenstalk.com/5-monsters-of-the-deep/)
-- [7 Fascinating Fictional Languages ...](https://movies.allwomenstalk.com/fascinating-fictional-languages/)
+- [the terminator movie trailer](https://movies.allwomenstalk.com/the-terminator-is-back-in-new-genisys-trailer/)
+- [divergent insurgent trailer](https://movies.allwomenstalk.com/faction-fans-the-first-insurgent-movie-trailer-is-finally-here/)
+- [5 Monsters of the Deep](https://twilight.allwomenstalk.com/5-monsters-of-the-deep/)
+- [7 Fascinating Fictional Languages](https://movies.allwomenstalk.com/fascinating-fictional-languages/)
 
 ## Site Information
 

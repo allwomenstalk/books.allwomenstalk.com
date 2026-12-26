@@ -1,12 +1,12 @@
 ---
-title: "Zen Books to Read when You Need Help Relaxing for the Girls That's Wound up ..."
-description: "Life's Too Short to Fold Fitted Sheets by Lisa Quinn; Honeydew by Edith Pearlman; Assholes Finish First by Tucker Max"
+title: "Zen Books to Read when You Need Help Relaxing for the Girls That's Wound up"
+description: "Netflix and chill doesn't always work."
 url: "https://books.allwomenstalk.com/zen-books-to-read-when-netflix-and-chill-doesnt-work/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# Zen Books to Read when You Need Help Relaxing for the Girls That's Wound up ...
+# Zen Books to Read when You Need Help Relaxing for the Girls That's Wound up
 
 Netflix and chill doesn't always work. Sometimes it doesn't go the way you want it to, sometimes you're not actually into it, and sometimes you come away from it feeling … completely unfulfilled. It's a crappy situation but, fortunately, there are lots of ways to deal with your frustration and find your zen. Reading's a good pick – books can get pretty steamy, after all. Failing that, they can help you chill on your own.
 
@@ -150,18 +150,18 @@ So, what books do you read to find your zen when you're frustrated as hell?
 
 ## Related Posts
 
+- [Only Hungry Girls Suffer during These 11 Situations](https://food.allwomenstalk.com/only-hungry-girls-suffer-during-these-situations/)
 - [to do list for girls](https://diy.allwomenstalk.com/printable-to-do-lists-every-disorganized-woman-needs/)
-- [Only Hungry Girls Suffer during These 11 Situation...](https://food.allwomenstalk.com/only-hungry-girls-suffer-during-these-situations/)
-- [Tips for Girls with Bad Posture That'll Make Them ...](https://health.allwomenstalk.com/tips-for-girls-with-bad-posture-thatll-make-them-look-like-ballerinas/)
-- [17 Infographics to Help Women Become More Successf...](https://money.allwomenstalk.com/infographics-thatll-help-working-women-become-more-successful/)
-- [Inspiring Ways for Girls to Be the Superhero in Th...](https://inspiration.allwomenstalk.com/this-is-how-you-become-a-superhero/)
 - [busiest gym days](https://fitness.allwomenstalk.com/how-to-find-time-to-work-out-when-youre-busy-as-hell/)
-- [10 Ways to Deal with Period Pain for Women Looking...](https://health.allwomenstalk.com/ways-to-deal-with-periods-for-women-who-get-period-pain/)
-- [Goodbye Ladies! My Last Article and Last Piece of ...](https://lifestyle.allwomenstalk.com/goodbye-ladies-my-last-article-and-last-piece-of-advice/)
-- [The Top Things All Fit Girls do Every Month ...](https://health.allwomenstalk.com/all-fit-girls-do-these-things-every-month/)
-- [17 Confidence Boosters All Women Should Hear in Li...](https://inspiration.allwomenstalk.com/confidence-boosting-reminders-every-woman-should-hear/)
-- [Life Changing Tips to Finding Inner Peace for Girl...](https://inspiration.allwomenstalk.com/steps-to-healing-your-hidden-hurts/)
-- [The Best Beach Reads for Girls in Their Twenties ....](https://books.allwomenstalk.com/the-best-beach-reads-for-girls-in-their-twenties/)
+- [17 Confidence Boosters All Women Should Hear in Life](https://inspiration.allwomenstalk.com/confidence-boosting-reminders-every-woman-should-hear/)
+- [The Top Things All Fit Girls do Every Month](https://health.allwomenstalk.com/all-fit-girls-do-these-things-every-month/)
+- [Inspiring Ways for Girls to Be the Superhero in Their Own Story](https://inspiration.allwomenstalk.com/this-is-how-you-become-a-superhero/)
+- [10 Ways to Deal with Period Pain for Women Looking for a Relief](https://health.allwomenstalk.com/ways-to-deal-with-periods-for-women-who-get-period-pain/)
+- [Tips for Girls with Bad Posture That'll Make Them Look like Ballerinas](https://health.allwomenstalk.com/tips-for-girls-with-bad-posture-thatll-make-them-look-like-ballerinas/)
+- [17 Infographics to Help Women Become More Successful](https://money.allwomenstalk.com/infographics-thatll-help-working-women-become-more-successful/)
+- [Goodbye Ladies! My Last Article and Last Piece of Advice](https://lifestyle.allwomenstalk.com/goodbye-ladies-my-last-article-and-last-piece-of-advice/)
+- [Life Changing Tips to Finding Inner Peace for Girls Who Hide Their Hurt](https://inspiration.allwomenstalk.com/steps-to-healing-your-hidden-hurts/)
+- [The Best Beach Reads for Girls in Their Twenties](https://books.allwomenstalk.com/the-best-beach-reads-for-girls-in-their-twenties/)
 
 ## Site Information
 

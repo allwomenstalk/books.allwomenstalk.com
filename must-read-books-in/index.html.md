@@ -1,12 +1,12 @@
 ---
-title: "8 Must Read Books for 2018 ..."
-description: "Beauty Sick: How the Cultural Obsession with Appearance Hurts Girls and Women by Renee Engeln; Feast: True Love in and out of the Kitchen by Hannah Howard"
+title: "8 Must Read Books for 2018"
+description: "Are you on the hunt for must-read books in 2018 ?"
 url: "https://books.allwomenstalk.com/must-read-books-in/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# 8 Must Read Books for 2018 ...
+# 8 Must Read Books for 2018
 
 Are you on the hunt for **must-read books in 2018**? With so many [books](https://books.allwomenstalk.com/the-ultimate-reading-list-for/) to choose from, it can be hard to figure out exactly what you want to read, but no worries because here are ten **must-read books in 2018** to add to your list.
 
@@ -66,18 +66,18 @@ Buy at: _amazon.com_
 
 ## Related Posts
 
-- [instagram book club](https://books.allwomenstalk.com/find-your-next-read-from-suggestions-in-these-instagram-book-clubs/)
-- [best libraries in world](https://books.allwomenstalk.com/best-libraries-in-the-world/)
-- [womens wellness books](https://books.allwomenstalk.com/wellness-books-every-woman-should-read/)
-- [books about starting college](https://books.allwomenstalk.com/books-every-college-student-should-read/)
+- [books hard to put down](https://books.allwomenstalk.com/books-youll-find-hard-to-put-down/)
+- [popular romance novel authors](https://books.allwomenstalk.com/romance-authors-you-should-read/)
 - [the best place to read](https://books.allwomenstalk.com/the-best-places-to-read/)
+- [best libraries in world](https://books.allwomenstalk.com/best-libraries-in-the-world/)
+- [instagram book club](https://books.allwomenstalk.com/find-your-next-read-from-suggestions-in-these-instagram-book-clubs/)
+- [womens wellness books](https://books.allwomenstalk.com/wellness-books-every-woman-should-read/)
 - [best health books](https://books.allwomenstalk.com/best-health-and-wellness-books/)
 - [immersion manga](https://books.allwomenstalk.com/manga-titles-for-a-beginners-immersion-into-the-genre/)
+- [books about starting college](https://books.allwomenstalk.com/books-every-college-student-should-read/)
 - [jane austen similar books](https://books.allwomenstalk.com/books-to-read-if-you-love-jane-austen/)
-- [popular romance novel authors](https://books.allwomenstalk.com/romance-authors-you-should-read/)
-- [books hard to put down](https://books.allwomenstalk.com/books-youll-find-hard-to-put-down/)
-- [7 Massive Books for Holiday Reading ...](https://lifestyle.allwomenstalk.com/massive-books-for-holiday-reading/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 Massive Books for Holiday Reading](https://lifestyle.allwomenstalk.com/massive-books-for-holiday-reading/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

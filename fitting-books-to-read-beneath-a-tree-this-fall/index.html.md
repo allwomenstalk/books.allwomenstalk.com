@@ -1,12 +1,12 @@
 ---
-title: "7 Fitting Books to Read beneath a Tree This Fall ..."
-description: "The Halloween Tree by Ray Bradbury; Dracula by Bram Stoker; Prep by Curtis Sittenfeld; Jackaby by William Ritter"
+title: "7 Fitting Books to Read beneath a Tree This Fall"
+description: "There's no better time to read a book than when you're sitting beneath a tree or on a park bench."
 url: "https://books.allwomenstalk.com/fitting-books-to-read-beneath-a-tree-this-fall/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-10-31"
 ---
 
-# 7 Fitting Books to Read beneath a Tree This Fall ...
+# 7 Fitting Books to Read beneath a Tree This Fall
 
 There's no better time to read a book than when you're sitting beneath a tree or on a park bench. Since the books that your teachers assign never seem to be your taste, you should search for something to read in your own time. If you're looking for suggestions, here are a few fitting novels to read beneath a tree this fall:
 
@@ -70,18 +70,18 @@ Autumn is the perfect season for catching up on all the reading you've been want
 
 ## Related Posts
 
-- [Books Where Women save the Day ...](https://books.allwomenstalk.com/books-where-women-save-the-day/)
-- [Short Story: Bookstore Meets Rockstar (Part 3) ...](https://love.allwomenstalk.com/short-story-bookstore-meets-rockstar-part-3/)
-- [Short Story: Bookstore Meets Rockstar (Part 2) ...](https://love.allwomenstalk.com/short-story-bookstore-meets-rockstar-part-2/)
-- [10 Books with Epic First Chapters That'll Reel You...](https://books.allwomenstalk.com/books-with-epic-first-chapters-thatll-reel-you-right-in/)
-- [11 Books Librarians Suggest You Read before You Di...](https://books.allwomenstalk.com/books-that-librarians-suggest-you-read-before-you-die/)
-- [awesome books usa](https://books.allwomenstalk.com/the-best-books-of-fall/)
-- [paris riche le stylo eye with a twist](https://books.allwomenstalk.com/the-best-2-minute-story-for-book-lovers/)
-- [29 Books That Will Fuel Your Wanderlust ...](https://books.allwomenstalk.com/books-that-will-fuel-your-wanderlust/)
 - [must read baby books for new parents](https://parenting.allwomenstalk.com/best-books-for-soon-to-be-parents/)
-- [Short Story: Bookstore Meets Rockstar ...](https://love.allwomenstalk.com/short-story-bookstore-meets-rockstar/)
-- [5 Books to Fill That Space in Your Bookshelf...](https://allwomenstalk.com/5-books-to-fill-that-space-in-your-bookshelf/)
-- [7 Cute Fall Hats ...](https://allwomenstalk.com/7-cute-fall-hats/)
+- [awesome books usa](https://books.allwomenstalk.com/the-best-books-of-fall/)
+- [11 Books Librarians Suggest You Read before You Die](https://books.allwomenstalk.com/books-that-librarians-suggest-you-read-before-you-die/)
+- [paris riche le stylo eye with a twist](https://books.allwomenstalk.com/the-best-2-minute-story-for-book-lovers/)
+- [29 Books That Will Fuel Your Wanderlust](https://books.allwomenstalk.com/books-that-will-fuel-your-wanderlust/)
+- [Books Where Women save the Day](https://books.allwomenstalk.com/books-where-women-save-the-day/)
+- [Short Story: Bookstore Meets Rockstar](https://love.allwomenstalk.com/short-story-bookstore-meets-rockstar/)
+- [Short Story: Bookstore Meets Rockstar (Part 2)](https://love.allwomenstalk.com/short-story-bookstore-meets-rockstar-part-2/)
+- [10 Books with Epic First Chapters That'll Reel You Right in](https://books.allwomenstalk.com/books-with-epic-first-chapters-thatll-reel-you-right-in/)
+- [Short Story: Bookstore Meets Rockstar (Part 3)](https://love.allwomenstalk.com/short-story-bookstore-meets-rockstar-part-3/)
+- [5 Books to Fill That Space in Your Bookshelf](https://allwomenstalk.com/5-books-to-fill-that-space-in-your-bookshelf/)
+- [7 Cute Fall Hats](https://allwomenstalk.com/7-cute-fall-hats/)
 
 ## Site Information
 

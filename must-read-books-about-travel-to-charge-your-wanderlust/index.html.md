@@ -1,12 +1,12 @@
 ---
-title: "7 Must-read Books about Travel to Charge Your Wanderlust ..."
-description: "On the Road by Jack Kerouac; A Passage to India, by E. M. Forster; As I Walked out One Midsummer Morning by Laurie Lee; The Historian, by Elizabeth Kostova"
+title: "7 Must-read Books about Travel to Charge Your Wanderlust"
+description: "If you don’t get away as often as you like, or you want to fuel your imagination for your next trip, there are plenty of books about travel for your…"
 url: "https://books.allwomenstalk.com/must-read-books-about-travel-to-charge-your-wanderlust/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-04-11"
 ---
 
-# 7 Must\-read Books about Travel to Charge Your Wanderlust ...
+# 7 Must\-read Books about Travel to Charge Your Wanderlust
 
 If you don’t get away as often as you like, or you want to fuel your imagination for your next trip, there are plenty of books about travel for your delectation. Books about travel are not travel guides or travelogues; they are fictional stories where travel is a major feature. Travel is integral to the plot and we can travel vicariously through the stories and the journeys of the characters. Here are some of my favorite books about travel. I wonder if any of your favorites are in my list?
 
@@ -56,18 +56,18 @@ When you look down the list of titles, they don’t immediately shout books abou
 
 ## Related Posts
 
-- [7 Quirky Literature Inspired Items Bibliophiles Mu...](https://books.allwomenstalk.com/quirky-literature-inspired-items-bibliophiles-must-see/)
-- [7 Habits Only BookLovers Understand ...](https://books.allwomenstalk.com/habits-only-booklovers-understand/)
-- [7 Classic Just so Stories to Read to Your Children...](https://parenting.allwomenstalk.com/classic-just-so-stories-to-read-to-your-children/)
-- [9 Amazing Children's Books to Read ...](https://books.allwomenstalk.com/amazing-childrens-books-to-read/)
-- [charles dickens books turned into movies](https://movies.allwomenstalk.com/awesome-adaptations-of-charles-dickens-novels/)
-- [7 Underrated Books You Must Read ...](https://books.allwomenstalk.com/underrated-books-you-must-read/)
 - [we can get them for you wholesale](https://funny.allwomenstalk.com/humorous-novels-and-short-stories-for-your-amusement/)
-- [7 Key Differences between Popular Books and Their ...](https://movies.allwomenstalk.com/key-differences-between-popular-books-and-their-film-adaptations/)
-- [7 Books to Put on Your 2014 Summer Reading List .....](https://books.allwomenstalk.com/books-you-must-have-on-your-summer-reading-list/)
-- [9 Amazing Short Books Anyone Can Find the Time to ...](https://books.allwomenstalk.com/amazing-short-books-anyone-can-find-the-time-to-read/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
-- [10 Scintillatingly Interesting and Useful Travel B...](https://travel.allwomenstalk.com/scintillatingly-interesting-and-useful-travel-books-everyone-should-own/)
+- [7 Underrated Books You Must Read](https://books.allwomenstalk.com/underrated-books-you-must-read/)
+- [9 Amazing Children's Books to Read](https://books.allwomenstalk.com/amazing-childrens-books-to-read/)
+- [7 Habits Only BookLovers Understand](https://books.allwomenstalk.com/habits-only-booklovers-understand/)
+- [7 Key Differences between Popular Books and Their Film Adaptations](https://movies.allwomenstalk.com/key-differences-between-popular-books-and-their-film-adaptations/)
+- [7 Quirky Literature Inspired Items Bibliophiles Must See](https://books.allwomenstalk.com/quirky-literature-inspired-items-bibliophiles-must-see/)
+- [7 Classic Just so Stories to Read to Your Children](https://parenting.allwomenstalk.com/classic-just-so-stories-to-read-to-your-children/)
+- [9 Amazing Short Books Anyone Can Find the Time to Read](https://books.allwomenstalk.com/amazing-short-books-anyone-can-find-the-time-to-read/)
+- [charles dickens books turned into movies](https://movies.allwomenstalk.com/awesome-adaptations-of-charles-dickens-novels/)
+- [7 Books to Put on Your 2014 Summer Reading List](https://books.allwomenstalk.com/books-you-must-have-on-your-summer-reading-list/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [10 Scintillatingly Interesting and Useful Travel Books Everyone Should Own](https://travel.allwomenstalk.com/scintillatingly-interesting-and-useful-travel-books-everyone-should-own/)
 
 ## Site Information
 

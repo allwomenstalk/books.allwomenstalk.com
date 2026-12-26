@@ -1,12 +1,12 @@
 ---
-title: "The Best New Books to Read in April of 2016 ..."
-description: "The Bed Moved by Rebecca Schiff; Sunday’s on the Phone to Monday by Christine Reilly; The Regional Office is under Attack! by Manuel Gonzales"
+title: "The Best New Books to Read in April of 2016"
+description: "Want to read a book before any of your friends do? Then you better preorder a copy of a novel that comes out later in the month."
 url: "https://books.allwomenstalk.com/the-best-new-books-to-read-in-april-of/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-07"
 ---
 
-# The Best New Books to Read in April of 2016 ...
+# The Best New Books to Read in April of 2016
 
 Want to read a book before any of your friends do? Then you better preorder a copy of a novel that comes out later in the month. According to [Refinery 29,](https://www.refinery29.com/en-us/2016/02/102382/best-books-2016) here are the best new books to read this April:
 
@@ -50,18 +50,18 @@ Which one of these books are you the most interested in reading?
 
 ## Related Posts
 
-- [The Books on the Longlist for the Bailey's Prize f...](https://books.allwomenstalk.com/the-books-on-the-longlist-for-the-baileys-prize-for-womens-fiction/)
-- [SciFi and Fantasy Books Set in Unusual Time Period...](https://books.allwomenstalk.com/scifi-and-fantasy-books-set-in-unusual-time-periods/)
-- [Girls Who Love Short Stories Can Lose Themselves i...](https://books.allwomenstalk.com/girls-who-love-short-stories-can-lose-themselves-in-these-literary-mags/)
+- [SciFi and Fantasy Books Set in Unusual Time Periods ⏲for Girls Who like the Extraordinary](https://books.allwomenstalk.com/scifi-and-fantasy-books-set-in-unusual-time-periods/)
+- [The Books on the Longlist for the Bailey's Prize for Women's Fiction 2016](https://books.allwomenstalk.com/the-books-on-the-longlist-for-the-baileys-prize-for-womens-fiction/)
+- [Books to Read for Women Curious about Women's Rights](https://books.allwomenstalk.com/read-these-books-to-learn-more-about-womens-rights/)
+- [10 Quick and Quirky 🤗 Reads for Women Who Love a Good Laugh](https://books.allwomenstalk.com/quick-and-quirky-reads-for-women-who-love-to-laugh/)
+- [Girls Who Love Short Stories Can Lose Themselves in These Literary Mags](https://books.allwomenstalk.com/girls-who-love-short-stories-can-lose-themselves-in-these-literary-mags/)
+- [11 Great Books to Teach Fierce Feminist Life Lessons](https://books.allwomenstalk.com/books-with-fierce-feminist-life-lessons/)
+- [10 Summer Reads for Girls Who Love Adventure Stories](https://books.allwomenstalk.com/summer-reads-for-girls-who-love-adventure/)
 - [lee hyeon seo memoir](https://books.allwomenstalk.com/autobiography-lovers-will-love-to-read-these-memoirs/)
-- [books that are being turned into movies](https://movies.allwomenstalk.com/remarkable-books-that-are-being-made-into-movies/)
-- [Books to Read for Women Curious about Women's Righ...](https://books.allwomenstalk.com/read-these-books-to-learn-more-about-womens-rights/)
-- [10 Quick and Quirky 🤗 Reads for Women Who Love a ...](https://books.allwomenstalk.com/quick-and-quirky-reads-for-women-who-love-to-laugh/)
-- [11 Great Books to Teach Fierce Feminist Life Lesso...](https://books.allwomenstalk.com/books-with-fierce-feminist-life-lessons/)
 - [books like slaughterhouse five](https://books.allwomenstalk.com/books-you-wont-find-on-a-syllabus-that-every-teenager-should-read/)
-- [10 Summer Reads for Girls Who Love Adventure Stori...](https://books.allwomenstalk.com/summer-reads-for-girls-who-love-adventure/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [15 Best Fiction Books ...](https://allwomenstalk.com/15-best-fiction-books/)
+- [books that are being turned into movies](https://movies.allwomenstalk.com/remarkable-books-that-are-being-made-into-movies/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [15 Best Fiction Books](https://allwomenstalk.com/15-best-fiction-books/)
 
 ## Site Information
 

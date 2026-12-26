@@ -1,12 +1,12 @@
 ---
-title: "7 Classic Early Science Fiction Novels You Should Read ..."
-description: "Frankenstein (Mary Shelley); The War of the Worlds (HG Wells); Twenty Thousand Leagues under the Sea (Jules Verne); The Barsoom Series (Edgar Rice Burroughs)"
+title: "7 Classic Early Science Fiction Novels You Should Read"
+description: "Many early science fiction novels are incredibly imaginative and worth reading."
 url: "https://books.allwomenstalk.com/classic-early-science-fiction-novels-you-should-read/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Classic Early Science Fiction Novels You Should Read ...
+# 7 Classic Early Science Fiction Novels You Should Read
 
 Many early science fiction novels are incredibly imaginative and worth reading. They may seem somewhat dated given our advanced scientific knowledge, but they are still extremely interesting as an example of how the genre began. Here are some of the early science fiction novels you should read …
 
@@ -70,18 +70,18 @@ Check out some of these early examples of science fiction and see what you think
 
 ## Related Posts
 
-- [10 Books That Will Become Movies in 2015 ...](https://bilbr.com/books-that-will-become-movies-in/)
-- [7 Best Books to Help You Master the Art of Happine...](https://books.allwomenstalk.com/best-books-to-help-you-master-the-art-of-happiness/)
 - [book characters childrens](https://books.allwomenstalk.com/childrens-book-characters-and-the-values-we-can-learn-from-them/)
-- [7 Best Books about the Mind ...](https://books.allwomenstalk.com/best-books-about-the-mind/)
+- [7 Best Books about the Mind](https://books.allwomenstalk.com/best-books-about-the-mind/)
+- [7 Ways to Be More Well-Read](https://books.allwomenstalk.com/ways-to-be-more-well-read/)
+- [Fantastic Books Written by Your Favorite Funny Women](https://books.allwomenstalk.com/books-by-funny-women-you-must-read-soon/)
+- [10 Books That Will Become Movies in 2015](https://bilbr.com/books-that-will-become-movies-in/)
+- [7 Christmas Books to Read with Your Kids](https://books.allwomenstalk.com/christmas-books-to-read-with-your-kids/)
+- [Crack Open a Thrilling Post-Apocalyptic Novel over the Winter Break](https://books.allwomenstalk.com/thrilling-post-apocalyptic-novels-to-read-over-the-winter-break/)
+- [7 Best Books to Help You Master the Art of Happiness](https://books.allwomenstalk.com/best-books-to-help-you-master-the-art-of-happiness/)
 - [loreal paris riche le smoky timeless blue](https://books.allwomenstalk.com/series-to-speed-read-this-holiday-break/)
-- [Fantastic Books Written by Your Favorite Funny Wom...](https://books.allwomenstalk.com/books-by-funny-women-you-must-read-soon/)
-- [7 Christmas Books to Read with Your Kids ...](https://books.allwomenstalk.com/christmas-books-to-read-with-your-kids/)
-- [7 Ways to Be More Well-Read ...](https://books.allwomenstalk.com/ways-to-be-more-well-read/)
-- [7 YA Books That Flew off the Shelves in 2014 ...](https://books.allwomenstalk.com/ya-books-that-flew-off-the-shelves-in/)
-- [Crack Open a Thrilling Post-Apocalyptic Novel over...](https://books.allwomenstalk.com/thrilling-post-apocalyptic-novels-to-read-over-the-winter-break/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
-- [7 John Irving Books You Should Read ...](https://allwomenstalk.com/7-john-irving-books-you-should-read/)
+- [7 YA Books That Flew off the Shelves in 2014](https://books.allwomenstalk.com/ya-books-that-flew-off-the-shelves-in/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 John Irving Books You Should Read](https://allwomenstalk.com/7-john-irving-books-you-should-read/)
 
 ## Site Information
 

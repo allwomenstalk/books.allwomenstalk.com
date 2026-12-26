@@ -1,12 +1,12 @@
 ---
-title: "Why It Sucks to Be a Slow Reader ..."
-description: "Behind Trend; Spoilers; Goodreads Reading Challenge; Forgetful; Judged"
+title: "Why It Sucks to Be a Slow Reader"
+description: "With so many new releases to devour every single month the world of literature is seriously a fast-paced one!"
 url: "https://books.allwomenstalk.com/why-it-sucks-to-be-a-slow-reader/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-08-16"
 ---
 
-# Why It Sucks to Be a Slow Reader ...
+# Why It Sucks to Be a Slow Reader
 
 With so many new releases to devour every single month the world of literature is seriously a fast-paced one! This is a great thing in terms of variety, but it can be a bit of a nightmare if you are someone who happens to be a slow reader! Unfortunately, not all of us can read four or five full novels in a week. Instead we like to take our time and can sometimes only manage a chapter a night before we feel our eyelids drooping! Here are a few **reasons why it sucks to be a slow reader**!
 
@@ -42,18 +42,18 @@ I know these are all **reasons why it sucks to be a slow reader**, but I love it
 
 ## Related Posts
 
-- [things that move forward](https://inspiration.allwomenstalk.com/things-you-must-give-up-to-move-forward/)
-- [11th disney princess](https://inspiration.allwomenstalk.com/lessons-we-can-learn-from-disney-princesses/)
-- [hugging etiquette](https://lifestyle.allwomenstalk.com/important-things-to-know-about-hugging-etiquette-in-the-metoo-era/)
-- [once the sea touches your soul](https://inspiration.allwomenstalk.com/that-ocean-of-your-soul/)
-- [learning to not give a f book](https://inspiration.allwomenstalk.com/lessons-to-learn-from-the-subtle-art-of-not-giving-a-fck/)
-- [kisses aren't contracts](https://inspiration.allwomenstalk.com/after-a-while-youd-learn/)
-- [wemmmmm](https://inspiration.allwomenstalk.com/hacks-for-making-difficult-decisions/)
-- [what to do on christmas by yourself](https://inspiration.allwomenstalk.com/things-to-tell-yourself-if-you-are-spending-christmas-alone/)
 - [10 life lessons from buddha](https://inspiration.allwomenstalk.com/lessons-we-can-learn-from-buddha-for-a-better-life/)
+- [once the sea touches your soul](https://inspiration.allwomenstalk.com/that-ocean-of-your-soul/)
 - [this ain t cheaters xxx](https://love.allwomenstalk.com/nobody-is-good-at-cheating/)
-- [Get Caught Reading ...](https://allwomenstalk.com/get-caught-reading/)
-- [7 Reasons Why You Should Read ...](https://allwomenstalk.com/7-reasons-why-you-should-read/)
+- [11th disney princess](https://inspiration.allwomenstalk.com/lessons-we-can-learn-from-disney-princesses/)
+- [things that move forward](https://inspiration.allwomenstalk.com/things-you-must-give-up-to-move-forward/)
+- [wemmmmm](https://inspiration.allwomenstalk.com/hacks-for-making-difficult-decisions/)
+- [hugging etiquette](https://lifestyle.allwomenstalk.com/important-things-to-know-about-hugging-etiquette-in-the-metoo-era/)
+- [what to do on christmas by yourself](https://inspiration.allwomenstalk.com/things-to-tell-yourself-if-you-are-spending-christmas-alone/)
+- [kisses aren't contracts](https://inspiration.allwomenstalk.com/after-a-while-youd-learn/)
+- [learning to not give a f book](https://inspiration.allwomenstalk.com/lessons-to-learn-from-the-subtle-art-of-not-giving-a-fck/)
+- [Get Caught Reading](https://allwomenstalk.com/get-caught-reading/)
+- [7 Reasons Why You Should Read](https://allwomenstalk.com/7-reasons-why-you-should-read/)
 
 ## Site Information
 

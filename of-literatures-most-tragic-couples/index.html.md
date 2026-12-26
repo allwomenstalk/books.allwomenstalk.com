@@ -1,12 +1,12 @@
 ---
-title: "7 of Literature's Most Tragic Couples ..."
-description: "Heathcliff and Catherine; Anna Karenina and Count Vronsky; Willoughby and Marianne Dashwood; Brokeback Mountain; The Hunchback of Notre Dame"
+title: "7 of Literature's Most Tragic Couples"
+description: "Our most beloved literature is positively littered with tragic couples - since Shakespeare's star-crossed lovers, we've seen all kinds of overwhelming…"
 url: "https://books.allwomenstalk.com/of-literatures-most-tragic-couples/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 of Literature's Most Tragic Couples ...
+# 7 of Literature's Most Tragic Couples
 
 Our most beloved literature is positively littered with tragic couples - since Shakespeare's star-crossed lovers, we've seen all kinds of overwhelming odds, passionate but doomed affairs and even inter-species relationships that survive despite everything (if you consider vampire a different species). There's something about a doomed love story - we want something to root for, even though we know it can't end well; the inevitable ending is always just bittersweet enough to make those lovers immortal in our minds, on our bookshelves and in our hearts. So, with Valentine's Day looming, here are some relationships that will make any romantic situation look not-so-bad after all.
 
@@ -42,18 +42,18 @@ Whatever you're doing this Valentine's Day, remember that you could be haunting 
 
 ## Related Posts
 
-- [best books for animal lovers](https://books.allwomenstalk.com/must-read-books-for-animal-lovers/)
-- [teach how to draw](https://books.allwomenstalk.com/amazing-art-books-to-teach-you-how-to-draw/)
-- [lesser known literary sequels](https://books.allwomenstalk.com/sequels-you-wont-believe-were-written-by-different-authors/)
-- [my hockey alpha by eve](https://books.allwomenstalk.com/having-a-rough-day-books-that-are-bound-to-cheer-you-up/)
-- [q&a a day 5 year journal](https://books.allwomenstalk.com/unique-paperback-books-that-allow-you-to-write-in-them/)
 - [devastating books](https://books.allwomenstalk.com/books-guaranteed-to-make-you-feel-uncomfortable/)
-- [must read best sellers](https://books.allwomenstalk.com/best-sellers-among-bibliophiles-every-intellectual-must-read/)
-- [all the best writing](https://lifestyle.allwomenstalk.com/journals-that-will-inspire-all-your-best-writing/)
+- [best books for animal lovers](https://books.allwomenstalk.com/must-read-books-for-animal-lovers/)
+- [q&a a day 5 year journal](https://books.allwomenstalk.com/unique-paperback-books-that-allow-you-to-write-in-them/)
 - [authors like jhumpa lahiri](https://books.allwomenstalk.com/indian-authors-you-must-absolutely-read-this-year-even-if-you-arent-indian/)
+- [all the best writing](https://lifestyle.allwomenstalk.com/journals-that-will-inspire-all-your-best-writing/)
+- [teach how to draw](https://books.allwomenstalk.com/amazing-art-books-to-teach-you-how-to-draw/)
 - [bookworm guy](https://love.allwomenstalk.com/is-your-man-a-bookworm-heres-why-hes-a-keeper/)
-- [8 Great Literary Lovers ...](https://love.allwomenstalk.com/great-literary-lovers/)
-- [7 of the Best Love Letters Ever Written ...](https://allwomenstalk.com/7-of-the-best-love-letters-ever-written/)
+- [my hockey alpha by eve](https://books.allwomenstalk.com/having-a-rough-day-books-that-are-bound-to-cheer-you-up/)
+- [lesser known literary sequels](https://books.allwomenstalk.com/sequels-you-wont-believe-were-written-by-different-authors/)
+- [must read best sellers](https://books.allwomenstalk.com/best-sellers-among-bibliophiles-every-intellectual-must-read/)
+- [8 Great Literary Lovers](https://love.allwomenstalk.com/great-literary-lovers/)
+- [7 of the Best Love Letters Ever Written](https://allwomenstalk.com/7-of-the-best-love-letters-ever-written/)
 
 ## Site Information
 

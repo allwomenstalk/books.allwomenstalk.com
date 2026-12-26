@@ -1,12 +1,12 @@
 ---
-title: "7 Sequels You Won't Believe Were Written by Different Authors ..."
-description: "Return to Wuthering Heights; 60 Years Later: Coming through the Rye; Scarlett; Dracula the Un-Dead; And Another Thing …"
+title: "7 Sequels You Won't Believe Were Written by Different Authors"
+description: "Authors often write a sequel to one of their books when it proves a success, or because they have more of the story to tell."
 url: "https://books.allwomenstalk.com/sequels-you-wont-believe-were-written-by-different-authors/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 7 Sequels You Won't Believe Were Written by Different Authors ...
+# 7 Sequels You Won't Believe Were Written by Different Authors
 
 Authors often write a sequel to one of their books when it proves a success, or because they have more of the story to tell. Sometimes, however, the sequel is written by a different author altogether after the original author's death. It's a brave writer who takes on the task of following up a much-loved literary classic, but this has happened with some pretty famous novels …
 
@@ -69,18 +69,18 @@ What do you think of authors writing a sequel to someone else's book? Is it lite
 
 ## Related Posts
 
-- [good books to read if you hate reading](https://books.allwomenstalk.com/hate-reading-these-unbelievably-amazing-books-will-turn-any-non-reader-into-a-bookworm/)
-- [steamy adult books](https://books.allwomenstalk.com/erotic-novels-that-will-make-you-blush-50-shades-of-pink/)
-- [name a book that made you cry](https://books.allwomenstalk.com/novels-thatll-make-you-cry-harder-than-the-fault-in-our-stars/)
-- [types of bookworms](https://books.allwomenstalk.com/are-you-a-bookworm-then-you-should-read-these-types-of-books/)
-- [read great gatsby](https://books.allwomenstalk.com/unbelievably-great-books-to-read-if-you-loved-the-great-gatsby/)
-- [best books about road trips](https://books.allwomenstalk.com/best-books-to-read-on-a-road-trip/)
-- [poe museum.org](https://travel.allwomenstalk.com/must-go-destinations-for-book-nerds/)
-- [amazon books to read](https://books.allwomenstalk.com/books-from-amazons-books-to-read-in-your-lifetime/)
-- [rock and roll coffee table books](https://books.allwomenstalk.com/hostess-101-look-like-a-lady-with-these-classy-coffee-table-books/)
 - [must read best sellers](https://books.allwomenstalk.com/best-sellers-among-bibliophiles-every-intellectual-must-read/)
-- [7 Sequels That Were Better than the Original ...](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
-- [The 7 Best Sequels of All Times ...](https://movies.allwomenstalk.com/the-best-sequels-of-all-times/)
+- [read great gatsby](https://books.allwomenstalk.com/unbelievably-great-books-to-read-if-you-loved-the-great-gatsby/)
+- [types of bookworms](https://books.allwomenstalk.com/are-you-a-bookworm-then-you-should-read-these-types-of-books/)
+- [good books to read if you hate reading](https://books.allwomenstalk.com/hate-reading-these-unbelievably-amazing-books-will-turn-any-non-reader-into-a-bookworm/)
+- [amazon books to read](https://books.allwomenstalk.com/books-from-amazons-books-to-read-in-your-lifetime/)
+- [steamy adult books](https://books.allwomenstalk.com/erotic-novels-that-will-make-you-blush-50-shades-of-pink/)
+- [rock and roll coffee table books](https://books.allwomenstalk.com/hostess-101-look-like-a-lady-with-these-classy-coffee-table-books/)
+- [poe museum.org](https://travel.allwomenstalk.com/must-go-destinations-for-book-nerds/)
+- [name a book that made you cry](https://books.allwomenstalk.com/novels-thatll-make-you-cry-harder-than-the-fault-in-our-stars/)
+- [best books about road trips](https://books.allwomenstalk.com/best-books-to-read-on-a-road-trip/)
+- [7 Sequels That Were Better than the Original](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
+- [The 7 Best Sequels of All Times](https://movies.allwomenstalk.com/the-best-sequels-of-all-times/)
 
 ## Site Information
 

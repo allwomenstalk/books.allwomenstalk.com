@@ -1,12 +1,12 @@
 ---
-title: "7 Hottest Male Book Characters I Wish Were Real ..."
-description: "Christian Grey (Fifty Shades of Grey – E. L. James); Mr. Darcy (Pride and Prejudice – Jane Austen)"
+title: "7 Hottest Male Book Characters I Wish Were Real"
+description: "One of the major things I always wanted to do ever since I was in high school was to put together a list of the hottest male book characters and truly…"
 url: "https://books.allwomenstalk.com/hottest-male-book-characters-i-wish-were-real/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-07-06"
 ---
 
-# 7 Hottest Male Book Characters I Wish Were Real ...
+# 7 Hottest Male Book Characters I Wish Were Real
 
 One of the major things I always wanted to do ever since I was in high school was to put together a list of the hottest male book characters and truly outstanding male role-models which I discovered during my large amounts of time spent reading and wandering into some really incredible fantasy worlds, created by some of the best writers all around the globe. Every time I read a really good book, I tend to get so hooked by it and very often, I get too involved in the action, that sometimes I don’t even know what’s real or what’s not anymore. Also, I like to experience along with the characters, the fantastic events presented by the author, and, as the story unfolds in front of my eyes, I get even more hooked up by it, giving me something to day-dream about for a very long time after I finish reading that book. In some of the best books I’ve read, I encountered a few of the hottest male book characters ever port rayed and I must admit that every now and then, I find it very hard to resist their charms and just like me, I bet of lot of you ladies wish these perfectly sketched male specimens were real, too. So, here goes…
 
@@ -43,17 +43,17 @@ So, there you go, my list of 7 hottest male book characters I wish were real…D
 ## Related Posts
 
 - [xaviera hollander books pdf](https://books.allwomenstalk.com/provocative-novels-you-might-not-want-to-read-in-public/)
-- [great book characters](https://books.allwomenstalk.com/famous-book-characters-that-inspire-me-every-day/)
 - [famous mystery detectives](https://books.allwomenstalk.com/greatest-fictional-detectives-that-you-should-read-about/)
-- [worst movies based on books](https://books.allwomenstalk.com/great-books-that-made-bad-movies/)
-- [books about parties](https://books.allwomenstalk.com/books-for-theme-parties-your-guests-will-adore/)
 - [what are the classic books everyone should read?](https://books.allwomenstalk.com/classic-novels-with-timeless-messages-to-read-now/)
-- [stephen kingg](https://books.allwomenstalk.com/authors-id-love-to-have-a-conversation-with/)
-- [awesome graphic novels](https://books.allwomenstalk.com/awesome-graphic-novels-thatll-make-your-jaw-drop/)
 - [example of drama book](https://books.allwomenstalk.com/dramatic-books-youll-love-this-summer/)
 - [understanding yourself book](https://books.allwomenstalk.com/inspiring-books-you-need-to-read-to-get-to-know-yourself-better/)
-- [5 Hot Vampire Guys from the Twilight Series ...](https://twilight.allwomenstalk.com/5-hot-vampire-guys-from-the-twilight-series/)
-- [7 Hottest on-Screen Heroes of All Times ...](https://movies.allwomenstalk.com/7-hottest-on-screen-heroes-of-all-times/)
+- [awesome graphic novels](https://books.allwomenstalk.com/awesome-graphic-novels-thatll-make-your-jaw-drop/)
+- [worst movies based on books](https://books.allwomenstalk.com/great-books-that-made-bad-movies/)
+- [great book characters](https://books.allwomenstalk.com/famous-book-characters-that-inspire-me-every-day/)
+- [stephen kingg](https://books.allwomenstalk.com/authors-id-love-to-have-a-conversation-with/)
+- [books about parties](https://books.allwomenstalk.com/books-for-theme-parties-your-guests-will-adore/)
+- [5 Hot Vampire Guys from the Twilight Series](https://twilight.allwomenstalk.com/5-hot-vampire-guys-from-the-twilight-series/)
+- [7 Hottest on-Screen Heroes of All Times](https://movies.allwomenstalk.com/7-hottest-on-screen-heroes-of-all-times/)
 
 ## Site Information
 

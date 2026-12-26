@@ -1,12 +1,12 @@
 ---
-title: "8 Books Every College Student Should Read ..."
-description: "The Alchemist by Paulo Coehlo; A New Earth by Eckhart Tolle; Wild by Cheryl Strayed; Never Let Me Go by Kazuo Ishiguro"
+title: "8 Books Every College Student Should Read"
+description: "Yes, you have plenty of reading to do for your studies but you should not give up your love of books and reading because of this."
 url: "https://books.allwomenstalk.com/books-every-college-student-should-read/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 8 Books Every College Student Should Read ...
+# 8 Books Every College Student Should Read
 
 Yes, you have plenty of reading to do for your studies but you should not give up your love of books and reading because of this. Non-subject related books can be a major stress relief, a way to escape for a while, and also make you a more well-rounded person when you graduate rather than just a student with a degree. Here are eight wonderful **books that every college student should read.**
 
@@ -67,16 +67,16 @@ Buy link: [amazon.com](https://www.amazon.com/Eat-Pray-Love-Everything-Indonesia
 
 - [jane austen similar books](https://books.allwomenstalk.com/books-to-read-if-you-love-jane-austen/)
 - [romance novel aesthetic](https://books.allwomenstalk.com/romance-novels-for-when-you-want-a-steamy-read/)
+- [books to be happier](https://books.allwomenstalk.com/read-these-books-if-you-want-a-happier-life/)
+- [classic literature that everyone should read](https://books.allwomenstalk.com/classic-great-literature-works-every-student-should-read/)
+- [e-books vs paper books](https://books.allwomenstalk.com/paper-books-vs-e-books/)
 - [books to become movies](https://books.allwomenstalk.com/books-becoming-movies-in-2019/)
 - [book that changed the world](https://books.allwomenstalk.com/books-that-changed-the-world-2/)
-- [books to be happier](https://books.allwomenstalk.com/read-these-books-if-you-want-a-happier-life/)
-- [best books on online dating](https://love.allwomenstalk.com/love-at-few-clicks-books-about-online-dating/)
 - [harry potter therapy](https://books.allwomenstalk.com/why-reading-the-harry-potter-books-is-like-therapy/)
-- [e-books vs paper books](https://books.allwomenstalk.com/paper-books-vs-e-books/)
-- [classic literature that everyone should read](https://books.allwomenstalk.com/classic-great-literature-works-every-student-should-read/)
+- [best books on online dating](https://love.allwomenstalk.com/love-at-few-clicks-books-about-online-dating/)
 - [get caught reading](https://allwomenstalk.com/get-caught-reading/)
-- [8 Life Lessons They Should Teach in School ...](https://lifestyle.allwomenstalk.com/life-lessons-they-should-teach-in-school/)
-- [10 Books You Should Read ...](https://allwomenstalk.com/10-books-you-should-read/)
+- [8 Life Lessons They Should Teach in School](https://lifestyle.allwomenstalk.com/life-lessons-they-should-teach-in-school/)
+- [10 Books You Should Read](https://allwomenstalk.com/10-books-you-should-read/)
 
 ## Site Information
 

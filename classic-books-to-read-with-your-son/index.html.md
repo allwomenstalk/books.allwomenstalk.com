@@ -1,12 +1,12 @@
 ---
-title: "7 Classic Books to Read with Your Son ..."
-description: "The Hobbit; The Adventures of Tintin; Stig of the Dump; The Railway Children; The Chronicles of Narnia"
+title: "7 Classic Books to Read with Your Son"
+description: "If you’re looking for books to read with your son, you’ve probably browsed many modern titles and may have found that there isn’t a great deal on offer…"
 url: "https://books.allwomenstalk.com/classic-books-to-read-with-your-son/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Classic Books to Read with Your Son ...
+# 7 Classic Books to Read with Your Son
 
 If you’re looking for books to read with your son, you’ve probably browsed many modern titles and may have found that there isn’t a great deal on offer for boys. Boys are difficult to write for because they can be very particular about only reading proper ‘boy books,’ so it may well be worth considering some classic books to read with your son. Not only will he have less preconceived ideas this way (as some will be less familiar to children than current books), but you can enjoy reading together much more too. Here are 7 to get you started.
 
@@ -70,18 +70,18 @@ Not enough people read classic books with their children, but if it’s somethin
 
 ## Related Posts
 
-- [must read thrillers](https://books.allwomenstalk.com/must-read-crime-thrillers-for-chilly-autumn-days/)
-- [jude deveraux time travel books](https://books.allwomenstalk.com/time-travel-romances-to-pick-up-whenever-youre-in-the-mood-for-some-magic/)
-- [writing quill tattoo](https://lifestyle.allwomenstalk.com/clever-tattoos-for-people-who-love-literature/)
-- [huge eye roll gif](https://books.allwomenstalk.com/eye-roll-worthy-details-present-in-most-romance-novels/)
 - [benefits of reading science fiction](https://books.allwomenstalk.com/important-reasons-to-read-science-fiction-novels/)
-- [books everyone should read before they die](https://books.allwomenstalk.com/books-to-read-before-you-die/)
+- [huge eye roll gif](https://books.allwomenstalk.com/eye-roll-worthy-details-present-in-most-romance-novels/)
+- [jude deveraux time travel books](https://books.allwomenstalk.com/time-travel-romances-to-pick-up-whenever-youre-in-the-mood-for-some-magic/)
+- [must read thrillers](https://books.allwomenstalk.com/must-read-crime-thrillers-for-chilly-autumn-days/)
 - [free text book websites](https://books.allwomenstalk.com/awesome-websites-for-free-ebooks-download-away/)
-- [romcom books to read](https://books.allwomenstalk.com/great-rom-com-books-to-read-this-fall/)
-- [dreamcatcher ssdd](https://books.allwomenstalk.com/newer-stephen-king-books-you-should-be-reading-right-now/)
 - [healthy books](https://books.allwomenstalk.com/great-books-about-being-healthy/)
-- [7 Children’s Books Every Adult Should Read …](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
-- [7 Books for Your Child's Collection ...](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
+- [writing quill tattoo](https://lifestyle.allwomenstalk.com/clever-tattoos-for-people-who-love-literature/)
+- [romcom books to read](https://books.allwomenstalk.com/great-rom-com-books-to-read-this-fall/)
+- [books everyone should read before they die](https://books.allwomenstalk.com/books-to-read-before-you-die/)
+- [dreamcatcher ssdd](https://books.allwomenstalk.com/newer-stephen-king-books-you-should-be-reading-right-now/)
+- [7 Children’s Books Every Adult Should Read](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
+- [7 Books for Your Child's Collection](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Books to Put on Your Reading List in 2015 ..."
-description: "Etta and Otto and Russell and James by Emma Hooper; Trigger Warning by Neil Gaiman; Nobody is Ever Missing by Catherine Lacey"
+title: "9 Books to Put on Your Reading List in 2015"
+description: "It's that time of year where everyone's talking, writing and tweeting about all the exciting new book releases in 2015, and my reading list is already…"
 url: "https://books.allwomenstalk.com/books-to-put-on-your-reading-list-in/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Books to Put on Your Reading List in 2015 ...
+# 9 Books to Put on Your Reading List in 2015
 
 It's that time of year where everyone's talking, writing and tweeting about all the exciting new book releases in 2015, and my reading list is already comprised of more books than I can possibly hope to get around to - unless somebody finally starts paying me to read for a living (here's hoping). It looks set to be another year of instant classics from our most-loved authors and exiting debuts from extraordinarily talented new writers. I've put together a list of nine books I can't wait to read in 2015, and come across many, many more. Read below for the publication dates you need to add into your literary diaries.
 
@@ -50,18 +50,18 @@ See - told you there's lots of exciting new books coming up this year. However, 
 
 ## Related Posts
 
-- [websites for used books](https://books.allwomenstalk.com/websites-to-buy-super-cheap-books-youll-love/)
-- [books for teenage guys who don't like to read](https://books.allwomenstalk.com/books-for-teens-who-dont-like-ya-novels/)
-- [classic books teens](https://books.allwomenstalk.com/classic-books-every-teen-should-read/)
-- [baby reading corner ideas](https://books.allwomenstalk.com/love-books-heres-a-reading-nook-or-27-for-you/)
-- [nightstand books](https://books.allwomenstalk.com/books-you-need-on-your-nightstand-in/)
-- [art projects with old books](https://diy.allwomenstalk.com/hello-bookworm-fantastic-diy-projects-with-old-books/)
-- [quotes about book clubs](https://books.allwomenstalk.com/things-to-love-about-book-clubs/)
-- [the scariest sentence i've ever read](https://books.allwomenstalk.com/novels-that-are-scarier-than-any-horror-movie/)
-- [novel dpz](https://books.allwomenstalk.com/reasons-why-youre-never-too-old-for-young-adult-fiction/)
 - [tudors](https://books.allwomenstalk.com/amazing-books-about-the-tudors/)
-- [9 Non-Fiction Books to Read This Summer ...](https://allwomenstalk.com/9-non-fiction-books-to-read-this-summer/)
-- [9 Brilliant Autobiographies to Read ...](https://allwomenstalk.com/9-brilliant-autobiographies-to-read/)
+- [novel dpz](https://books.allwomenstalk.com/reasons-why-youre-never-too-old-for-young-adult-fiction/)
+- [nightstand books](https://books.allwomenstalk.com/books-you-need-on-your-nightstand-in/)
+- [baby reading corner ideas](https://books.allwomenstalk.com/love-books-heres-a-reading-nook-or-27-for-you/)
+- [the scariest sentence i've ever read](https://books.allwomenstalk.com/novels-that-are-scarier-than-any-horror-movie/)
+- [quotes about book clubs](https://books.allwomenstalk.com/things-to-love-about-book-clubs/)
+- [classic books teens](https://books.allwomenstalk.com/classic-books-every-teen-should-read/)
+- [books for teenage guys who don't like to read](https://books.allwomenstalk.com/books-for-teens-who-dont-like-ya-novels/)
+- [websites for used books](https://books.allwomenstalk.com/websites-to-buy-super-cheap-books-youll-love/)
+- [art projects with old books](https://diy.allwomenstalk.com/hello-bookworm-fantastic-diy-projects-with-old-books/)
+- [9 Non-Fiction Books to Read This Summer](https://allwomenstalk.com/9-non-fiction-books-to-read-this-summer/)
+- [9 Brilliant Autobiographies to Read](https://allwomenstalk.com/9-brilliant-autobiographies-to-read/)
 
 ## Site Information
 

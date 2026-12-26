@@ -1,12 +1,12 @@
 ---
-title: "7 Old-School YA Books That Transport You to Your Childhood ..."
-description: "Anne of Green Gables by L. M. Montgomery; The Catcher in the Rye by J. D. Salinger; Are You There, God? It's Me, Margaret by Judy Blume"
+title: "7 Old-School YA Books That Transport You to Your Childhood"
+description: "Old-school YA books are one of my guilty pleasures."
 url: "https://books.allwomenstalk.com/old-school-ya-books-that-transport-you-to-your-childhood/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-04-25"
 ---
 
-# 7 Old\-School YA Books That Transport You to Your Childhood ...
+# 7 Old\-School YA Books That Transport You to Your Childhood
 
 Old-school YA books are one of my guilty pleasures. I still own a lot of the books I grew up reading, and I've been known to, on occasion, pick up something that I first enjoyed when I was younger. It's something to do on rainy days, or a nostalgic indulgence I allow myself when I'm eager to remember my childhood. Certain books transport you right back to your childhood, in fact. Take a look at some of these old-school YA books and see if they possess that time travel type of magic for you, too.
 
@@ -56,18 +56,18 @@ I remember reading some of these when I was still in grade school. To know that 
 
 ## Related Posts
 
-- [i absolutely love it](https://books.allwomenstalk.com/books-i-absolutely-love/)
+- [7 Awesome Prize Winning Female Authors to Consider Reading](https://books.allwomenstalk.com/awesome-prize-winning-female-authors-to-consider-reading/)
+- [7 Amazing Health Books That Will Change Your Life Forever](https://health.allwomenstalk.com/amazing-health-books-that-will-change-your-life-forever/)
+- [7 Books to Read before They're Made into Movies](https://books.allwomenstalk.com/books-to-read-before-theyre-made-into-movies/)
+- [7 Biographies You'll Want to Read](https://books.allwomenstalk.com/biographies-youll-want-to-read/)
 - [pros and cons of digital books](https://books.allwomenstalk.com/pros-and-cons-of-electronic-books-over-regular-books/)
-- [7 Amazing Health Books That Will Change Your Life ...](https://health.allwomenstalk.com/amazing-health-books-that-will-change-your-life-forever/)
-- [7 Awesome Prize Winning Female Authors to Consider...](https://books.allwomenstalk.com/awesome-prize-winning-female-authors-to-consider-reading/)
-- [7 Great Literary Classics Everyone Should Read at ...](https://books.allwomenstalk.com/great-literary-classics-everyone-should-read-at-least-once/)
-- [7 Classic Children's Books Everyone Can Appreciate...](https://books.allwomenstalk.com/classic-childrens-books-everyone-can-appreciate/)
-- [7 Books to Read before They're Made into Movies .....](https://books.allwomenstalk.com/books-to-read-before-theyre-made-into-movies/)
-- [7 Fascinating True Crime Books to Add to Your Read...](https://books.allwomenstalk.com/fascinating-true-crime-books-to-add-to-your-reading-list/)
-- [7 Unique Books That'll Change Your View on Storyte...](https://books.allwomenstalk.com/unique-books-thatll-change-your-view-on-storytelling/)
-- [7 Biographies You'll Want to Read ...](https://books.allwomenstalk.com/biographies-youll-want-to-read/)
-- [7 Books for Your Child's Collection ...](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
-- [7 Incredible Children's Books ...](https://allwomenstalk.com/7-incredible-childrens-books/)
+- [7 Classic Children's Books Everyone Can Appreciate](https://books.allwomenstalk.com/classic-childrens-books-everyone-can-appreciate/)
+- [i absolutely love it](https://books.allwomenstalk.com/books-i-absolutely-love/)
+- [7 Fascinating True Crime Books to Add to Your Reading List](https://books.allwomenstalk.com/fascinating-true-crime-books-to-add-to-your-reading-list/)
+- [7 Unique Books That'll Change Your View on Storytelling](https://books.allwomenstalk.com/unique-books-thatll-change-your-view-on-storytelling/)
+- [7 Great Literary Classics Everyone Should Read at Least Once](https://books.allwomenstalk.com/great-literary-classics-everyone-should-read-at-least-once/)
+- [7 Books for Your Child's Collection](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
+- [7 Incredible Children's Books](https://allwomenstalk.com/7-incredible-childrens-books/)
 
 ## Site Information
 

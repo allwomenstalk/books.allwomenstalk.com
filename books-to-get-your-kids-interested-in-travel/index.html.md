@@ -1,12 +1,12 @@
 ---
-title: "7 Books to Get Your Kids Interested in Travel ..."
-description: "It’s Vacation Time; Around the World in Eighty Days; All the World; How to Make an Apple Pie and See the World"
+title: "7 Books to Get Your Kids Interested in Travel"
+description: "Travel provides great education for a child, and as a parent there is help in the form of travel books for kids."
 url: "https://books.allwomenstalk.com/books-to-get-your-kids-interested-in-travel/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-12-25"
 ---
 
-# 7 Books to Get Your Kids Interested in Travel ...
+# 7 Books to Get Your Kids Interested in Travel
 
 Travel provides great education for a child, and as a parent there is help in the form of travel books for kids. Travel is such a huge concept for adults let alone kids, so having some way of introducing it in an understandable format is always going to be a plus. Travel books for kids can bring a sense of adventure and discovery, especially when coupled with their parent’s experiences and memories. I don’t think it’s ever too early to stick some travel books for kids on your bookshelves as a source of inspiration.
 
@@ -56,18 +56,18 @@ This is just a very small selection of books that inspire kids to travel. Really
 
 ## Related Posts
 
-- [alice in wonderland inspired tattoos](https://books.allwomenstalk.com/best-literary-tattoos/)
-- [literature in the 1960s](https://books.allwomenstalk.com/books-to-read-to-boost-your-knowledge-of-the-1960s/)
-- [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
-- [best hermann hesse books](https://books.allwomenstalk.com/amazing-books-all-teenagers-should-read/)
-- [plays by jon fosse](https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/)
-- [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
-- [christian historical fiction male authors](https://books.allwomenstalk.com/of-my-favorite-christian-fiction-authors/)
 - [best novel by edith wharton](https://books.allwomenstalk.com/edith-wharton-novels-to-delve-into/)
-- [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
+- [christian historical fiction male authors](https://books.allwomenstalk.com/of-my-favorite-christian-fiction-authors/)
 - [scariest book to read](https://books.allwomenstalk.com/haunting-horror-novels-for-kindle/)
-- [7 Tips for Travelling with Children ...](https://travel.allwomenstalk.com/tips-for-travelling-with-children/)
-- [7 Tips for Traveling with Small Children ...](https://parenting.allwomenstalk.com/tips-for-traveling-with-small-children/)
+- [best hermann hesse books](https://books.allwomenstalk.com/amazing-books-all-teenagers-should-read/)
+- [literature in the 1960s](https://books.allwomenstalk.com/books-to-read-to-boost-your-knowledge-of-the-1960s/)
+- [alice in wonderland inspired tattoos](https://books.allwomenstalk.com/best-literary-tattoos/)
+- [plays by jon fosse](https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/)
+- [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
+- [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
+- [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
+- [7 Tips for Travelling with Children](https://travel.allwomenstalk.com/tips-for-travelling-with-children/)
+- [7 Tips for Traveling with Small Children](https://parenting.allwomenstalk.com/tips-for-traveling-with-small-children/)
 
 ## Site Information
 

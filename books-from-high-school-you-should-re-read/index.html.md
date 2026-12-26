@@ -1,12 +1,12 @@
 ---
-title: "7 Books from High School You Should Re-Read ..."
-description: "Romeo and Juliet by William Shakespeare; Sophie’s Choice by William Styron; My Sister’s Keeper by Jody Picoult; She’s Come Undone by Wally Lamb"
+title: "7 Books from High School You Should Re-Read"
+description: "There are far more than 7 books from high school that you should re-read as an adult, but these 7 happen to be my favorites."
 url: "https://books.allwomenstalk.com/books-from-high-school-you-should-re-read/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Books from High School You Should Re\-Read ...
+# 7 Books from High School You Should Re\-Read
 
 There are far more than 7 books from high school that you should re-read as an adult, but these 7 happen to be my favorites. I am a firm believer that reading books on a regular basis is essential for strengthening your mind. Books are a great way to stimulate your imagination, which is something we all need, no matter what age we are. When we are in high school, we are forced to read books that the teachers assign to us and, for me at least, that made reading the story within seem like work instead of a form of entertainment. As an adult I love re-reading books from high school and falling in love with the tales they tell which, as a teenager, I just didn’t fully appreciate.
 
@@ -66,18 +66,18 @@ Refreshing your mind with the stories from your teenage years is fun and interes
 
 ## Related Posts
 
-- [natural beauty booksy](https://books.allwomenstalk.com/great-natural-beauty-books/)
 - [reading inspirational books](https://books.allwomenstalk.com/inspirational-books-to-read-this-summer/)
-- [popular children book series](https://books.allwomenstalk.com/book-series-that-are-great-for-kids/)
 - [booksontape](https://books.allwomenstalk.com/beautifully-read-books-on-tape/)
+- [jokes aside artinya](https://books.allwomenstalk.com/books-to-read-more-than-once/)
 - [peter pan decoration ideas](https://parenting.allwomenstalk.com/cute-baby-shower-ideas-based-on-books/)
 - [raw vegan recipe book](https://books.allwomenstalk.com/fabulous-raw-food-books-to-read/)
-- [jokes aside artinya](https://books.allwomenstalk.com/books-to-read-more-than-once/)
-- [fiction writing site](https://books.allwomenstalk.com/websites-to-use-when-writing-fiction/)
 - [uses for old books](https://diy.allwomenstalk.com/creative-things-to-do-with-old-books/)
+- [natural beauty booksy](https://books.allwomenstalk.com/great-natural-beauty-books/)
+- [popular children book series](https://books.allwomenstalk.com/book-series-that-are-great-for-kids/)
+- [fiction writing site](https://books.allwomenstalk.com/websites-to-use-when-writing-fiction/)
 - [the lost series books](https://books.allwomenstalk.com/book-series-to-get-lost-in-this-summer/)
-- [10 Books You Should Read ...](https://allwomenstalk.com/10-books-you-should-read/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [10 Books You Should Read](https://allwomenstalk.com/10-books-you-should-read/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

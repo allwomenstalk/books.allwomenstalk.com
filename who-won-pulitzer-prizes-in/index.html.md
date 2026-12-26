@@ -1,12 +1,12 @@
 ---
-title: "Who Won Pulitzer Prizes in 2016? ..."
-description: "Fiction: Viet Thanh Nguyen for the Sympathizer; Drama: Lin-Manual Miranda for Hamilton"
+title: "Who Won Pulitzer Prizes in 2016?"
+description: "Awarded annually by Columbia University, the Pulitzer Prize is the USA’s premier award for writing."
 url: "https://books.allwomenstalk.com/who-won-pulitzer-prizes-in/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# Who Won Pulitzer Prizes in 2016? ...
+# Who Won Pulitzer Prizes in 2016?
 
 Awarded annually by Columbia University, the Pulitzer Prize is the USA’s premier award for writing. The prizes cover a wide range of genres of the written word from journalism to fiction (plus some musical achievement awards). They are highly coveted and very notable names have been winners in the past. Who were among the winners this year?
 
@@ -67,17 +67,17 @@ A fascinating and intriguing selection, indeed.
 ## Related Posts
 
 - [blair red dress paris](https://movies.allwomenstalk.com/the-screens-best-dressed-students/)
-- [worlds highest paid models](https://celebs.allwomenstalk.com/who-are-the-worlds-highest-paid-models-in/)
-- [Sasha Goes for Black Accessories @ the Blog Awards](https://allwomenstalk.com/sasha-goes-for-black-accessories-the-blog-awards/)
-- [Rumors about the MTV Movie Awards ...](https://allwomenstalk.com/rumors-about-the-mtv-movie-awards/)
-- [Jeff Foxworthy Hosts Tonight's CMT Awards ...](https://allwomenstalk.com/jeff-foxworthy-hosts-tonights-cmt-awards/)
-- [Oscars - Jennifer and Leo](https://allwomenstalk.com/oscars-jennifer-and-leo/)
-- ['year of the Dog' - Hollywood Premiere!](https://allwomenstalk.com/year-of-the-dog-hollywood-premiere/)
 - [pulitzer prize winners 2017](https://books.allwomenstalk.com/check-out-the-awesome-pulitzer-prize-winners-of/)
-- [42nd Annual Juno Awards ...](https://allwomenstalk.com/42nd-annual-juno-awards/)
+- [worlds highest paid models](https://celebs.allwomenstalk.com/who-are-the-worlds-highest-paid-models-in/)
+- [Oscars - Jennifer and Leo](https://allwomenstalk.com/oscars-jennifer-and-leo/)
+- [42nd Annual Juno Awards](https://allwomenstalk.com/42nd-annual-juno-awards/)
+- [Sasha Goes for Black Accessories @ the Blog Awards](https://allwomenstalk.com/sasha-goes-for-black-accessories-the-blog-awards/)
+- ['year of the Dog' - Hollywood Premiere!](https://allwomenstalk.com/year-of-the-dog-hollywood-premiere/)
+- [Jeff Foxworthy Hosts Tonight's CMT Awards](https://allwomenstalk.com/jeff-foxworthy-hosts-tonights-cmt-awards/)
+- [Rumors about the MTV Movie Awards](https://allwomenstalk.com/rumors-about-the-mtv-movie-awards/)
 - [8th Annual Maxim Hot 100 Party](https://allwomenstalk.com/8th-annual-maxim-hot-100-party/)
-- [Golden Globe 2011 Nominations ...](https://celebs.allwomenstalk.com/golden-globe-nominations/)
-- [25 Oscar Nominees Who Should Win This Year ...](https://bilbr.com/25-oscar-nominees-who-should-win-this-year/)
+- [Golden Globe 2011 Nominations](https://celebs.allwomenstalk.com/golden-globe-nominations/)
+- [25 Oscar Nominees Who Should Win This Year](https://bilbr.com/25-oscar-nominees-who-should-win-this-year/)
 
 ## Site Information
 

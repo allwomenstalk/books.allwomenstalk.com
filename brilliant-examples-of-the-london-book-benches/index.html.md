@@ -1,12 +1,12 @@
 ---
-title: "9 Brilliant Examples of the London Book Benches ..."
-description: "How to Train Your Dragon; James Bond; Dr Seuss; War Horse; Shakespeare in London"
+title: "9 Brilliant Examples of the London Book Benches"
+description: "If you’re coming to the capital this summer, you’ll be able to see its latest attraction – the London Book Benches."
 url: "https://books.allwomenstalk.com/brilliant-examples-of-the-london-book-benches/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-29"
 ---
 
-# 9 Brilliant Examples of the London Book Benches ...
+# 9 Brilliant Examples of the London Book Benches
 
 If you’re coming to the capital this summer, you’ll be able to see its latest attraction – the London Book Benches. From July 1 through to October 7 2014, when your feet are weary from seeing all the fabulous sights, you can park your bottom on any of 50 fabulous creations that have been situated all over the city. Launched by the National Literacy Trust to celebrate reading, as part of the Books about Town campaign, each of the London Book Benches has been created to represent a book, series of book, or an author or character. Fantastically creative and simply stunning, the London Book Benches will be auctioned off in October, so come on over and sit on one while you can.
 
@@ -66,18 +66,18 @@ The benches include children’s authors, adult writers, diarists, humorists, al
 
 ## Related Posts
 
-- [carlsbad flower market](https://travel.allwomenstalk.com/best-blooming-flower-markets-around-the-world/)
-- [most popular fair food](https://food.allwomenstalk.com/wild-and-crazy-state-fair-foods-youve-got-to-see-to-believe/)
 - [lonely planet saudi arabia](https://travel.allwomenstalk.com/special-places-to-visit-in-saudi-arabia/)
-- [desert cities in the us](https://travel.allwomenstalk.com/deliciously-interesting-desert-towns-in-the-usa/)
-- [model billage](https://travel.allwomenstalk.com/model-villages-in-the-uk-for-a-fun-day-out/)
-- [pretty college](https://teen.allwomenstalk.com/most-gorgeous-college-campuses/)
-- [thailand color festival](https://travel.allwomenstalk.com/thai-festivals-full-of-color-and-spectacle/)
 - [things to do in baku azerbaijan](https://travel.allwomenstalk.com/things-to-do-in-baku-azerbaijan/)
+- [carlsbad flower market](https://travel.allwomenstalk.com/best-blooming-flower-markets-around-the-world/)
+- [model billage](https://travel.allwomenstalk.com/model-villages-in-the-uk-for-a-fun-day-out/)
+- [thailand color festival](https://travel.allwomenstalk.com/thai-festivals-full-of-color-and-spectacle/)
 - [juices ghost town](https://travel.allwomenstalk.com/colorful-towns-that-will-get-your-wanderlust-juices-flowing/)
+- [most popular fair food](https://food.allwomenstalk.com/wild-and-crazy-state-fair-foods-youve-got-to-see-to-believe/)
+- [desert cities in the us](https://travel.allwomenstalk.com/deliciously-interesting-desert-towns-in-the-usa/)
+- [pretty college](https://teen.allwomenstalk.com/most-gorgeous-college-campuses/)
 - [best farmers market seattle](https://food.allwomenstalk.com/of-the-best-farmers-markets-in-the-us/)
-- [10 Famous British Pubs ...](https://travel.allwomenstalk.com/10-famous-british-pubs/)
-- [10 Free Entry Attractions in London ...](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)
+- [10 Famous British Pubs](https://travel.allwomenstalk.com/10-famous-british-pubs/)
+- [10 Free Entry Attractions in London](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)
 
 ## Site Information
 

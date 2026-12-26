@@ -1,12 +1,12 @@
 ---
-title: "7 Lovely Books to Curl up with This Fall ..."
-description: "What Nora Knew by Linda Yellin; Not That Kind of Girl by Lena Dunham; THIS is WHERE I LEAVE YOU; Yes Please by Amy Poehler"
+title: "7 Lovely Books to Curl up with This Fall"
+description: "What is it about the change of seasons that makes you want to hoard as many books for fall as possible?"
 url: "https://books.allwomenstalk.com/lovely-books-to-curl-up-with-this-fall/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-10-24"
 ---
 
-# 7 Lovely Books to Curl up with This Fall ...
+# 7 Lovely Books to Curl up with This Fall
 
 What is it about the change of seasons that makes you want to hoard as many books for fall as possible? Maybe it’s the chilly weather, or the fact that everyone’s going back to school, or maybe it’s simply because some of the best books come out in the fall! Whether you’re looking for a classic fall read, or a few new books to check out when they’re released this autumn, these books for fall will be right up your alley!
 
@@ -56,18 +56,18 @@ What are your recommendations for books this fall? Will you check any of these o
 
 ## Related Posts
 
-- [best influential books](https://books.allwomenstalk.com/influential-business-books-you-should-read-to-be-successful/)
-- [alternative history books](https://books.allwomenstalk.com/amazing-books-on-alternate-history/)
 - [are the for dummies books helpful](https://books.allwomenstalk.com/helpful-books-that-every-wannabe-writer-must-read/)
 - [nostalgic book series](https://books.allwomenstalk.com/vintage-books-to-make-you-nostalgic/)
-- [the unabridged journals of sylvia plath](https://books.allwomenstalk.com/reasons-to-read-sylvia-plath/)
 - [how to be happy being alone and single](https://books.allwomenstalk.com/books-about-being-single-and-happy/)
+- [alternative history books](https://books.allwomenstalk.com/amazing-books-on-alternate-history/)
 - [neil gaiman books](https://books.allwomenstalk.com/read-these-books-by-neil-gaiman-to-widen-your-imagination/)
 - [films made into books](https://books.allwomenstalk.com/famous-books-that-have-proven-impossible-to-film/)
-- [literary infographics](https://books.allwomenstalk.com/best-infographics-for-all-you-writers-out-there/)
 - [dr seuss bedtime stories](https://books.allwomenstalk.com/unforgettable-kids-books-for-bedtime-reading/)
-- [7 Romantic Novels to Read This Summer ...](https://allwomenstalk.com/7-romantic-novels-to-read-this-summer/)
-- [7 Best Books for Pool Side Reading ...](https://allwomenstalk.com/best-books-for-pool-side-reading/)
+- [best influential books](https://books.allwomenstalk.com/influential-business-books-you-should-read-to-be-successful/)
+- [literary infographics](https://books.allwomenstalk.com/best-infographics-for-all-you-writers-out-there/)
+- [the unabridged journals of sylvia plath](https://books.allwomenstalk.com/reasons-to-read-sylvia-plath/)
+- [7 Romantic Novels to Read This Summer](https://allwomenstalk.com/7-romantic-novels-to-read-this-summer/)
+- [7 Best Books for Pool Side Reading](https://allwomenstalk.com/best-books-for-pool-side-reading/)
 
 ## Site Information
 

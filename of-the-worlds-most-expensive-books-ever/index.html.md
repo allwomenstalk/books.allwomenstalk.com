@@ -1,12 +1,12 @@
 ---
-title: "10 of the World's Most Expensive Books Ever ..."
-description: "Codex Leicester ($30,800,000); Magna Carta ($21,000,000); St Cuthbert Gospel ($14,300,000); Bay Psalm Book ($14,200,000)"
+title: "10 of the World's Most Expensive Books Ever"
+description: "We generally pick up books pretty cheaply but you need some serious dollars if you’re going to invest in the world’s most expensive books."
 url: "https://books.allwomenstalk.com/of-the-worlds-most-expensive-books-ever/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-09-16"
 ---
 
-# 10 of the World's Most Expensive Books Ever ...
+# 10 of the World's Most Expensive Books Ever
 
 We generally pick up books pretty cheaply but you need some serious dollars if you’re going to invest in the world’s most expensive books. Possibly the most we would ever shell out for would be for a signed first edition, but some really huge prices have been paid for the world’s most expensive books, some written by illustrious authors.
 
@@ -74,18 +74,18 @@ Are you amazed by the prices these books achieved?
 
 ## Related Posts
 
-- [three guilty pleasures](https://books.allwomenstalk.com/books-by-madeleine-wickham-that-are-a-guilty-pleasure-to-read/)
-- [style books](https://books.allwomenstalk.com/fabulous-books-on-style/)
-- [best books for beginning meditation](https://books.allwomenstalk.com/best-books-about-meditation-to-make-you-feel-more-zen-like/)
 - [best college libraries](https://teen.allwomenstalk.com/most-gorgeous-college-libraries/)
-- [books that talk about life](https://books.allwomenstalk.com/inspiring-books-about-loving-life/)
-- [library book sections](https://books.allwomenstalk.com/inspiring-book-sections-to-browse-in-your-local-library/)
-- [saddest fiction books](https://books.allwomenstalk.com/books-with-sad-endings-you-must-read/)
 - [male crime authors](https://books.allwomenstalk.com/great-british-crime-writers/)
-- [too many books not enough time](https://books.allwomenstalk.com/reasons-you-can-never-have-too-many-books/)
+- [best books for beginning meditation](https://books.allwomenstalk.com/best-books-about-meditation-to-make-you-feel-more-zen-like/)
+- [three guilty pleasures](https://books.allwomenstalk.com/books-by-madeleine-wickham-that-are-a-guilty-pleasure-to-read/)
+- [saddest fiction books](https://books.allwomenstalk.com/books-with-sad-endings-you-must-read/)
+- [library book sections](https://books.allwomenstalk.com/inspiring-book-sections-to-browse-in-your-local-library/)
 - [dangerism](https://books.allwomenstalk.com/terrific-ted-books-to-read-on-your-lunch-break/)
-- [10 Best Luxury Hotels in the World ...](https://travel.allwomenstalk.com/best-luxury-hotels-in-the-world/)
-- [7 Massive Books for Holiday Reading ...](https://lifestyle.allwomenstalk.com/massive-books-for-holiday-reading/)
+- [too many books not enough time](https://books.allwomenstalk.com/reasons-you-can-never-have-too-many-books/)
+- [books that talk about life](https://books.allwomenstalk.com/inspiring-books-about-loving-life/)
+- [style books](https://books.allwomenstalk.com/fabulous-books-on-style/)
+- [10 Best Luxury Hotels in the World](https://travel.allwomenstalk.com/best-luxury-hotels-in-the-world/)
+- [7 Massive Books for Holiday Reading](https://lifestyle.allwomenstalk.com/massive-books-for-holiday-reading/)
 
 ## Site Information
 

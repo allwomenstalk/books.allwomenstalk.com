@@ -1,12 +1,12 @@
 ---
-title: "9 of My Favorite Romantic Love Stories ..."
-description: "Jane Eyre; Nick & Norah's Infinite Playlist; The Time Traveler's Wife; Truly, Madly, Deeply; P.S. I Love You"
+title: "9 of My Favorite Romantic Love Stories"
+description: "I've been secretly collecting a list of the most romantic love stories in an effort to lift my spirits whenever I'm feeling down."
 url: "https://books.allwomenstalk.com/of-my-favorite-romantic-love-stories/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-03-05"
 ---
 
-# 9 of My Favorite Romantic Love Stories ...
+# 9 of My Favorite Romantic Love Stories
 
 I've been secretly collecting a list of the most romantic love stories in an effort to lift my spirits whenever I'm feeling down. From sweet tales about childhood sweethearts to stories that are designed to make the reader laugh and cry at the same time, the overall point is that a book should always leave you feeling contemplative and satisfied. These romantic love stories always manage to put a smile on my face because of the immense power behind the words contained within them.
 
@@ -68,18 +68,18 @@ Each of these books have helped expand my view on love and friendship, showing t
 
 ## Related Posts
 
-- [how to win the i love you more game](https://love.allwomenstalk.com/ways-he-shows-you-he-loves-you-without-saying-it/)
-- [kiss love gif](https://love.allwomenstalk.com/best-times-to-be-kissed-by-your-partner/)
-- [old fashion dates](https://love.allwomenstalk.com/old-fashioned-date-ideas-to-bring-back/)
 - [what to wear on a romantic weekend getaway](https://love.allwomenstalk.com/things-you-need-to-bring-along-for-a-romantic-weekend-away/)
-- [how do i show someone i love them](https://love.allwomenstalk.com/ways-to-show-someone-you-love-them-without-words/)
+- [how to win the i love you more game](https://love.allwomenstalk.com/ways-he-shows-you-he-loves-you-without-saying-it/)
 - [old time love letters](https://love.allwomenstalk.com/amazing-love-letters-from-the-past-century/)
-- [latin love saying](https://love.allwomenstalk.com/romantic-latin-phrases-everyone-should-learn/)
-- [love experience](https://love.allwomenstalk.com/types-of-love-you-may-experience-in-life/)
+- [kiss love gif](https://love.allwomenstalk.com/best-times-to-be-kissed-by-your-partner/)
+- [how do i show someone i love them](https://love.allwomenstalk.com/ways-to-show-someone-you-love-them-without-words/)
 - [can animal dream](https://love.allwomenstalk.com/different-things-that-a-kiss-could-mean/)
+- [love experience](https://love.allwomenstalk.com/types-of-love-you-may-experience-in-life/)
+- [latin love saying](https://love.allwomenstalk.com/romantic-latin-phrases-everyone-should-learn/)
 - [similar to love](https://love.allwomenstalk.com/romantic-words-to-use-instead-of-love/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [8 Most Romantic Love Scenes ...](https://movies.allwomenstalk.com/most-romantic-love-scenes/)
+- [old fashion dates](https://love.allwomenstalk.com/old-fashioned-date-ideas-to-bring-back/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [8 Most Romantic Love Scenes](https://movies.allwomenstalk.com/most-romantic-love-scenes/)
 
 ## Site Information
 

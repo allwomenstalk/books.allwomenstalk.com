@@ -1,12 +1,12 @@
 ---
-title: "7 Habits Only BookLovers Understand ..."
-description: "Booklovers Smell the Book before Reading It; Booklovers Buy Books Even if They Cannot Read Them All; Booklovers Visit Bookshops to Buy More…"
+title: "7 Habits Only BookLovers Understand"
+description: "I have several eccentricities – or so they say – habits only booklovers understand. Why?"
 url: "https://books.allwomenstalk.com/habits-only-booklovers-understand/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Habits Only BookLovers Understand ...
+# 7 Habits Only BookLovers Understand
 
 I have several eccentricities – or so they say – habits only booklovers understand. Why? Because I happen to be one. This is the era of electronic devices, where a Kindle is taking the place of real, printed books. But to booklovers like me, there's nothing more rewarding than the feeling of holding a book, a real book, in our hands. Two years ago, I co-founded a group named Basadours that aims to promote reading through storytelling. I exchanged notes with my fellow members about habits only booklovers understand. Read on and see if you are one of us!
 
@@ -42,18 +42,18 @@ With the plethora of books under my care, I am a step closer to the Ultimate Boo
 
 ## Related Posts
 
-- [9 Amazing Short Books Anyone Can Find the Time to ...](https://books.allwomenstalk.com/amazing-short-books-anyone-can-find-the-time-to-read/)
-- [7 of the Best Books of 2014 so Far ...](https://books.allwomenstalk.com/of-the-best-books-of-so-far/)
+- [7 Key Differences between Popular Books and Their Film Adaptations](https://movies.allwomenstalk.com/key-differences-between-popular-books-and-their-film-adaptations/)
+- [7 Quirky Literature Inspired Items Bibliophiles Must See](https://books.allwomenstalk.com/quirky-literature-inspired-items-bibliophiles-must-see/)
+- [7 Classic Just so Stories to Read to Your Children](https://parenting.allwomenstalk.com/classic-just-so-stories-to-read-to-your-children/)
+- [9 Amazing Short Books Anyone Can Find the Time to Read](https://books.allwomenstalk.com/amazing-short-books-anyone-can-find-the-time-to-read/)
 - [charles dickens books turned into movies](https://movies.allwomenstalk.com/awesome-adaptations-of-charles-dickens-novels/)
+- [7 Books to Put on Your 2014 Summer Reading List](https://books.allwomenstalk.com/books-you-must-have-on-your-summer-reading-list/)
+- [7 Books That Should Be Turned into Movies](https://books.allwomenstalk.com/books-that-should-be-turned-into-movies/)
+- [7 Top Book Releases for the Summer](https://books.allwomenstalk.com/top-book-releases-for-the-summer/)
 - [essential oils for writer's block](https://funny.allwomenstalk.com/story-prompts-to-use-when-you-have-writers-block/)
-- [7 Quirky Literature Inspired Items Bibliophiles Mu...](https://books.allwomenstalk.com/quirky-literature-inspired-items-bibliophiles-must-see/)
-- [7 Books to Put on Your 2014 Summer Reading List .....](https://books.allwomenstalk.com/books-you-must-have-on-your-summer-reading-list/)
-- [7 Key Differences between Popular Books and Their ...](https://movies.allwomenstalk.com/key-differences-between-popular-books-and-their-film-adaptations/)
-- [7 Top Book Releases for the Summer ...](https://books.allwomenstalk.com/top-book-releases-for-the-summer/)
-- [7 Classic Just so Stories to Read to Your Children...](https://parenting.allwomenstalk.com/classic-just-so-stories-to-read-to-your-children/)
-- [7 Books That Should Be Turned into Movies ...](https://books.allwomenstalk.com/books-that-should-be-turned-into-movies/)
-- [7 John Irving Books You Should Read ...](https://allwomenstalk.com/7-john-irving-books-you-should-read/)
-- [7 in-the-Know Books Every Woman Should Read ...](https://allwomenstalk.com/7-in-the-know-books-every-woman-should-read/)
+- [7 of the Best Books of 2014 so Far](https://books.allwomenstalk.com/of-the-best-books-of-so-far/)
+- [7 John Irving Books You Should Read](https://allwomenstalk.com/7-john-irving-books-you-should-read/)
+- [7 in-the-Know Books Every Woman Should Read](https://allwomenstalk.com/7-in-the-know-books-every-woman-should-read/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Books Set in the Jazz Age ..."
-description: "This Side of Paradise; The Sun Also Rises; Bright Young Things; The Diviners; The Other Typist"
+title: "7 Books Set in the Jazz Age"
+description: "There is something about the 1920s that makes books set in the Jazz Age incredibly appealing."
 url: "https://books.allwomenstalk.com/books-set-in-the-jazz-age/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2014-06-06"
 ---
 
-# 7 Books Set in the Jazz Age ...
+# 7 Books Set in the Jazz Age
 
 There is something about the 1920s that makes books set in the Jazz Age incredibly appealing. Whether it's due to the usually larger than life personalities of the lead characters or the intricate descriptions of their clothing, these novels almost always end up on bestseller lists. With classics such as The Great Gatsby paving the way for phenomenal stories to come, it's no wonder that anything involving the roaring twenties becomes incredibly popular with the masses. That being said, these timeless books set in the Jazz Age will definitely appease bibliophiles as well as vintage lovers.
 
@@ -56,18 +56,18 @@ I love reading novels dedicated to the roaring twenties because of the amount of
 
 ## Related Posts
 
-- [eco friendly books](https://books.allwomenstalk.com/great-books-about-eco-friendly-living/)
-- [jane austen movie adaptations](https://movies.allwomenstalk.com/best-adaptations-of-jane-austen-novels/)
-- [paris le smoky shadow conquest](https://parenting.allwomenstalk.com/great-chapter-books-to-read-with-your-children-over-the-summer/)
-- [how to get free kindle](https://books.allwomenstalk.com/easy-ways-to-find-free-kindle-books-on-amazon/)
-- [what's the longest book ever](https://books.allwomenstalk.com/longest-novels-you-will-ever-stumble-upon/)
-- [a classic tale](https://books.allwomenstalk.com/famous-classic-tales-and-the-lessons-they-teach-us/)
 - [life is so good book](https://teen.allwomenstalk.com/best-books-about-teen-life/)
 - [historical books everyone should read](https://books.allwomenstalk.com/reasons-to-read-historical-fiction/)
 - [find new books](https://books.allwomenstalk.com/must-use-sites-for-finding-new-books/)
+- [how to get free kindle](https://books.allwomenstalk.com/easy-ways-to-find-free-kindle-books-on-amazon/)
+- [paris le smoky shadow conquest](https://parenting.allwomenstalk.com/great-chapter-books-to-read-with-your-children-over-the-summer/)
 - [most famous romance novelists](https://books.allwomenstalk.com/of-the-greatest-romance-writers/)
-- [7 Book Series I Love ...](https://allwomenstalk.com/7-book-series-i-love/)
-- [7 Book Series I Love ...](https://allwomenstalk.com/7-book-series-i-love-2/)
+- [jane austen movie adaptations](https://movies.allwomenstalk.com/best-adaptations-of-jane-austen-novels/)
+- [a classic tale](https://books.allwomenstalk.com/famous-classic-tales-and-the-lessons-they-teach-us/)
+- [eco friendly books](https://books.allwomenstalk.com/great-books-about-eco-friendly-living/)
+- [what's the longest book ever](https://books.allwomenstalk.com/longest-novels-you-will-ever-stumble-upon/)
+- [7 Book Series I Love](https://allwomenstalk.com/7-book-series-i-love/)
+- [7 Book Series I Love](https://allwomenstalk.com/7-book-series-i-love-2/)
 
 ## Site Information
 

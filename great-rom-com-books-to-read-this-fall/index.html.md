@@ -1,12 +1,12 @@
 ---
-title: "7 Great Rom-Com Books to Read This Fall ..."
-description: "Pride and Prejudice; Bridget Jones's Diary; I’ve Got Your Number; Edenbrooke; Emma"
+title: "7 Great Rom-Com Books to Read This Fall"
+description: "There are plenty of rom-com books out there, and a surprising amount of them are actually pretty great!"
 url: "https://books.allwomenstalk.com/great-rom-com-books-to-read-this-fall/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-11-17"
 ---
 
-# 7 Great Rom\-Com Books to Read This Fall ...
+# 7 Great Rom\-Com Books to Read This Fall
 
 There are plenty of rom-com books out there, and a surprising amount of them are actually pretty great! If you love rom-com movies, there is a pretty high probability that you will also love rom-com books. Authors like Jane Austen and Sophie Kinsella are synonymous with romantic comedies- they can make us laugh, cry, and want to crawl under a rock from embarrassment. All of these are staples of a great rom-com book, so get your wine, some popcorn, and even a box of tissues. This is bound to be the girliest book club ever.
 
@@ -58,16 +58,16 @@ Yes, I may be a bit addicted to reading, and specifically, addicted to reading r
 
 - [books everyone should read before they die](https://books.allwomenstalk.com/books-to-read-before-you-die/)
 - [dreamcatcher ssdd](https://books.allwomenstalk.com/newer-stephen-king-books-you-should-be-reading-right-now/)
-- [scariest book to read](https://books.allwomenstalk.com/haunting-horror-novels-for-kindle/)
-- [charles dickens most popular books](https://books.allwomenstalk.com/sensational-books-by-charles-dickens/)
-- [books like mitford series](https://books.allwomenstalk.com/fictional-novels-by-nancy-mitford-that-are-extremely-entertaining/)
-- [best novel by edith wharton](https://books.allwomenstalk.com/edith-wharton-novels-to-delve-into/)
 - [cookbooks by celebrities](https://books.allwomenstalk.com/celebrity-cookbooks-that-you-need-in-your-collection/)
 - [list of louisa may alcott books](https://books.allwomenstalk.com/books-by-louisa-may-alcott-that-are-fun-to-read/)
-- [christian historical fiction male authors](https://books.allwomenstalk.com/of-my-favorite-christian-fiction-authors/)
+- [charles dickens most popular books](https://books.allwomenstalk.com/sensational-books-by-charles-dickens/)
+- [books like mitford series](https://books.allwomenstalk.com/fictional-novels-by-nancy-mitford-that-are-extremely-entertaining/)
 - [top travel books for kids](https://books.allwomenstalk.com/books-to-get-your-kids-interested-in-travel/)
-- [7 Romantic Novels to Read This Summer ...](https://allwomenstalk.com/7-romantic-novels-to-read-this-summer/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [best novel by edith wharton](https://books.allwomenstalk.com/edith-wharton-novels-to-delve-into/)
+- [christian historical fiction male authors](https://books.allwomenstalk.com/of-my-favorite-christian-fiction-authors/)
+- [scariest book to read](https://books.allwomenstalk.com/haunting-horror-novels-for-kindle/)
+- [7 Romantic Novels to Read This Summer](https://allwomenstalk.com/7-romantic-novels-to-read-this-summer/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

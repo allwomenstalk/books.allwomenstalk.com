@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Graphic Novels That'll Make Your Jaw Drop ..."
-description: "The Walking Dead; The Sandman; Scott Pilgram; Y: the Last Man; Blankets"
+title: "7 Awesome Graphic Novels That'll Make Your Jaw Drop"
+description: "If you love reading and don’t mind looking at amazingly illustrated pictures, check out some of these awesome graphic novels."
 url: "https://books.allwomenstalk.com/awesome-graphic-novels-thatll-make-your-jaw-drop/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-08-28"
 ---
 
-# 7 Awesome Graphic Novels That'll Make Your Jaw Drop ...
+# 7 Awesome Graphic Novels That'll Make Your Jaw Drop
 
 If you love reading and don’t mind looking at amazingly illustrated pictures, check out some of these awesome graphic novels. Some are written by well-known authors while others have led to popular TV shows. Even the lesser known of these awesome graphic novels are worthy of reading. They’ll keep you entertained and flipping through pages.
 
@@ -56,18 +56,18 @@ When you need something to read, keep these great graphic novels in mind. Have y
 
 ## Related Posts
 
-- [new england author](https://books.allwomenstalk.com/amazing-authors-whose-books-feature-new-england/)
-- [classic boy books](https://books.allwomenstalk.com/classic-books-to-read-with-your-son/)
+- [worst movies based on books](https://books.allwomenstalk.com/great-books-that-made-bad-movies/)
 - [great book characters](https://books.allwomenstalk.com/famous-book-characters-that-inspire-me-every-day/)
-- [books to read with your daughter](https://books.allwomenstalk.com/classic-books-to-read-with-your-daughter/)
-- [books about parties](https://books.allwomenstalk.com/books-for-theme-parties-your-guests-will-adore/)
 - [stephen kingg](https://books.allwomenstalk.com/authors-id-love-to-have-a-conversation-with/)
+- [books about parties](https://books.allwomenstalk.com/books-for-theme-parties-your-guests-will-adore/)
 - [famous authors who were rejected](https://books.allwomenstalk.com/famous-authors-who-were-rejected-and-finally-made-it-big/)
+- [new england author](https://books.allwomenstalk.com/amazing-authors-whose-books-feature-new-england/)
 - [imagination stories](https://books.allwomenstalk.com/short-stories-that-will-get-your-imagination-going/)
 - [best book to boost confidence](https://books.allwomenstalk.com/amazing-books-that-boost-self-confidence/)
-- [worst movies based on books](https://books.allwomenstalk.com/great-books-that-made-bad-movies/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [7 Underrated Authors You'll Love ...](https://allwomenstalk.com/7-underrated-authors-youll-love/)
+- [books to read with your daughter](https://books.allwomenstalk.com/classic-books-to-read-with-your-daughter/)
+- [classic boy books](https://books.allwomenstalk.com/classic-books-to-read-with-your-son/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [7 Underrated Authors You'll Love](https://allwomenstalk.com/7-underrated-authors-youll-love/)
 
 ## Site Information
 

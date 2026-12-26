@@ -1,12 +1,12 @@
 ---
-title: "7 Books You Should Read before the Oscars ..."
-description: "Brooklyn, by Colm Toibin; Room, by Emma Donoghue; The Big Short, by Michael Lewis; The Revenant, by Michael Punke; Carol, by Patricia Highsmith"
+title: "7 Books You Should Read before the Oscars"
+description: "You might've seen the films nominated for the Oscars, but have you read the books that inspired them?"
 url: "https://books.allwomenstalk.com/books-you-should-read-before-the-oscars/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Books You Should Read before the Oscars ...
+# 7 Books You Should Read before the Oscars
 
 You might've seen the films nominated for the Oscars, but have you read the books that inspired them? According to _Real Simple,_ here are a few books you should read before the Oscars:
 
@@ -49,18 +49,18 @@ Have your read any of these books or seen their movies?
 
 ## Related Posts
 
-- [riche le stylo smoky shadow primped previous](https://books.allwomenstalk.com/see-how-many-of-these-reading-challenges-you-can-complete/)
 - [great long books](https://books.allwomenstalk.com/long-novels-thatll-keep-you-immersed-in-the-story/)
-- [7 Unbelievable YA Books That Came out This Februar...](https://books.allwomenstalk.com/unbelievable-ya-books-that-came-out-this-february/)
-- [books set in the south](https://books.allwomenstalk.com/books-that-will-immerse-you-in-the-south/)
-- [The Best New Books to Read in April of 2016 ...](https://books.allwomenstalk.com/the-best-new-books-to-read-in-april-of/)
+- [10 Books You Must Read 🤓 if You've Lost a Loved One](https://books.allwomenstalk.com/books-to-read-if-youve-lost-a-loved-one/)
 - [paris color riche le stylo shadow garnet](https://books.allwomenstalk.com/this-infographic-will-tell-you-what-to-read-next/)
-- [The Best Books of Poetry to Pick up ...](https://books.allwomenstalk.com/the-best-books-of-poetry-to-pick-up/)
-- [10 Books You Must Read 🤓 if You've Lost a Loved O...](https://books.allwomenstalk.com/books-to-read-if-youve-lost-a-loved-one/)
 - [paris riche le stylo violet amour](https://lifestyle.allwomenstalk.com/beautiful-pieces-of-3d-artwork-made-from-books/)
-- [Look out for These Book to Movie Adaptations in 20...](https://bilbr.com/look-out-for-these-book-to-movie-adaptations-in/)
-- [7 Books That Should Be Movies ...](https://movies.allwomenstalk.com/books-that-should-be-movies/)
-- [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [The Best Books of Poetry to Pick up](https://books.allwomenstalk.com/the-best-books-of-poetry-to-pick-up/)
+- [7 Unbelievable YA Books That Came out This February](https://books.allwomenstalk.com/unbelievable-ya-books-that-came-out-this-february/)
+- [Look out for These Book to Movie Adaptations in 2016](https://bilbr.com/look-out-for-these-book-to-movie-adaptations-in/)
+- [riche le stylo smoky shadow primped previous](https://books.allwomenstalk.com/see-how-many-of-these-reading-challenges-you-can-complete/)
+- [books set in the south](https://books.allwomenstalk.com/books-that-will-immerse-you-in-the-south/)
+- [The Best New Books to Read in April of 2016](https://books.allwomenstalk.com/the-best-new-books-to-read-in-april-of/)
+- [7 Books That Should Be Movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
+- [7 War Movies That You Can't Miss](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "These 7 Books Will Remind You of Your Younger Years ..."
-description: "The Princess Diaries Series; The Sisterhood of the Traveling Pants Series; To All the Boys I’ve Loved before; Eleanor and Park; 99 Days"
+title: "These 7 Books Will Remind You of Your Younger Years"
+description: "When I was a kid, I loved reading. I devoured nearly any book that I could, especially books that I identified with."
 url: "https://books.allwomenstalk.com/these-books-will-remind-you-of-your-younger-years/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2015-06-16"
 ---
 
-# These 7 Books Will Remind You of Your Younger Years ...
+# These 7 Books Will Remind You of Your Younger Years
 
 When I was a kid, I loved reading. I devoured nearly any book that I could, especially books that I identified with. Sometimes, I still love them so much that I’ll go back and read them as an adult. Whether you’re a lover of YA fiction like me or you simply want to go back for some nostalgia, these books are sure to remind you of your younger years!
 
@@ -56,18 +56,18 @@ What are your favorite childhood books? Which of these have you read? Let me kno
 
 ## Related Posts
 
-- [awaken the giant within amazon](https://books.allwomenstalk.com/here-are-books-to-get-from-amazon-if-you-really-want-to-succeed/)
-- [i love you forever book words](https://books.allwomenstalk.com/these-quotes-from-kids-books-will-make-you-feel-all-the-feels/)
+- [scandals of hollywood stars](https://books.allwomenstalk.com/hollywood-scandals-books-that-dish-the-dirt/)
 - [book lover pillow](https://books.allwomenstalk.com/dazzling-decorations-for-book-lovers-to-buy/)
+- [awaken the giant within amazon](https://books.allwomenstalk.com/here-are-books-to-get-from-amazon-if-you-really-want-to-succeed/)
+- [what should i read next website](https://books.allwomenstalk.com/websites-only-real-bookworms-can-appreciate/)
+- [popular books for girls](https://books.allwomenstalk.com/the-best-books-of-every-girl-must-read/)
+- [i love you forever book words](https://books.allwomenstalk.com/these-quotes-from-kids-books-will-make-you-feel-all-the-feels/)
 - [forbidden romance novels](https://books.allwomenstalk.com/the-most-romantic-books-about-forbidden-love/)
 - [stephen king multiverse map](https://books.allwomenstalk.com/book-infographics-to-titillate-bibliophiles-of-all-tastes/)
-- [victorian era romance novels](https://books.allwomenstalk.com/most-romantic-lines-from-victorian-literature/)
-- [popular books for girls](https://books.allwomenstalk.com/the-best-books-of-every-girl-must-read/)
-- [what should i read next website](https://books.allwomenstalk.com/websites-only-real-bookworms-can-appreciate/)
-- [scandals of hollywood stars](https://books.allwomenstalk.com/hollywood-scandals-books-that-dish-the-dirt/)
 - [best books for twenty somethings](https://books.allwomenstalk.com/the-best-beach-reads-for-girls-in-their-twenties/)
-- [7 Children’s Books Every Adult Should Read …](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [victorian era romance novels](https://books.allwomenstalk.com/most-romantic-lines-from-victorian-literature/)
+- [7 Children’s Books Every Adult Should Read](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

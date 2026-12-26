@@ -1,12 +1,12 @@
 ---
-title: "7 Edith Wharton Novels to Delve into ..."
-description: "The Touchstone; The House of Mirth; Ethan Frome; Summer; The Age of Innocence"
+title: "7 Edith Wharton Novels to Delve into"
+description: "I have read many Edith Wharton novels and enjoyed them for their shrewd social commentary."
 url: "https://books.allwomenstalk.com/edith-wharton-novels-to-delve-into/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 7 Edith Wharton Novels to Delve into ...
+# 7 Edith Wharton Novels to Delve into
 
 I have read many Edith Wharton novels and enjoyed them for their shrewd social commentary. Edith Wharton grew up in the upper class at the turn of the twentieth century, which resulted in much of her work focusing on criticisms of the elite. Wharton was an extremely talented American author who became the first woman to win the Pulitzer Prize for fiction! Given such talent, I highly recommend you choose one of these Edith Wharton novels to read. Although they are not lighthearted novels, her books are so cleverly written that you will be tempted to read them in one sitting.
 
@@ -70,18 +70,18 @@ When I started reading Edith Wharton’s novels I became a fan of her work. I ca
 
 ## Related Posts
 
-- [best hermann hesse books](https://books.allwomenstalk.com/amazing-books-all-teenagers-should-read/)
-- [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
-- [literature in the 1960s](https://books.allwomenstalk.com/books-to-read-to-boost-your-knowledge-of-the-1960s/)
-- [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
-- [scariest book to read](https://books.allwomenstalk.com/haunting-horror-novels-for-kindle/)
-- [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
-- [plays by jon fosse](https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/)
-- [alice in wonderland inspired tattoos](https://books.allwomenstalk.com/best-literary-tattoos/)
-- [after watched or after watching](https://books.allwomenstalk.com/reasons-why-its-okay-to-read-books-after-watching-the-movie/)
 - [christian historical fiction male authors](https://books.allwomenstalk.com/of-my-favorite-christian-fiction-authors/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
-- [7 John Irving Books You Should Read ...](https://allwomenstalk.com/7-john-irving-books-you-should-read/)
+- [scariest book to read](https://books.allwomenstalk.com/haunting-horror-novels-for-kindle/)
+- [best hermann hesse books](https://books.allwomenstalk.com/amazing-books-all-teenagers-should-read/)
+- [literature in the 1960s](https://books.allwomenstalk.com/books-to-read-to-boost-your-knowledge-of-the-1960s/)
+- [alice in wonderland inspired tattoos](https://books.allwomenstalk.com/best-literary-tattoos/)
+- [plays by jon fosse](https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/)
+- [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
+- [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
+- [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
+- [after watched or after watching](https://books.allwomenstalk.com/reasons-why-its-okay-to-read-books-after-watching-the-movie/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 John Irving Books You Should Read](https://allwomenstalk.com/7-john-irving-books-you-should-read/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Books You Need on Your Coffee Table Right Now ..."
-description: "Kate Spade All in Good Taste; Other People’s Love Letters by Bill Shapiro; Your Personal Horoscope 2016 by Joseph Polansky"
+title: "7 Books You Need on Your Coffee Table Right Now"
+description: "Is there anything better than a coffee table book? I just love them."
 url: "https://books.allwomenstalk.com/books-you-need-on-your-coffee-table-right-now/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-01-11"
 ---
 
-# 7 Books You Need on Your Coffee Table Right Now ...
+# 7 Books You Need on Your Coffee Table Right Now
 
 Is there anything better than a coffee table book? I just love them. They create such a great focal point for your room and your coffee table, and they’ll really get the conversation started if they’re good coffee table books. I love leaving books on my coffee table because usually they’re easy enough for people to flip through but they also get people talking. If you’re looking for the perfect books to decorate your coffee table, this is definitely the list to check out!
 
@@ -63,18 +63,18 @@ What’s your favorite coffee table book? Do you keep any of these on your coffe
 
 ## Related Posts
 
-- [novels set during christmas](https://books.allwomenstalk.com/read-these-novels-set-around-christmas-time/)
-- [cozy reads for winter](https://books.allwomenstalk.com/books-to-cozy-up-with-on-a-cold-winter-night/)
-- [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
-- [books that will shatter you](https://books.allwomenstalk.com/books-that-will-shatter-your-heart-in-to-smithereens/)
 - [best short story anthologies](https://books.allwomenstalk.com/short-story-anthologies-you-need-on-your-bookshelf/)
+- [books that will shatter you](https://books.allwomenstalk.com/books-that-will-shatter-your-heart-in-to-smithereens/)
 - [highlighted lines from books](https://books.allwomenstalk.com/the-most-highlighted-lines-in-e-books/)
-- [adult coloring books at michaels](https://lifestyle.allwomenstalk.com/adult-coloring-books-you-can-enjoy-at-any-age/)
+- [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
 - [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
 - [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
+- [cozy reads for winter](https://books.allwomenstalk.com/books-to-cozy-up-with-on-a-cold-winter-night/)
+- [novels set during christmas](https://books.allwomenstalk.com/read-these-novels-set-around-christmas-time/)
 - [bestseller books 2015](https://books.allwomenstalk.com/the-bestselling-books-from-every-woman-needs-to-read/)
-- [7 Colourful Notebooks ...](https://lifestyle.allwomenstalk.com/colourful-notebooks/)
-- [8 Cute & Fun Coffee Cups ...](https://lifestyle.allwomenstalk.com/cute-fun-coffee-cups/)
+- [adult coloring books at michaels](https://lifestyle.allwomenstalk.com/adult-coloring-books-you-can-enjoy-at-any-age/)
+- [7 Colourful Notebooks](https://lifestyle.allwomenstalk.com/colourful-notebooks/)
+- [8 Cute & Fun Coffee Cups](https://lifestyle.allwomenstalk.com/cute-fun-coffee-cups/)
 
 ## Site Information
 

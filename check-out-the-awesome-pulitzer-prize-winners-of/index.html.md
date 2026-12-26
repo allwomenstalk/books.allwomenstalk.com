@@ -1,12 +1,12 @@
 ---
-title: "Check out the Awesome Pulitzer Prize Winners of 2017 ..."
-description: "Fiction: Colson Whitebread for the Underground Railroad; Drama: Lynn Nottage for Sweat"
+title: "Check out the Awesome Pulitzer Prize Winners of 2017"
+description: "Considered the ultimate prize in journalism, the Pulitzer Prize is also much lauded by writers of all genres and types."
 url: "https://books.allwomenstalk.com/check-out-the-awesome-pulitzer-prize-winners-of/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Check out the Awesome Pulitzer Prize Winners of 2017 ...
+# Check out the Awesome Pulitzer Prize Winners of 2017
 
 Considered the ultimate prize in journalism, the Pulitzer Prize is also much lauded by writers of all genres and types. The Arts and Letters category is always a source of some of the most amazing contemporary literature and eager readers avidly await the announcement of the winners every year. Well dear readers, here they are: the Pulitzer Prize Winners of 2017.
 
@@ -64,18 +64,18 @@ Fascinating list isn’t it? Have you read any of these?
 
 ## Related Posts
 
-- ['year of the Dog' - Hollywood Premiere!](https://allwomenstalk.com/year-of-the-dog-hollywood-premiere/)
-- [8th Annual Maxim Hot 100 Party](https://allwomenstalk.com/8th-annual-maxim-hot-100-party/)
-- [Jeff Foxworthy Hosts Tonight's CMT Awards ...](https://allwomenstalk.com/jeff-foxworthy-hosts-tonights-cmt-awards/)
-- [Geri Halliwell's Gold Clutch Style at the Greatest...](https://allwomenstalk.com/geri-halliwells-gold-clutch-style-at-the-greatest-britons-awards-red-carpet/)
-- [Rumors about the MTV Movie Awards ...](https://allwomenstalk.com/rumors-about-the-mtv-movie-awards/)
-- [Sasha Goes for Black Accessories @ the Blog Awards](https://allwomenstalk.com/sasha-goes-for-black-accessories-the-blog-awards/)
 - [worlds highest paid models](https://celebs.allwomenstalk.com/who-are-the-worlds-highest-paid-models-in/)
-- [MTV Movie Awards - at Least the Opening Was Funny](https://allwomenstalk.com/mtv-movie-awards-at-least-the-opening-was-funny/)
-- [42nd Annual Juno Awards ...](https://allwomenstalk.com/42nd-annual-juno-awards/)
 - [Oscars - Jennifer and Leo](https://allwomenstalk.com/oscars-jennifer-and-leo/)
-- [27 Photos of 21st Annual GLAAD Media Awards ...](https://celebs.allwomenstalk.com/21st-annual-glaad-media-awards/)
-- [7 Inspiring Celebrities of 2011 ...](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
+- [42nd Annual Juno Awards](https://allwomenstalk.com/42nd-annual-juno-awards/)
+- [Sasha Goes for Black Accessories @ the Blog Awards](https://allwomenstalk.com/sasha-goes-for-black-accessories-the-blog-awards/)
+- ['year of the Dog' - Hollywood Premiere!](https://allwomenstalk.com/year-of-the-dog-hollywood-premiere/)
+- [Jeff Foxworthy Hosts Tonight's CMT Awards](https://allwomenstalk.com/jeff-foxworthy-hosts-tonights-cmt-awards/)
+- [Rumors about the MTV Movie Awards](https://allwomenstalk.com/rumors-about-the-mtv-movie-awards/)
+- [8th Annual Maxim Hot 100 Party](https://allwomenstalk.com/8th-annual-maxim-hot-100-party/)
+- [MTV Movie Awards - at Least the Opening Was Funny](https://allwomenstalk.com/mtv-movie-awards-at-least-the-opening-was-funny/)
+- [Geri Halliwell's Gold Clutch Style at the Greatest Britons 2007 Awards Red Carpet](https://allwomenstalk.com/geri-halliwells-gold-clutch-style-at-the-greatest-britons-awards-red-carpet/)
+- [27 Photos of 21st Annual GLAAD Media Awards](https://celebs.allwomenstalk.com/21st-annual-glaad-media-awards/)
+- [7 Inspiring Celebrities of 2011](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
 
 ## Site Information
 

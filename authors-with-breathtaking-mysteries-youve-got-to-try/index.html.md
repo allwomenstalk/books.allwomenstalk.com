@@ -1,12 +1,12 @@
 ---
-title: "7 Authors with Breathtaking Mysteries You've Got to Try ..."
-description: "Greg Iles; Linda Castillo; James Patterson; Tess Gerritsen; John Grisham"
+title: "7 Authors with Breathtaking Mysteries You've Got to Try"
+description: "Mystery novels are my absolute favorites and over the years, I’ve amassed a list of my favorite authors."
 url: "https://books.allwomenstalk.com/authors-with-breathtaking-mysteries-youve-got-to-try/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 7 Authors with Breathtaking Mysteries You've Got to Try ...
+# 7 Authors with Breathtaking Mysteries You've Got to Try
 
 Mystery novels are my absolute favorites and over the years, I’ve amassed a list of my favorite authors. It’s always fun to read someone new, but I love when one of my favorites comes out with a new book because I know I’m going to love it. I don’t usually buy books, but I do reserve the latest and greatest at the public library so I can enjoy great novels without having to spend a bunch of money. Check out my favorite authors of mystery novels and you’ll have a whole list of new books to devour. Let me know your favorites too so I can read new novels too.
 
@@ -56,18 +56,18 @@ Who’s your favorite mystery author? Give me some new books to read.
 
 ## Related Posts
 
-- [poems about ocd](https://books.allwomenstalk.com/poems-by-maggie-royer-that-you-have-to-read/)
 - [the storyteller's daughter](https://books.allwomenstalk.com/reasons-why-you-should-read-the-storytellers-daughter/)
-- [alligator spaghetti children's book](https://parenting.allwomenstalk.com/fun-sing-along-books-that-your-kids-will-love/)
+- [poems about ocd](https://books.allwomenstalk.com/poems-by-maggie-royer-that-you-have-to-read/)
 - [young king of the black isles](https://books.allwomenstalk.com/wonderous-stories-from-nights/)
 - [best sharpe book](https://books.allwomenstalk.com/tom-sharpe-novels-that-will-put-a-smile-on-your-face/)
-- [authors similar to ted dekker](https://books.allwomenstalk.com/christian-book-authors-to-inspire-you/)
+- [what inspires an author](https://books.allwomenstalk.com/of-my-favorite-authors-that-have-inspired-me/)
 - [watch kite runner](https://books.allwomenstalk.com/reasons-you-should-read-the-kite-runner-today/)
 - [yoga for women's health](https://books.allwomenstalk.com/brilliant-books-about-yoga-for-women/)
+- [authors similar to ted dekker](https://books.allwomenstalk.com/christian-book-authors-to-inspire-you/)
 - [guide for teens](https://teen.allwomenstalk.com/things-a-teenager-must-know-your-ultimate-teenage-survival-guide/)
-- [what inspires an author](https://books.allwomenstalk.com/of-my-favorite-authors-that-have-inspired-me/)
-- [7 Cool Paranormal Blogs ...](https://paranormal.allwomenstalk.com/7-cool-paranormal-blogs/)
-- [7 of My Favorite Paranormal Blogs ...](https://paranormal.allwomenstalk.com/7-of-my-favorite-paranormal-blogs/)
+- [alligator spaghetti children's book](https://parenting.allwomenstalk.com/fun-sing-along-books-that-your-kids-will-love/)
+- [7 Cool Paranormal Blogs](https://paranormal.allwomenstalk.com/7-cool-paranormal-blogs/)
+- [7 of My Favorite Paranormal Blogs](https://paranormal.allwomenstalk.com/7-of-my-favorite-paranormal-blogs/)
 
 ## Site Information
 

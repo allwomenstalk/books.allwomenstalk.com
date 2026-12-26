@@ -1,12 +1,12 @@
 ---
-title: "7 Books That Should Be Turned into Movies ..."
-description: "Looking for Alaska; The Catcher in the Rye; The Pigman; Delirium; Lilith's Brood"
+title: "7 Books That Should Be Turned into Movies"
+description: "I will admit that whenever I spend my free days scouring Barnes & Nobles and Amazon for the latest releases and then keeping an eye out for their film…"
 url: "https://books.allwomenstalk.com/books-that-should-be-turned-into-movies/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 7 Books That Should Be Turned into Movies ...
+# 7 Books That Should Be Turned into Movies
 
 I will admit that whenever I spend my free days scouring Barnes & Nobles and Amazon for the latest releases and then keeping an eye out for their film adaptations, I can't help thinking of other books that should be turned into movies. Think about it - How great would it be to watch your favorite novel come to life in ways you could never possibly imagine? As a lover of books (not to mention an overactive thinker), I sometimes conjure up a list of stars that I'd love to see play my favorite characters. Fellow bibliophiles, you are just going to have to take my word that after reading about a plethora of books that should be turned into movies, you will never be the same again.
 
@@ -56,18 +56,18 @@ My biggest concern is always whether the movie will be as good as the novel. I'd
 
 ## Related Posts
 
-- [7 Top Book Releases for the Summer ...](https://books.allwomenstalk.com/top-book-releases-for-the-summer/)
+- [7 Top Book Releases for the Summer](https://books.allwomenstalk.com/top-book-releases-for-the-summer/)
 - [essential oils for writer's block](https://funny.allwomenstalk.com/story-prompts-to-use-when-you-have-writers-block/)
-- [7 of the Best Books of 2014 so Far ...](https://books.allwomenstalk.com/of-the-best-books-of-so-far/)
+- [7 of the Best Books of 2014 so Far](https://books.allwomenstalk.com/of-the-best-books-of-so-far/)
 - [best health books to read](https://books.allwomenstalk.com/health-books-you-just-have-to-read/)
-- [7 Colorful Picture Books for Toddlers ...](https://books.allwomenstalk.com/colorful-picture-books-for-toddlers/)
-- [7 Books to Read if You Are Interested in a Plant B...](https://books.allwomenstalk.com/books-to-read-if-you-are-interested-in-a-plant-based-diet/)
-- [7 Female Authors to Add to Your Reading List ...](https://books.allwomenstalk.com/female-authors-to-add-to-your-reading-list/)
-- [8 Places to Score Free Books ...](https://books.allwomenstalk.com/places-to-score-free-books/)
-- [7 Amazing Memoirs I Need to Get My Hands on ...](https://books.allwomenstalk.com/amazing-memoirs-i-need-to-get-my-hands-on/)
+- [8 Places to Score Free Books](https://books.allwomenstalk.com/places-to-score-free-books/)
+- [7 Amazing Memoirs I Need to Get My Hands on](https://books.allwomenstalk.com/amazing-memoirs-i-need-to-get-my-hands-on/)
+- [7 Female Authors to Add to Your Reading List](https://books.allwomenstalk.com/female-authors-to-add-to-your-reading-list/)
+- [7 Books to Read if You Are Interested in a Plant Based Diet](https://books.allwomenstalk.com/books-to-read-if-you-are-interested-in-a-plant-based-diet/)
+- [7 Colorful Picture Books for Toddlers](https://books.allwomenstalk.com/colorful-picture-books-for-toddlers/)
 - [books that take you to another world](https://books.allwomenstalk.com/books-that-will-take-you-to-another-world/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
-- [7 Movies That Shouldn't Be Remade ...](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
+- [7 Movies That Shouldn't Be Remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
 
 ## Site Information
 

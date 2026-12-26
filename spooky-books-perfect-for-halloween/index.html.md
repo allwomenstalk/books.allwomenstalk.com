@@ -1,12 +1,12 @@
 ---
-title: "9 Spooky Books Perfect to Read if You Love Halloween ..."
-description: "Carrie by Stephen King; The Complete Stories and Poems by Edgar Allen Poe; The Amityville Horror by Jay Anson; The Man in the Forest by Michael Warriner"
+title: "9 Spooky Books Perfect to Read if You Love Halloween"
+description: "There are so many choices when it comes to spooky books perfect for Halloween."
 url: "https://books.allwomenstalk.com/spooky-books-perfect-for-halloween/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 9 Spooky Books Perfect to Read if You Love Halloween ...
+# 9 Spooky Books Perfect to Read if You Love Halloween
 
 There are so many choices when it comes to **spooky books perfect for Halloween.** What better way to get in the Halloween spirit than to read a chill-inducing book? The books on this list are guaranteed to send a shiver down your spine, and pump you up for the upcoming holiday! So, without further ado, here are my favorite **spooky books perfect for Halloween.**
 
@@ -78,18 +78,18 @@ I hope you enjoy this list I compiled! What is your favorite horror book?
 
 ## Related Posts
 
-- [poets like rupi kaur](https://books.allwomenstalk.com/current-poets-you-should-be-reading/)
 - [what to read after the hunger games](https://books.allwomenstalk.com/book-series-to-read-if-you-love-the-hunger-games/)
-- [best graphic novels to start with](https://books.allwomenstalk.com/best-graphic-novels-or-comic-books-for-newbies-to-the-genre/)
-- [erin hanson author](https://inspiration.allwomenstalk.com/bookshelf-in-her-heart-by-erin-hanson/)
-- [books becoming movies](https://movies.allwomenstalk.com/books-becoming-movies-in/)
-- [no less than the trees and the stars](https://books.allwomenstalk.com/desiderata-by-max-ehrmann/)
 - [literary classics for adults](https://books.allwomenstalk.com/classic-high-school-novels-you-should-read-again-as-an-adult/)
 - [leil lowndes goodreads](https://books.allwomenstalk.com/books-to-improve-your-relationships/)
+- [books becoming movies](https://movies.allwomenstalk.com/books-becoming-movies-in/)
 - [outlander like books](https://books.allwomenstalk.com/books-to-read-if-you-love-the-outlander-series/)
+- [no less than the trees and the stars](https://books.allwomenstalk.com/desiderata-by-max-ehrmann/)
 - [erin hanson quotes](https://inspiration.allwomenstalk.com/finding-hope-in-the-broken-by-erin-hanson/)
-- [7 Massive Books for Holiday Reading ...](https://lifestyle.allwomenstalk.com/massive-books-for-holiday-reading/)
-- [10 Best Books for a Winter Read ...](https://allwomenstalk.com/10-best-books-for-a-winter-read/)
+- [poets like rupi kaur](https://books.allwomenstalk.com/current-poets-you-should-be-reading/)
+- [best graphic novels to start with](https://books.allwomenstalk.com/best-graphic-novels-or-comic-books-for-newbies-to-the-genre/)
+- [erin hanson author](https://inspiration.allwomenstalk.com/bookshelf-in-her-heart-by-erin-hanson/)
+- [7 Massive Books for Holiday Reading](https://lifestyle.allwomenstalk.com/massive-books-for-holiday-reading/)
+- [10 Best Books for a Winter Read](https://allwomenstalk.com/10-best-books-for-a-winter-read/)
 
 ## Site Information
 

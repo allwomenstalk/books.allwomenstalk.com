@@ -1,12 +1,12 @@
 ---
-title: "7 Famous Authors Who Were Rejected and Finally Made It Big ..."
-description: "J.K. Rowling; Harper Lee; Shel Silverstein; Lucy Maud Montgomery; Herman Melville"
+title: "7 Famous Authors Who Were Rejected and Finally Made It Big"
+description: "As a writer, I was very intrigued to find that some authors who were rejected during the beginning stages of their career eventually ended up becoming…"
 url: "https://books.allwomenstalk.com/famous-authors-who-were-rejected-and-finally-made-it-big/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-09-10"
 ---
 
-# 7 Famous Authors Who Were Rejected and Finally Made It Big ...
+# 7 Famous Authors Who Were Rejected and Finally Made It Big
 
 As a writer, I was very intrigued to find that some authors who were rejected during the beginning stages of their career eventually ended up becoming critically-acclaimed writers. I never realized that some of the greatest writers of all time also had to face critique. This certainly helped put things into perspective. This list of top authors who were rejected at least once during their careers as writers may shock you!
 
@@ -70,18 +70,18 @@ The biggest inspiration that you can take from this list is the fact that none o
 
 ## Related Posts
 
-- [huge eye roll gif](https://books.allwomenstalk.com/eye-roll-worthy-details-present-in-most-romance-novels/)
-- [books to read with your daughter](https://books.allwomenstalk.com/classic-books-to-read-with-your-daughter/)
-- [free text book websites](https://books.allwomenstalk.com/awesome-websites-for-free-ebooks-download-away/)
-- [best book to boost confidence](https://books.allwomenstalk.com/amazing-books-that-boost-self-confidence/)
-- [must read thrillers](https://books.allwomenstalk.com/must-read-crime-thrillers-for-chilly-autumn-days/)
-- [imagination stories](https://books.allwomenstalk.com/short-stories-that-will-get-your-imagination-going/)
-- [jude deveraux time travel books](https://books.allwomenstalk.com/time-travel-romances-to-pick-up-whenever-youre-in-the-mood-for-some-magic/)
-- [classic boy books](https://books.allwomenstalk.com/classic-books-to-read-with-your-son/)
 - [new england author](https://books.allwomenstalk.com/amazing-authors-whose-books-feature-new-england/)
+- [imagination stories](https://books.allwomenstalk.com/short-stories-that-will-get-your-imagination-going/)
+- [best book to boost confidence](https://books.allwomenstalk.com/amazing-books-that-boost-self-confidence/)
+- [books to read with your daughter](https://books.allwomenstalk.com/classic-books-to-read-with-your-daughter/)
+- [classic boy books](https://books.allwomenstalk.com/classic-books-to-read-with-your-son/)
 - [benefits of reading science fiction](https://books.allwomenstalk.com/important-reasons-to-read-science-fiction-novels/)
-- [8 Inspirational Personalities Who Have Overcome th...](https://celebs.allwomenstalk.com/8-inspirational-personalities-who-have-overcome-the-odds/)
-- [8 Child Stars Who Achieved Adult Success ...](https://allwomenstalk.com/8-child-stars-who-achieved-adult-success/)
+- [huge eye roll gif](https://books.allwomenstalk.com/eye-roll-worthy-details-present-in-most-romance-novels/)
+- [jude deveraux time travel books](https://books.allwomenstalk.com/time-travel-romances-to-pick-up-whenever-youre-in-the-mood-for-some-magic/)
+- [must read thrillers](https://books.allwomenstalk.com/must-read-crime-thrillers-for-chilly-autumn-days/)
+- [free text book websites](https://books.allwomenstalk.com/awesome-websites-for-free-ebooks-download-away/)
+- [8 Inspirational Personalities Who Have Overcome the Odds](https://celebs.allwomenstalk.com/8-inspirational-personalities-who-have-overcome-the-odds/)
+- [8 Child Stars Who Achieved Adult Success](https://allwomenstalk.com/8-child-stars-who-achieved-adult-success/)
 
 ## Site Information
 

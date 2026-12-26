@@ -1,12 +1,12 @@
 ---
-title: "Why All People Should Read as Much as Possible ..."
-description: "IT'S the ONLY WAY to SEE the WORLD through the EYES of OTHERS; IT WILL TAKE YOU PLACES; IT HELPS YOU UNDERSTAND PEOPLE BETTER"
+title: "Why All People Should Read as Much as Possible"
+description: "There are so many great benefits of reading . Throughout school, reading doesn't seem so fun because we're told we have to do it."
 url: "https://books.allwomenstalk.com/benefits-of-reading/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Why All People Should Read as Much as Possible ...
+# Why All People Should Read as Much as Possible
 
 There are so many great **benefits of reading**.
 Throughout school, reading doesn't seem so fun because we're told we have to do it. But as you grow up, you realize you can pick your genre, authors, and story line. Reading as an adult makes you the pilot of your own adventures and how cool is that?! So next time you're hesitant to read because you "hated it in school", try to find a book you think you'd truly enjoy and read it so you too can feel the awesome perks of being a reader! In no time at all, you're going to see the awesome benefits of reading.
@@ -65,16 +65,16 @@ How often do you read? What do you enjoy reading the most?
 
 - [pitfalls of self publishing](https://books.allwomenstalk.com/common-pitfalls-of-self-publishing/)
 - [spooky books](https://books.allwomenstalk.com/spooky-books-perfect-for-halloween/)
-- [erin hanson quotes](https://inspiration.allwomenstalk.com/finding-hope-in-the-broken-by-erin-hanson/)
-- [books becoming movies](https://movies.allwomenstalk.com/books-becoming-movies-in/)
 - [what to read after the hunger games](https://books.allwomenstalk.com/book-series-to-read-if-you-love-the-hunger-games/)
-- [poets like rupi kaur](https://books.allwomenstalk.com/current-poets-you-should-be-reading/)
-- [no less than the trees and the stars](https://books.allwomenstalk.com/desiderata-by-max-ehrmann/)
-- [outlander like books](https://books.allwomenstalk.com/books-to-read-if-you-love-the-outlander-series/)
 - [literary classics for adults](https://books.allwomenstalk.com/classic-high-school-novels-you-should-read-again-as-an-adult/)
 - [leil lowndes goodreads](https://books.allwomenstalk.com/books-to-improve-your-relationships/)
-- [5 Reasons People Read Their Horoscope ...](https://twilight.allwomenstalk.com/5-reasons-people-read-their-horoscope/)
-- [Get Caught Reading ...](https://allwomenstalk.com/get-caught-reading/)
+- [books becoming movies](https://movies.allwomenstalk.com/books-becoming-movies-in/)
+- [outlander like books](https://books.allwomenstalk.com/books-to-read-if-you-love-the-outlander-series/)
+- [no less than the trees and the stars](https://books.allwomenstalk.com/desiderata-by-max-ehrmann/)
+- [erin hanson quotes](https://inspiration.allwomenstalk.com/finding-hope-in-the-broken-by-erin-hanson/)
+- [poets like rupi kaur](https://books.allwomenstalk.com/current-poets-you-should-be-reading/)
+- [5 Reasons People Read Their Horoscope](https://twilight.allwomenstalk.com/5-reasons-people-read-their-horoscope/)
+- [Get Caught Reading](https://allwomenstalk.com/get-caught-reading/)
 
 ## Site Information
 

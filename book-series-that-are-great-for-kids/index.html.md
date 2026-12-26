@@ -1,12 +1,12 @@
 ---
-title: "7 Book Series That Are Great for Kids ..."
-description: "The Tail of Emily Windsnap Series by Liz Kessler; Diary of a Wimpy Kid Series by Jeff Kinney; The Magic Tree House Series by Mary Pope Osborne"
+title: "7 Book Series That Are Great for Kids"
+description: "Book series for kids were some of my favorite books to read when I was younger."
 url: "https://books.allwomenstalk.com/book-series-that-are-great-for-kids/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Book Series That Are Great for Kids ...
+# 7 Book Series That Are Great for Kids
 
 Book series for kids were some of my favorite books to read when I was younger. Being able to finish an amazing book and knowing there was a sequel was one of the best feelings ever! I’ve read and heard about so many great book series for kids that I just have to share them with you! Maybe you’ll remember some of these memorable book series for kids!
 
@@ -42,18 +42,18 @@ Book series for kids are some of the most exciting and most interesting books ev
 
 ## Related Posts
 
-- [the lost series books](https://books.allwomenstalk.com/book-series-to-get-lost-in-this-summer/)
-- [burned by love movie](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
-- [20 something book](https://books.allwomenstalk.com/absolutely-amazing-books-to-read-in-your-20s/)
-- [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
-- [best victorian novel](https://books.allwomenstalk.com/victorian-novels-worth-reading/)
 - [fiction writing site](https://books.allwomenstalk.com/websites-to-use-when-writing-fiction/)
+- [the lost series books](https://books.allwomenstalk.com/book-series-to-get-lost-in-this-summer/)
 - [good books for young woman](https://books.allwomenstalk.com/career-books-every-young-woman-should-read/)
-- [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
 - [twitter account reader](https://books.allwomenstalk.com/literary-feeds-to-follow-on-twitter/)
 - [good mystery series](https://books.allwomenstalk.com/awesome-mystery-book-series-with-recurring-characters/)
-- [7 Books for Your Child's Collection ...](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
-- [7 Great CDs for Children ...](https://allwomenstalk.com/7-great-cds-for-children/)
+- [burned by love movie](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
+- [20 something book](https://books.allwomenstalk.com/absolutely-amazing-books-to-read-in-your-20s/)
+- [best victorian novel](https://books.allwomenstalk.com/victorian-novels-worth-reading/)
+- [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
+- [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
+- [7 Books for Your Child's Collection](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
+- [7 Great CDs for Children](https://allwomenstalk.com/7-great-cds-for-children/)
 
 ## Site Information
 

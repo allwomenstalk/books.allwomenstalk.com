@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Books about the Tudors ..."
-description: "Legacy (Susan Kay); Wolf Hall; Anne, the Rose of Hever (Maureen Peters); Tudors: a History of England from Henry VIII to Elizabeth I (Peter Ackroyd)"
+title: "7 Amazing Books about the Tudors"
+description: "Did you watch the series 'The Tudors'? The Tudor dynasty are a very popular subject for both fiction and non-fiction writers."
 url: "https://books.allwomenstalk.com/amazing-books-about-the-tudors/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-07"
 ---
 
-# 7 Amazing Books about the Tudors ...
+# 7 Amazing Books about the Tudors
 
 Did you watch the series 'The Tudors'? The Tudor dynasty are a very popular subject for both fiction and non-fiction writers. There are lots of novels set in the Tudor court and era, but if you want to find out more about the real people you can also read some of the many non-fiction books. Here are some amazing books about the Tudors for you to read …
 
@@ -70,18 +70,18 @@ So why not read some of these exciting books about the Tudors and learn more abo
 
 ## Related Posts
 
-- [the scariest sentence i've ever read](https://books.allwomenstalk.com/novels-that-are-scarier-than-any-horror-movie/)
 - [novel dpz](https://books.allwomenstalk.com/reasons-why-youre-never-too-old-for-young-adult-fiction/)
-- [tragic love stories in literature](https://books.allwomenstalk.com/of-literatures-most-tragic-couples/)
-- [websites for used books](https://books.allwomenstalk.com/websites-to-buy-super-cheap-books-youll-love/)
-- [art projects with old books](https://diy.allwomenstalk.com/hello-bookworm-fantastic-diy-projects-with-old-books/)
 - [nightstand books](https://books.allwomenstalk.com/books-you-need-on-your-nightstand-in/)
-- [books for teenage guys who don't like to read](https://books.allwomenstalk.com/books-for-teens-who-dont-like-ya-novels/)
 - [baby reading corner ideas](https://books.allwomenstalk.com/love-books-heres-a-reading-nook-or-27-for-you/)
+- [the scariest sentence i've ever read](https://books.allwomenstalk.com/novels-that-are-scarier-than-any-horror-movie/)
 - [quotes about book clubs](https://books.allwomenstalk.com/things-to-love-about-book-clubs/)
 - [classic books teens](https://books.allwomenstalk.com/classic-books-every-teen-should-read/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [7 Great Gregory Maguire Novels ...](https://allwomenstalk.com/7-great-gregory-maguire-novels/)
+- [books for teenage guys who don't like to read](https://books.allwomenstalk.com/books-for-teens-who-dont-like-ya-novels/)
+- [websites for used books](https://books.allwomenstalk.com/websites-to-buy-super-cheap-books-youll-love/)
+- [art projects with old books](https://diy.allwomenstalk.com/hello-bookworm-fantastic-diy-projects-with-old-books/)
+- [tragic love stories in literature](https://books.allwomenstalk.com/of-literatures-most-tragic-couples/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [7 Great Gregory Maguire Novels](https://allwomenstalk.com/7-great-gregory-maguire-novels/)
 
 ## Site Information
 

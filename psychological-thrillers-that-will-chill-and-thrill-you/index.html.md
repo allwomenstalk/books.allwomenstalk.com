@@ -1,12 +1,12 @@
 ---
-title: "Spine-Chilling Psychological Thrillers That Will Give You Goose Bumps ..."
-description: "Before I Go to Sleep by S.J. Watson; Shutter Island by Dennis Lehane; Into the Darkest Corner by Elizabeth Haynes; The Good Girl by Mary Kubica"
+title: "Spine-Chilling Psychological Thrillers That Will Give You Goose Bumps"
+description: "Psychological thrillers are just what you need sometimes because sometimes, reading a scary book is all the drama you need in your life."
 url: "https://books.allwomenstalk.com/psychological-thrillers-that-will-chill-and-thrill-you/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# Spine\-Chilling Psychological Thrillers That Will Give You Goose Bumps ...
+# Spine\-Chilling Psychological Thrillers That Will Give You Goose Bumps
 
 **Psychological thrillers** are just what you need sometimes because sometimes, reading a scary book is all the drama you need in your life. Luckily, there are loads of authors who won’t let you down. Whether you buy books or borrow them from the library, there is a whole world out there and it can be right at your fingertips. Even someone who doesn’t care for reading will love the books on this list. They’ll give you just the right amount of fright while also sucking you into the story and never letting go. Read these **psychological thrillers** to get your heartrate going.
 
@@ -70,18 +70,18 @@ Do you love psychological thrillers? They are my favorites! Which of these books
 
 ## Related Posts
 
-- [books like almost famous](https://books.allwomenstalk.com/lesser-known-books-by-famous-authors/)
 - [greatest romantic novels](https://books.allwomenstalk.com/are-these-the-best-romantic-novels/)
+- [a bildungsroman novel](https://books.allwomenstalk.com/bildungsroman-novels-all-ages-can-enjoy/)
+- [billionaire ex wife pdf](https://books.allwomenstalk.com/the-best-books-on-the-psychology-of-love/)
+- [best classic french authors](https://books.allwomenstalk.com/classic-french-novels-that-are-worth-the-read/)
+- [must read intellectual books](https://books.allwomenstalk.com/books-meant-for-intellectual-women/)
 - [classic books every woman should read](https://books.allwomenstalk.com/classic-books-every-girl-must-read-at-least-once/)
 - [best books to change life](https://books.allwomenstalk.com/psychology-books-thatll-change-your-life-completely/)
-- [must read novellas](https://books.allwomenstalk.com/novellas-you-can-read-in-one-sitting/)
-- [a bildungsroman novel](https://books.allwomenstalk.com/bildungsroman-novels-all-ages-can-enjoy/)
-- [must read intellectual books](https://books.allwomenstalk.com/books-meant-for-intellectual-women/)
-- [billionaire ex wife pdf](https://books.allwomenstalk.com/the-best-books-on-the-psychology-of-love/)
+- [books like almost famous](https://books.allwomenstalk.com/lesser-known-books-by-famous-authors/)
 - [ikea book lover](https://books.allwomenstalk.com/fun-funky-and-insanely-clever-ways-to-display-books/)
-- [best classic french authors](https://books.allwomenstalk.com/classic-french-novels-that-are-worth-the-read/)
-- [7 Horror Flicks That Give Me Permanent Goose Bumps...](https://movies.allwomenstalk.com/7-horror-flicks-that-give-me-permanent-goose-bumps/)
-- [7 Creepiest Windows in Film That Will Scare the Da...](https://movies.allwomenstalk.com/creepiest-windows-in-film-that-will-scare-the-daylights-out-of-you/)
+- [must read novellas](https://books.allwomenstalk.com/novellas-you-can-read-in-one-sitting/)
+- [7 Horror Flicks That Give Me Permanent Goose Bumps](https://movies.allwomenstalk.com/7-horror-flicks-that-give-me-permanent-goose-bumps/)
+- [7 Creepiest Windows in Film That Will Scare the Daylights out of You](https://movies.allwomenstalk.com/creepiest-windows-in-film-that-will-scare-the-daylights-out-of-you/)
 
 ## Site Information
 

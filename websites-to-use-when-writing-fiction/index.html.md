@@ -1,12 +1,12 @@
 ---
-title: "7 Websites to Use when Writing Fiction ..."
-description: "WebMD.com; Thesaurus.com; Chir.ag/projects/tip-of-my-tongue/; Grammar.quickanddirtytips.com/; Answers.yahoo.com"
+title: "7 Websites to Use when Writing Fiction"
+description: "Every writer needs a little inspiration sometimes... and a little nudge in the right direction."
 url: "https://books.allwomenstalk.com/websites-to-use-when-writing-fiction/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-06-26"
 ---
 
-# 7 Websites to Use when Writing Fiction ...
+# 7 Websites to Use when Writing Fiction
 
 Every writer needs a little inspiration sometimes... and a little nudge in the right direction. Guest writer Holly shares her favorite websites to use when writing fiction. We hope you find these useful!
 
@@ -44,18 +44,18 @@ Writing can be a difficult process. The next time you create a story, try out so
 
 ## Related Posts
 
-- [burned by love movie](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
-- [twitter account reader](https://books.allwomenstalk.com/literary-feeds-to-follow-on-twitter/)
-- [good books for young woman](https://books.allwomenstalk.com/career-books-every-young-woman-should-read/)
-- [best victorian novel](https://books.allwomenstalk.com/victorian-novels-worth-reading/)
-- [good mystery series](https://books.allwomenstalk.com/awesome-mystery-book-series-with-recurring-characters/)
 - [the lost series books](https://books.allwomenstalk.com/book-series-to-get-lost-in-this-summer/)
-- [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
+- [good books for young woman](https://books.allwomenstalk.com/career-books-every-young-woman-should-read/)
+- [twitter account reader](https://books.allwomenstalk.com/literary-feeds-to-follow-on-twitter/)
+- [good mystery series](https://books.allwomenstalk.com/awesome-mystery-book-series-with-recurring-characters/)
+- [burned by love movie](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
 - [20 something book](https://books.allwomenstalk.com/absolutely-amazing-books-to-read-in-your-20s/)
-- [books on compulsive eating](https://books.allwomenstalk.com/amazing-books-for-disordered-eating/)
+- [best victorian novel](https://books.allwomenstalk.com/victorian-novels-worth-reading/)
 - [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
-- [7 Cool Paranormal Blogs ...](https://paranormal.allwomenstalk.com/7-cool-paranormal-blogs/)
-- [5 Great Ideas for Bookworms ...](https://allwomenstalk.com/5-great-ideas-for-bookworms/)
+- [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
+- [books on compulsive eating](https://books.allwomenstalk.com/amazing-books-for-disordered-eating/)
+- [7 Cool Paranormal Blogs](https://paranormal.allwomenstalk.com/7-cool-paranormal-blogs/)
+- [5 Great Ideas for Bookworms](https://allwomenstalk.com/5-great-ideas-for-bookworms/)
 
 ## Site Information
 

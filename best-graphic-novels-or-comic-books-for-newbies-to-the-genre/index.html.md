@@ -1,12 +1,12 @@
 ---
-title: "Best Graphic Novels or Comic Books for Newbies to the Genre ..."
-description: "Watchmen by Alan Moore; Sandman by Neil Gaiman; Through the Woods – Emily Carroll; Paper Girls – Brian K. Vaughan; Hyperbole and a Half – Allie Brosh"
+title: "Best Graphic Novels or Comic Books for Newbies to the Genre"
+description: "Want to read graphic novels or comic books but no idea of where to start?"
 url: "https://books.allwomenstalk.com/best-graphic-novels-or-comic-books-for-newbies-to-the-genre/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# Best Graphic Novels or Comic Books for Newbies to the Genre ...
+# Best Graphic Novels or Comic Books for Newbies to the Genre
 
 Want to read **graphic novels** or **comic books** but no idea of where to start?
 
@@ -62,16 +62,16 @@ I do hope you give the world of graphic novels and comic books a try. They will 
 
 - [erin hanson author](https://inspiration.allwomenstalk.com/bookshelf-in-her-heart-by-erin-hanson/)
 - [subscription book services](https://books.allwomenstalk.com/benefits-of-a-book-subscription-service/)
-- [book reading hacks](https://books.allwomenstalk.com/reading-hacks-all-bookworms-should-know/)
 - [best books about toxic relationships](https://books.allwomenstalk.com/the-most-toxic-relationships-in-literature/)
 - [charles bukowski movies](https://inspiration.allwomenstalk.com/the-laughing-heart-by-charles-bukowski/)
-- [popular romance novel authors](https://books.allwomenstalk.com/romance-authors-you-should-read/)
 - [erin hanson poems book](https://inspiration.allwomenstalk.com/her-books-and-stories-by-erin-hanson/)
+- [book reading hacks](https://books.allwomenstalk.com/reading-hacks-all-bookworms-should-know/)
 - [donna tarte](https://books.allwomenstalk.com/must-read-books-in/)
-- [the best place to read](https://books.allwomenstalk.com/the-best-places-to-read/)
 - [books hard to put down](https://books.allwomenstalk.com/books-youll-find-hard-to-put-down/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [15 Best Fiction Books ...](https://allwomenstalk.com/15-best-fiction-books/)
+- [popular romance novel authors](https://books.allwomenstalk.com/romance-authors-you-should-read/)
+- [the best place to read](https://books.allwomenstalk.com/the-best-places-to-read/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [15 Best Fiction Books](https://allwomenstalk.com/15-best-fiction-books/)
 
 ## Site Information
 

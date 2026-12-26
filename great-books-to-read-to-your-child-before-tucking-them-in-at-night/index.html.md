@@ -1,12 +1,12 @@
 ---
-title: "7 Great Books to Read to Your Child before Tucking Them in at Night ..."
-description: "Grandfather Twilight; Big Red Barn; The Runaway Bunny; A Chair for My Mother; Owl Moon"
+title: "7 Great Books to Read to Your Child before Tucking Them in at Night"
+description: "If you have a little one who loves hearing stories, you are probably always looking for books to read to your child."
 url: "https://books.allwomenstalk.com/great-books-to-read-to-your-child-before-tucking-them-in-at-night/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-01-02"
 ---
 
-# 7 Great Books to Read to Your Child before Tucking Them in at Night ...
+# 7 Great Books to Read to Your Child before Tucking Them in at Night
 
 If you have a little one who loves hearing stories, you are probably always looking for books to read to your child. Recently, I found a box of my old books my mom used to read to me, and it brought back so many fond memories of being read to before bedtime. I think every little kid loves story time, especially at night. New children’s books are always coming out, but the books I found are classics, and are still quite popular. I am sure all of these books to read to your child will become favorites.
 
@@ -56,18 +56,18 @@ Since every child enjoys being read to at night, having some of these great chil
 
 ## Related Posts
 
-- [best place for audiobooks free](https://books.allwomenstalk.com/websites-for-free-audio-books/)
-- [tressie dolls](https://books.allwomenstalk.com/of-my-favorite-enid-blyton-stories-and-series/)
-- [anthony trollope novel](https://books.allwomenstalk.com/novels-written-by-anthony-trollope-that-will-take-you-back-in-time/)
-- [literary festivals](https://books.allwomenstalk.com/literary-festivals-for-book-lovers-everywhere/)
-- [kate spade great gatsby](https://fashion.allwomenstalk.com/accessories-inspired-by-books/)
 - [books of vampires](https://books.allwomenstalk.com/awesome-books-to-read-if-you-love-vampires/)
+- [kate spade great gatsby](https://fashion.allwomenstalk.com/accessories-inspired-by-books/)
+- [best place for audiobooks free](https://books.allwomenstalk.com/websites-for-free-audio-books/)
+- [literary festivals](https://books.allwomenstalk.com/literary-festivals-for-book-lovers-everywhere/)
+- [anthony trollope novel](https://books.allwomenstalk.com/novels-written-by-anthony-trollope-that-will-take-you-back-in-time/)
 - [tuesdays with maurie](https://books.allwomenstalk.com/phenomenal-and-uplifting-authors-to-boost-your-mood/)
+- [tressie dolls](https://books.allwomenstalk.com/of-my-favorite-enid-blyton-stories-and-series/)
+- [day a novel](https://books.allwomenstalk.com/novels-with-stories-that-take-place-in-one-day/)
 - [bookstore aisle](https://books.allwomenstalk.com/aisles-of-the-bookstore-to-peruse/)
 - [interesting teen books](https://books.allwomenstalk.com/interesting-young-adult-novels-to-read/)
-- [day a novel](https://books.allwomenstalk.com/novels-with-stories-that-take-place-in-one-day/)
-- [7 Books for Your Child's Collection ...](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
-- [8 Ways to Encourage Your Children to Read ...](https://allwomenstalk.com/8-ways-to-encourage-your-children-to-read/)
+- [7 Books for Your Child's Collection](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
+- [8 Ways to Encourage Your Children to Read](https://allwomenstalk.com/8-ways-to-encourage-your-children-to-read/)
 
 ## Site Information
 

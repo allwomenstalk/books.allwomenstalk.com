@@ -1,12 +1,12 @@
 ---
-title: "7 of My Favorite Christian Fiction Authors ..."
-description: "Karen Witemeyer; Sarah Sundin; Mary Connealy; Tamera Alexander; Marta Perry"
+title: "7 of My Favorite Christian Fiction Authors"
+description: "I love Christian fiction and would love to share some of my favorite Christian fiction authors with you."
 url: "https://books.allwomenstalk.com/of-my-favorite-christian-fiction-authors/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 7 of My Favorite Christian Fiction Authors ...
+# 7 of My Favorite Christian Fiction Authors
 
 I love Christian fiction and would love to share some of my favorite Christian fiction authors with you. Reading is my favorite hobby by far, and I have read so many books that the count has to be way up in the thousands by now. After all of that reading, I would love to share some of my very favorite Christian fiction authors with you for you to enjoy.
 
@@ -56,18 +56,18 @@ Now it’s your turn. I am always on the lookout for a new favorite Christian fi
 
 ## Related Posts
 
+- [scariest book to read](https://books.allwomenstalk.com/haunting-horror-novels-for-kindle/)
+- [best hermann hesse books](https://books.allwomenstalk.com/amazing-books-all-teenagers-should-read/)
 - [literature in the 1960s](https://books.allwomenstalk.com/books-to-read-to-boost-your-knowledge-of-the-1960s/)
 - [alice in wonderland inspired tattoos](https://books.allwomenstalk.com/best-literary-tattoos/)
-- [books for 13 yr old girls](https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/)
-- [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
 - [plays by jon fosse](https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/)
 - [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
 - [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
+- [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
 - [after watched or after watching](https://books.allwomenstalk.com/reasons-why-its-okay-to-read-books-after-watching-the-movie/)
-- [scariest book to read](https://books.allwomenstalk.com/haunting-horror-novels-for-kindle/)
-- [best hermann hesse books](https://books.allwomenstalk.com/amazing-books-all-teenagers-should-read/)
-- [7 of My Favorite Celebrities ...](https://celebs.allwomenstalk.com/7-of-my-favorite-celebrities/)
-- [7 Book Series I Love ...](https://allwomenstalk.com/7-book-series-i-love/)
+- [books for 13 yr old girls](https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/)
+- [7 of My Favorite Celebrities](https://celebs.allwomenstalk.com/7-of-my-favorite-celebrities/)
+- [7 Book Series I Love](https://allwomenstalk.com/7-book-series-i-love/)
 
 ## Site Information
 

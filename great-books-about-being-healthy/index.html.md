@@ -1,12 +1,12 @@
 ---
-title: "7 Great Books about Being Healthy ..."
-description: "The Omnivore’s Dilemma; 4-Hour Body; Skinny Bitch; Foodist: Using Real Food and Real Science to Lose Weight without Dieting"
+title: "7 Great Books about Being Healthy"
+description: "There are plenty of books about being healthy that are filled with big words and scary statistics and 90% of us will never read them."
 url: "https://books.allwomenstalk.com/great-books-about-being-healthy/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# 7 Great Books about Being Healthy ...
+# 7 Great Books about Being Healthy
 
 There are plenty of books about being healthy that are filled with big words and scary statistics and 90% of us will never read them. Fiction can be so much more enticing when that is the non-fiction alternative. These books about being healthy are a bit different; they are fun, informative, and give real world solutions to the issues many of us face when it comes to eating better. Some of these books even encourage you to skim past the bits that do not concern you, and others will take about an afternoon to read. But, each one has the capability of changing the way you look at food and reinventing your health style.
 
@@ -56,18 +56,18 @@ A great saying states that the only things which will change us are the books we
 
 ## Related Posts
 
-- [books like mitford series](https://books.allwomenstalk.com/fictional-novels-by-nancy-mitford-that-are-extremely-entertaining/)
-- [list of louisa may alcott books](https://books.allwomenstalk.com/books-by-louisa-may-alcott-that-are-fun-to-read/)
-- [charles dickens most popular books](https://books.allwomenstalk.com/sensational-books-by-charles-dickens/)
-- [top travel books for kids](https://books.allwomenstalk.com/books-to-get-your-kids-interested-in-travel/)
 - [writing quill tattoo](https://lifestyle.allwomenstalk.com/clever-tattoos-for-people-who-love-literature/)
-- [best novel by edith wharton](https://books.allwomenstalk.com/edith-wharton-novels-to-delve-into/)
 - [romcom books to read](https://books.allwomenstalk.com/great-rom-com-books-to-read-this-fall/)
 - [books everyone should read before they die](https://books.allwomenstalk.com/books-to-read-before-you-die/)
 - [dreamcatcher ssdd](https://books.allwomenstalk.com/newer-stephen-king-books-you-should-be-reading-right-now/)
 - [cookbooks by celebrities](https://books.allwomenstalk.com/celebrity-cookbooks-that-you-need-in-your-collection/)
-- [7 Ways to Keep Your Heart Healthy ...](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
-- [7 Shortcuts to Better Health ...](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
+- [list of louisa may alcott books](https://books.allwomenstalk.com/books-by-louisa-may-alcott-that-are-fun-to-read/)
+- [charles dickens most popular books](https://books.allwomenstalk.com/sensational-books-by-charles-dickens/)
+- [books like mitford series](https://books.allwomenstalk.com/fictional-novels-by-nancy-mitford-that-are-extremely-entertaining/)
+- [top travel books for kids](https://books.allwomenstalk.com/books-to-get-your-kids-interested-in-travel/)
+- [best novel by edith wharton](https://books.allwomenstalk.com/edith-wharton-novels-to-delve-into/)
+- [7 Ways to Keep Your Heart Healthy](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
+- [7 Shortcuts to Better Health](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
 
 ## Site Information
 

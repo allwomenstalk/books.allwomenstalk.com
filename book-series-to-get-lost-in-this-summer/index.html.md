@@ -1,12 +1,12 @@
 ---
-title: "7 Book Series to Get Lost in This Summer ..."
-description: "The Dexter Series; A Song of Ice and Fire; The Hunger Games; Harry Potter; The Color Purple Series"
+title: "7 Book Series to Get Lost in This Summer"
+description: "I love book series, because the stories go on for so much longer."
 url: "https://books.allwomenstalk.com/book-series-to-get-lost-in-this-summer/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Book Series to Get Lost in This Summer ...
+# 7 Book Series to Get Lost in This Summer
 
 I love book series, because the stories go on for so much longer. If there's one thing I really hate, it's coming to the end of a book I'm very much enjoying. I hate leaving that literary world. With a series, however, I know that all I have to do is pick up the next book. Summers are a great time to start on a new series, because you have so much more time to read! That being said, here's my take on the book series you should just get lost in this summer. Now, I know I haven't included Twilight or Shades of Grey; they're not my style, but if you love them, feel free to recommend them to other readers!
 
@@ -42,18 +42,18 @@ I can't wait to get started on my summer reading list! From new novels to old fa
 
 ## Related Posts
 
-- [hottest game characters male](https://books.allwomenstalk.com/hottest-male-book-characters-i-wish-were-real/)
-- [burned by love movie](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
-- [good mystery series](https://books.allwomenstalk.com/awesome-mystery-book-series-with-recurring-characters/)
-- [books on compulsive eating](https://books.allwomenstalk.com/amazing-books-for-disordered-eating/)
-- [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
-- [twitter account reader](https://books.allwomenstalk.com/literary-feeds-to-follow-on-twitter/)
-- [20 something book](https://books.allwomenstalk.com/absolutely-amazing-books-to-read-in-your-20s/)
-- [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
 - [good books for young woman](https://books.allwomenstalk.com/career-books-every-young-woman-should-read/)
+- [twitter account reader](https://books.allwomenstalk.com/literary-feeds-to-follow-on-twitter/)
+- [good mystery series](https://books.allwomenstalk.com/awesome-mystery-book-series-with-recurring-characters/)
+- [burned by love movie](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
+- [20 something book](https://books.allwomenstalk.com/absolutely-amazing-books-to-read-in-your-20s/)
 - [best victorian novel](https://books.allwomenstalk.com/victorian-novels-worth-reading/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [13 Great New Movies to Watch This Summer ...](https://7fun.net/13-great-new-movies-to-watch/)
+- [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
+- [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
+- [books on compulsive eating](https://books.allwomenstalk.com/amazing-books-for-disordered-eating/)
+- [hottest game characters male](https://books.allwomenstalk.com/hottest-male-book-characters-i-wish-were-real/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [13 Great New Movies to Watch This Summer](https://7fun.net/13-great-new-movies-to-watch/)
 
 ## Site Information
 

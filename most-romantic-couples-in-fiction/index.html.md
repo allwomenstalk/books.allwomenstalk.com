@@ -1,12 +1,12 @@
 ---
-title: "7 Most Romantic Couples in Fiction ..."
-description: "Elizabeth Bennet and Mr. Darcy; Anne Shirley and Gilbert Blythe; Eliza Dolittle and Freddy; Della and Jim; Romeo and Juliet"
+title: "7 Most Romantic Couples in Fiction"
+description: "For a book lover, the best love stories are between the pages of a well-loved classic and a list of the most romantic couples in fiction is near…"
 url: "https://books.allwomenstalk.com/most-romantic-couples-in-fiction/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2021-02-08"
 ---
 
-# 7 Most Romantic Couples in Fiction ...
+# 7 Most Romantic Couples in Fiction
 
 For a book lover, the best love stories are between the pages of a well-loved classic and a list of the most romantic couples in fiction is near impossible to make. I’ve spent days trying to narrow my list down and even then there is always one more awesome fictional couple that I just have to include! But I’ve finally gotten my list of the 7 most romantic couples in fiction (in no particular order) and I hope you enjoy reading about them as much as I do! (The list might include spoilers if you haven’t read the books yet).
 
@@ -43,17 +43,17 @@ There are so many love stories out there – some with happy endings, a lot that
 ## Related Posts
 
 - [crush gif](https://funny.allwomenstalk.com/gifs-that-perfectly-describe-what-a-crush-feels-like/)
-- [valentine blues](https://love.allwomenstalk.com/ways-to-deal-with-the-valentines-day-blues/)
-- [happy valentines day best friend](https://lifestyle.allwomenstalk.com/ways-to-celebrate-valentines-day-with-your-best-friends/)
 - [valentine best gift](https://love.allwomenstalk.com/valentines-gifts-and-gestures-that-dont-cost-a-penny/)
-- [boyfriend working on valentine's day](https://love.allwomenstalk.com/ways-to-cope-with-valentines-day-when-you-cant-be-with-your-partner/)
 - [how old is valentine's day](https://inspiration.allwomenstalk.com/ways-to-explain-valentines-day-to-your-children/)
 - [is valentine's day celebrated around the world](https://travel.allwomenstalk.com/ways-valentines-day-is-celebrated-around-the-world/)
 - [food date ideas](https://love.allwomenstalk.com/food-related-date-ideas-for-hungry-couples/)
+- [boyfriend working on valentine's day](https://love.allwomenstalk.com/ways-to-cope-with-valentines-day-when-you-cant-be-with-your-partner/)
+- [happy valentines day best friend](https://lifestyle.allwomenstalk.com/ways-to-celebrate-valentines-day-with-your-best-friends/)
+- [valentine blues](https://love.allwomenstalk.com/ways-to-deal-with-the-valentines-day-blues/)
 - [feeling like million bucks](https://inspiration.allwomenstalk.com/ways-to-feel-like-a-million-dollars-this-valentines-day/)
-- [statistically, a woman who purchases flowers on va...](https://love.allwomenstalk.com/valentines-day-statistics-that-might-surprise-you/)
-- [7 Best Movie Kisses ...](https://movies.allwomenstalk.com/best-movie-kisses/)
-- [8 Most Romantic Love Scenes ...](https://movies.allwomenstalk.com/most-romantic-love-scenes/)
+- [statistically, a woman who purchases flowers on valentine's day is most likely buying them for...?](https://love.allwomenstalk.com/valentines-day-statistics-that-might-surprise-you/)
+- [7 Best Movie Kisses](https://movies.allwomenstalk.com/best-movie-kisses/)
+- [8 Most Romantic Love Scenes](https://movies.allwomenstalk.com/most-romantic-love-scenes/)
 
 ## Site Information
 

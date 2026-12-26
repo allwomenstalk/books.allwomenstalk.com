@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Books All Teenagers Should Read ..."
-description: "Nineteen Eighty-Four by George Orwell; Go Ask Alice by Anonymous; The Great Gatsby by F. Scott Fitzgerald; The Good Earth by Pearl S. Buck"
+title: "7 Amazing Books All Teenagers Should Read"
+description: "Whether considered classic, popular, or somehow fundamental, there are some books all teenagers should read."
 url: "https://books.allwomenstalk.com/amazing-books-all-teenagers-should-read/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-12-30"
 ---
 
-# 7 Amazing Books All Teenagers Should Read ...
+# 7 Amazing Books All Teenagers Should Read
 
 Whether considered classic, popular, or somehow fundamental, there are some books all teenagers should read. To paraphrase Stephen King's short story, “Low Men in Yellow Coats,” some of them you read for the story, some for the writing, and some for both. Even if you don't necessarily love reading, I bet at least one of these books will move you, inspire you, or somehow change your life. If you're thinking about being a writer, they're practically a must. Here are my picks for the most amazing books all teenagers should read.
 
@@ -56,18 +56,18 @@ These books had a huge impact on me, and I know they've touched many other reade
 
 ## Related Posts
 
-- [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
-- [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
 - [literature in the 1960s](https://books.allwomenstalk.com/books-to-read-to-boost-your-knowledge-of-the-1960s/)
-- [books for 13 yr old girls](https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/)
-- [memoirs about schizophrenia](https://books.allwomenstalk.com/memoirs-about-mental-illness-that-youve-got-to-read/)
-- [after watched or after watching](https://books.allwomenstalk.com/reasons-why-its-okay-to-read-books-after-watching-the-movie/)
 - [alice in wonderland inspired tattoos](https://books.allwomenstalk.com/best-literary-tattoos/)
 - [plays by jon fosse](https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/)
-- [best books on southeast asia history](https://books.allwomenstalk.com/fantastic-books-about-southeast-asia/)
+- [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
 - [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
-- [7 Children’s Books Every Adult Should Read …](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
+- [after watched or after watching](https://books.allwomenstalk.com/reasons-why-its-okay-to-read-books-after-watching-the-movie/)
+- [books for 13 yr old girls](https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/)
+- [memoirs about schizophrenia](https://books.allwomenstalk.com/memoirs-about-mental-illness-that-youve-got-to-read/)
+- [best books on southeast asia history](https://books.allwomenstalk.com/fantastic-books-about-southeast-asia/)
+- [7 Children’s Books Every Adult Should Read](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

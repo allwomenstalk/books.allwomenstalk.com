@@ -1,12 +1,12 @@
 ---
-title: "7 Must-read Crime Thrillers for Chilly Autumn Days ..."
-description: "Talking to the Dead by Harry Bingham; The Nightmare by Lars Kepler; The Devil’s Garden by Richard Montanari; Blue Monday by Nicci French"
+title: "7 Must-read Crime Thrillers for Chilly Autumn Days"
+description: "I’m a huge fan of books, crime thrillers in particular, and there’s nothing better than snuggling down with a hot cup of tea and a good book when it’s…"
 url: "https://books.allwomenstalk.com/must-read-crime-thrillers-for-chilly-autumn-days/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-10-23"
 ---
 
-# 7 Must\-read Crime Thrillers for Chilly Autumn Days ...
+# 7 Must\-read Crime Thrillers for Chilly Autumn Days
 
 I’m a huge fan of books, crime thrillers in particular, and there’s nothing better than snuggling down with a hot cup of tea and a good book when it’s cold and grey outside. I’m always on the hunt for new authors and exciting stories, so browsing through the shelves of my local bookstore recently, I came up with this list of 7 must-read crime thrillers that will ensure you have your nose stuck in a book well through autumn and into winter!
 
@@ -56,18 +56,18 @@ There’s nothing like a good crime thriller to fire up your imagination, and re
 
 ## Related Posts
 
-- [charles dickens most popular books](https://books.allwomenstalk.com/sensational-books-by-charles-dickens/)
-- [books everyone should read before they die](https://books.allwomenstalk.com/books-to-read-before-you-die/)
 - [free text book websites](https://books.allwomenstalk.com/awesome-websites-for-free-ebooks-download-away/)
-- [dreamcatcher ssdd](https://books.allwomenstalk.com/newer-stephen-king-books-you-should-be-reading-right-now/)
-- [books like mitford series](https://books.allwomenstalk.com/fictional-novels-by-nancy-mitford-that-are-extremely-entertaining/)
-- [list of louisa may alcott books](https://books.allwomenstalk.com/books-by-louisa-may-alcott-that-are-fun-to-read/)
 - [healthy books](https://books.allwomenstalk.com/great-books-about-being-healthy/)
-- [romcom books to read](https://books.allwomenstalk.com/great-rom-com-books-to-read-this-fall/)
 - [writing quill tattoo](https://lifestyle.allwomenstalk.com/clever-tattoos-for-people-who-love-literature/)
+- [romcom books to read](https://books.allwomenstalk.com/great-rom-com-books-to-read-this-fall/)
+- [books everyone should read before they die](https://books.allwomenstalk.com/books-to-read-before-you-die/)
+- [dreamcatcher ssdd](https://books.allwomenstalk.com/newer-stephen-king-books-you-should-be-reading-right-now/)
 - [cookbooks by celebrities](https://books.allwomenstalk.com/celebrity-cookbooks-that-you-need-in-your-collection/)
-- [10 Best Books for a Winter Read ...](https://allwomenstalk.com/10-best-books-for-a-winter-read/)
-- [7 Must Read Chick-Lit Novels ...](https://allwomenstalk.com/7-must-read-chick-lit-novels/)
+- [list of louisa may alcott books](https://books.allwomenstalk.com/books-by-louisa-may-alcott-that-are-fun-to-read/)
+- [charles dickens most popular books](https://books.allwomenstalk.com/sensational-books-by-charles-dickens/)
+- [books like mitford series](https://books.allwomenstalk.com/fictional-novels-by-nancy-mitford-that-are-extremely-entertaining/)
+- [10 Best Books for a Winter Read](https://allwomenstalk.com/10-best-books-for-a-winter-read/)
+- [7 Must Read Chick-Lit Novels](https://allwomenstalk.com/7-must-read-chick-lit-novels/)
 
 ## Site Information
 

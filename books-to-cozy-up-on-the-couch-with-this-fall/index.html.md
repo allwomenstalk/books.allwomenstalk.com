@@ -1,12 +1,12 @@
 ---
-title: "17 Books to Cozy up on the Couch with This Fall ..."
-description: "Did You Ever Have a Family by Bill Clegg; Big Magic by Elizabeth Gilbert; The Heart Goes Last by Margaret Atwood; Deep South by Paul Theroux"
+title: "17 Books to Cozy up on the Couch with This Fall"
+description: "It’s fall, which means you’re probably spending more time inside because the weather is cooling off and you’re cold."
 url: "https://books.allwomenstalk.com/books-to-cozy-up-on-the-couch-with-this-fall/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# 17 Books to Cozy up on the Couch with This Fall ...
+# 17 Books to Cozy up on the Couch with This Fall
 
 It’s fall, which means you’re probably spending more time inside because the weather is cooling off and you’re cold. If you ask me, fall is the perfect time to lounge around on the couch and catch up that stack of novels you’ve been meaning to read all summer. Grab yourself a blanket and a hot cocoa and work your way through this list. You’ll be so glad you did!
 
@@ -121,15 +121,15 @@ Source: [POPSUGAR Love & Sex](https://www.popsugar.com/love/Best-2015-Fall-Books
 - [memoirs of musicians](https://books.allwomenstalk.com/music-memoirs-to-put-on-your-reading-list/)
 - [curled up dog tattoo](https://books.allwomenstalk.com/books-youll-want-to-curl-up-in-bed-with/)
 - [books for slytherins](https://books.allwomenstalk.com/books-that-slytherins-will-love/)
-- [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
 - [kate spade biography book](https://books.allwomenstalk.com/books-you-need-on-your-coffee-table-right-now/)
 - [best short story anthologies](https://books.allwomenstalk.com/short-story-anthologies-you-need-on-your-bookshelf/)
-- [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
-- [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
 - [books that will shatter you](https://books.allwomenstalk.com/books-that-will-shatter-your-heart-in-to-smithereens/)
 - [highlighted lines from books](https://books.allwomenstalk.com/the-most-highlighted-lines-in-e-books/)
-- [7 Romantic Novels to Read This Summer ...](https://allwomenstalk.com/7-romantic-novels-to-read-this-summer/)
-- [7 Gorgeous Fall Coats ...](https://allwomenstalk.com/7-gorgeous-fall-coats/)
+- [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
+- [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
+- [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
+- [7 Romantic Novels to Read This Summer](https://allwomenstalk.com/7-romantic-novels-to-read-this-summer/)
+- [7 Gorgeous Fall Coats](https://allwomenstalk.com/7-gorgeous-fall-coats/)
 
 ## Site Information
 

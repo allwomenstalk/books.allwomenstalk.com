@@ -1,12 +1,12 @@
 ---
-title: "7 Life Lessons from Chris Guillebeau ..."
-description: "The Power of the Individual; Be Bold; No Limits; See the World; Think Big"
+title: "7 Life Lessons from Chris Guillebeau"
+description: "I have just finished an inspirational read, “The Happiness of Pursuit,” packed with life lessons from Chris Guillebeau."
 url: "https://books.allwomenstalk.com/life-lessons-from-chris-guillebeau/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Life Lessons from Chris Guillebeau ...
+# 7 Life Lessons from Chris Guillebeau
 
 I have just finished an inspirational read, “The Happiness of Pursuit,” packed with life lessons from Chris Guillebeau. This New York Times best selling author has filled the book with great advice, interesting life stories and a punch of ambition. The general theme is about ordinary people taking on individual challenges that test their beliefs and inner strength, all to pursue a dream. From overland journeys to vows of silence, this book channels the human desire to test ourselves to achieve and find meaning in life. If, like me, you are the sort of person that has a list of life goals and you are looking for your next quest, you will love reading these life lessons from Chris Guillebeau.
 
@@ -44,18 +44,18 @@ PS: You can download the book on iTunes at _itunes.apple.com_ or for Kindle at [
 
 ## Related Posts
 
-- [it's okay to be sad quotes](https://inspiration.allwomenstalk.com/reasons-its-okay-to-be-sad-about-silly-things/)
-- [7 Ways to Benefit from Failure ...](https://inspiration.allwomenstalk.com/ways-to-benefit-from-failure/)
-- [These 7 Things Will Happen to You when You Go a Da...](https://lifestyle.allwomenstalk.com/these-things-will-happen-to-you-when-you-go-a-day-without-a-cell-phone/)
-- [how to cope when you hate christmas](https://health.allwomenstalk.com/ways-to-cope-with-christmas-when-its-not-your-favorite-time-of-year/)
-- [7 Problems Only Introverts Understand ...](https://inspiration.allwomenstalk.com/problems-only-introverts-understand/)
-- [7 Important Things to Thank Your Teacher for ...](https://teen.allwomenstalk.com/important-things-to-thank-your-teacher-for/)
-- [just pearly things controversy](https://lifestyle.allwomenstalk.com/bits-of-controversial-advice-you-should-consider-following/)
-- [7 Lessons Learned from My Teenage Self ...](https://inspiration.allwomenstalk.com/lessons-learned-from-my-teenage-self/)
-- [If You Don't Talk to Yourself, You Should Start .....](https://lifestyle.allwomenstalk.com/great-reasons-to-talk-to-yourself/)
 - [common traits of millionaires](https://teen.allwomenstalk.com/traits-that-young-millionaires-have-in-common/)
-- [7 Simple Secrets of Success ...](https://lifestyle.allwomenstalk.com/simple-secrets-of-success/)
-- [7 Books to Help You Find Financial Freedom ...](https://allwomenstalk.com/books-to-help-you-find-financial-freedom/)
+- [7 Important Things to Thank Your Teacher for](https://teen.allwomenstalk.com/important-things-to-thank-your-teacher-for/)
+- [it's okay to be sad quotes](https://inspiration.allwomenstalk.com/reasons-its-okay-to-be-sad-about-silly-things/)
+- [If You Don't Talk to Yourself, You Should Start](https://lifestyle.allwomenstalk.com/great-reasons-to-talk-to-yourself/)
+- [7 Ways to Benefit from Failure](https://inspiration.allwomenstalk.com/ways-to-benefit-from-failure/)
+- [7 Lessons Learned from My Teenage Self](https://inspiration.allwomenstalk.com/lessons-learned-from-my-teenage-self/)
+- [just pearly things controversy](https://lifestyle.allwomenstalk.com/bits-of-controversial-advice-you-should-consider-following/)
+- [how to cope when you hate christmas](https://health.allwomenstalk.com/ways-to-cope-with-christmas-when-its-not-your-favorite-time-of-year/)
+- [7 Problems Only Introverts Understand](https://inspiration.allwomenstalk.com/problems-only-introverts-understand/)
+- [These 7 Things Will Happen to You when You Go a Day without Your Cell Phone](https://lifestyle.allwomenstalk.com/these-things-will-happen-to-you-when-you-go-a-day-without-a-cell-phone/)
+- [7 Simple Secrets of Success](https://lifestyle.allwomenstalk.com/simple-secrets-of-success/)
+- [7 Books to Help You Find Financial Freedom](https://allwomenstalk.com/books-to-help-you-find-financial-freedom/)
 
 ## Site Information
 

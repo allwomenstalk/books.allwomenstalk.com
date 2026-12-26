@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons You Should Read Billie Letts' \"Where the Heart is\" ..."
-description: "Home; Romance; Bloom Where You’re Planted; Dreams; The Number Five"
+title: "7 Reasons You Should Read Billie Letts' \"Where the Heart is\""
+description: "I first saw the movie “Where The Heart Is” staring Natalie Portman and loved it so much I had to get my hands on the book by Billie Letts."
 url: "https://books.allwomenstalk.com/reasons-you-should-read-billie-letts-where-the-heart-is/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons You Should Read Billie Letts' "Where the Heart is" ...
+# 7 Reasons You Should Read Billie Letts' "Where the Heart is"
 
 I first saw the movie “Where The Heart Is” staring Natalie Portman and loved it so much I had to get my hands on the book by Billie Letts. It is originally a book that later became a movie, but I enjoyed both media of this story. It’s a powerful, captivating and inspiring fictional story about Novalee Nation. I think you should read “Where The Heart Is” and share it with all your friends.
 
@@ -42,18 +42,18 @@ In the beginning, Novalee takes ex-boyfriend Willie Jack’s hand and puts it on
 
 ## Related Posts
 
-- [watch kite runner](https://books.allwomenstalk.com/reasons-you-should-read-the-kite-runner-today/)
+- [other authors like james patterson](https://books.allwomenstalk.com/authors-with-breathtaking-mysteries-youve-got-to-try/)
+- [the storyteller's daughter](https://books.allwomenstalk.com/reasons-why-you-should-read-the-storytellers-daughter/)
 - [poems about ocd](https://books.allwomenstalk.com/poems-by-maggie-royer-that-you-have-to-read/)
-- [authors similar to ted dekker](https://books.allwomenstalk.com/christian-book-authors-to-inspire-you/)
 - [young king of the black isles](https://books.allwomenstalk.com/wonderous-stories-from-nights/)
 - [best sharpe book](https://books.allwomenstalk.com/tom-sharpe-novels-that-will-put-a-smile-on-your-face/)
-- [other authors like james patterson](https://books.allwomenstalk.com/authors-with-breathtaking-mysteries-youve-got-to-try/)
-- [guide for teens](https://teen.allwomenstalk.com/things-a-teenager-must-know-your-ultimate-teenage-survival-guide/)
-- [the storyteller's daughter](https://books.allwomenstalk.com/reasons-why-you-should-read-the-storytellers-daughter/)
-- [yoga for women's health](https://books.allwomenstalk.com/brilliant-books-about-yoga-for-women/)
 - [what inspires an author](https://books.allwomenstalk.com/of-my-favorite-authors-that-have-inspired-me/)
-- [5 Reasons to Read Twilight ...](https://twilight.allwomenstalk.com/5-reasons-to-read-twilight/)
-- [5 Reasons You Should Read Breaking Dawn ...](https://twilight.allwomenstalk.com/5-reasons-you-should-read-breaking-dawn/)
+- [watch kite runner](https://books.allwomenstalk.com/reasons-you-should-read-the-kite-runner-today/)
+- [yoga for women's health](https://books.allwomenstalk.com/brilliant-books-about-yoga-for-women/)
+- [authors similar to ted dekker](https://books.allwomenstalk.com/christian-book-authors-to-inspire-you/)
+- [guide for teens](https://teen.allwomenstalk.com/things-a-teenager-must-know-your-ultimate-teenage-survival-guide/)
+- [5 Reasons to Read Twilight](https://twilight.allwomenstalk.com/5-reasons-to-read-twilight/)
+- [5 Reasons You Should Read Breaking Dawn](https://twilight.allwomenstalk.com/5-reasons-you-should-read-breaking-dawn/)
 
 ## Site Information
 

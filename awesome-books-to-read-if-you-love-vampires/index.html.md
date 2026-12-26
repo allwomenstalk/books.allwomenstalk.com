@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Books to Read if You Love Vampires ..."
-description: "Dracula by Bram Stoker; Interview with the Vampire by Anne Rice; Twilight Series by Stephenie Meyer; Dead until Dark by Charlaine Harris"
+title: "7 Awesome Books to Read if You Love Vampires"
+description: "Twilight was the first vampire book I ever fell in love with, but there are many books to read if you love vampires or books about vampires."
 url: "https://books.allwomenstalk.com/awesome-books-to-read-if-you-love-vampires/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Awesome Books to Read if You Love Vampires ...
+# 7 Awesome Books to Read if You Love Vampires
 
 Twilight was the first vampire book I ever fell in love with, but there are many books to read if you love vampires or books about vampires. If you need a bit of adventure, horror, and mystery in your lives, plus a little romance thrown in, check out these books. Even if you're hesitant about reading books about vampires, I bet these will be surprisingly enjoyable to you. Put away the romance novels for one day and follow me on a tour of books to read if you love vampires. You might just find a new genre to love!
 
@@ -68,18 +68,18 @@ I hope if you haven't considered reading vampire books yet, you'll start with so
 
 ## Related Posts
 
-- [literary festivals](https://books.allwomenstalk.com/literary-festivals-for-book-lovers-everywhere/)
-- [best place for audiobooks free](https://books.allwomenstalk.com/websites-for-free-audio-books/)
-- [interesting teen books](https://books.allwomenstalk.com/interesting-young-adult-novels-to-read/)
-- [bookstore aisle](https://books.allwomenstalk.com/aisles-of-the-bookstore-to-peruse/)
-- [tuesdays with maurie](https://books.allwomenstalk.com/phenomenal-and-uplifting-authors-to-boost-your-mood/)
-- [loreal color riche stylo smoky silver couture](https://books.allwomenstalk.com/ways-to-celebrate-world-book-day/)
-- [tressie dolls](https://books.allwomenstalk.com/of-my-favorite-enid-blyton-stories-and-series/)
 - [kate spade great gatsby](https://fashion.allwomenstalk.com/accessories-inspired-by-books/)
+- [best place for audiobooks free](https://books.allwomenstalk.com/websites-for-free-audio-books/)
+- [literary festivals](https://books.allwomenstalk.com/literary-festivals-for-book-lovers-everywhere/)
 - [anthony trollope novel](https://books.allwomenstalk.com/novels-written-by-anthony-trollope-that-will-take-you-back-in-time/)
+- [tuesdays with maurie](https://books.allwomenstalk.com/phenomenal-and-uplifting-authors-to-boost-your-mood/)
+- [tressie dolls](https://books.allwomenstalk.com/of-my-favorite-enid-blyton-stories-and-series/)
 - [day a novel](https://books.allwomenstalk.com/novels-with-stories-that-take-place-in-one-day/)
-- [5 Cool Vampire Books ...](https://twilight.allwomenstalk.com/5-cool-vampire-books/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [bookstore aisle](https://books.allwomenstalk.com/aisles-of-the-bookstore-to-peruse/)
+- [interesting teen books](https://books.allwomenstalk.com/interesting-young-adult-novels-to-read/)
+- [loreal color riche stylo smoky silver couture](https://books.allwomenstalk.com/ways-to-celebrate-world-book-day/)
+- [5 Cool Vampire Books](https://twilight.allwomenstalk.com/5-cool-vampire-books/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

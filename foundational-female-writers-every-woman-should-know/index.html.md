@@ -1,12 +1,12 @@
 ---
-title: "Foundational Female Writers Every Woman Should Know ..."
-description: "Charl Otte Perkins Gilman (1860 – 1935); Kate Chopin (1850 – 1935); Zora Neale Hurston (1891 – 1960); Betty Friedman (1920 – 2006)"
+title: "Foundational Female Writers Every Woman Should Know"
+description: "Foundational female writers never get the credit and recognition they deserve."
 url: "https://books.allwomenstalk.com/foundational-female-writers-every-woman-should-know/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-03-31"
 ---
 
-# Foundational Female Writers Every Woman Should Know ...
+# Foundational Female Writers Every Woman Should Know
 
 **Foundational female writers** never get the credit and recognition they deserve. If you ever took English during your time in education, you will be well aware of the fact that, on the whole, the large majority of the novels and poems that students are required to cover in their classes have been, up to this point, written and composed by men. I’m not saying that William Shakespeare and Charles Dickens shouldn’t get their props, but when there is so much more to be learned in the world of literature, should today’s students really still be made to go back to the same old names again and again? When it comes to female writers, it is integral that seek out inspiration and learn about those that came before us. Here are some **foundational female writers** that every woman should know!
 
@@ -32,18 +32,18 @@ Alice Walker is the Pulitzer Prize winner of the ground breaking classic The Col
 
 ## Related Posts
 
-- [business boss woman](https://money.allwomenstalk.com/inspirational-lady-bosses/)
 - [support other women](https://inspiration.allwomenstalk.com/ways-to-support-other-women/)
+- [genius women](https://inspiration.allwomenstalk.com/genius-women-everyone-should-know-about/)
+- [game of throne heroine](https://movies.allwomenstalk.com/kick-ass-got-heroines/)
+- [2 types of women](https://lifestyle.allwomenstalk.com/types-of-women-according-to-psychology/)
+- [business boss woman](https://money.allwomenstalk.com/inspirational-lady-bosses/)
+- [bridget jones quotes](https://funny.allwomenstalk.com/why-every-woman-really-is-bridget-jones/)
+- [brielle name](https://parenting.allwomenstalk.com/unique-and-meaningful-baby-girl-names/)
+- [mia name meaning](https://lifestyle.allwomenstalk.com/african-girl-names/)
 - [cute unique anime girl names](https://lifestyle.allwomenstalk.com/anime-girl-names/)
 - [baby girl names korean](https://lifestyle.allwomenstalk.com/korean-girl-names/)
-- [bridget jones quotes](https://funny.allwomenstalk.com/why-every-woman-really-is-bridget-jones/)
-- [2 types of women](https://lifestyle.allwomenstalk.com/types-of-women-according-to-psychology/)
-- [genius women](https://inspiration.allwomenstalk.com/genius-women-everyone-should-know-about/)
-- [mia name meaning](https://lifestyle.allwomenstalk.com/african-girl-names/)
-- [brielle name](https://parenting.allwomenstalk.com/unique-and-meaningful-baby-girl-names/)
-- [game of throne heroine](https://movies.allwomenstalk.com/kick-ass-got-heroines/)
-- [Women Who Inspire ...](https://allwomenstalk.com/women-who-inspire/)
-- [Illuminating Books for Women in Their 20s ...](https://books.allwomenstalk.com/great-books-for-women-in-their-20s/)
+- [Women Who Inspire](https://allwomenstalk.com/women-who-inspire/)
+- [Illuminating Books for Women in Their 20s](https://books.allwomenstalk.com/great-books-for-women-in-their-20s/)
 
 ## Site Information
 

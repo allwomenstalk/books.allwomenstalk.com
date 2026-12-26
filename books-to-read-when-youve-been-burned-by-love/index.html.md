@@ -1,12 +1,12 @@
 ---
-title: "7 Books to Read when You've Been Burned by Love ..."
-description: "Nice Guys, Freaks & Creeps: a Dating Memoir by Jennifer Knightstep; The between Boyfriends Book: a Collection of Cautiously Hopeful Essays by Cindy Chupack"
+title: "7 Books to Read when You've Been Burned by Love"
+description: "There are tons of great books to read when you've been dumped and need a distraction."
 url: "https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-07-02"
 ---
 
-# 7 Books to Read when You've Been Burned by Love ...
+# 7 Books to Read when You've Been Burned by Love
 
 There are tons of great books to read when you've been dumped and need a distraction. While there are various self-help type books that are definitely beneficial, I always like to laugh when I'm in an emotional state. At first, I don't precisely want to deal with anything, do you know what I mean? I like memoirs and other non-fiction books because I want to read about real people who've gone through their own problems, to share in their hilarious breakup stories. So while these are fantastic books to read when you've been dumped, they might not be what you expected.
 
@@ -57,17 +57,17 @@ I'm a big believer in using books as therapy. Whether I'm mad, sad, happy, or hy
 ## Related Posts
 
 - [20 something book](https://books.allwomenstalk.com/absolutely-amazing-books-to-read-in-your-20s/)
-- [xaviera hollander books pdf](https://books.allwomenstalk.com/provocative-novels-you-might-not-want-to-read-in-public/)
-- [what are the classic books everyone should read?](https://books.allwomenstalk.com/classic-novels-with-timeless-messages-to-read-now/)
-- [famous mystery detectives](https://books.allwomenstalk.com/greatest-fictional-detectives-that-you-should-read-about/)
 - [best victorian novel](https://books.allwomenstalk.com/victorian-novels-worth-reading/)
-- [hottest game characters male](https://books.allwomenstalk.com/hottest-male-book-characters-i-wish-were-real/)
+- [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
 - [best cookbook with pictures](https://books.allwomenstalk.com/cookbooks-youve-got-to-own-and-cook-your-way-through/)
 - [books on compulsive eating](https://books.allwomenstalk.com/amazing-books-for-disordered-eating/)
+- [hottest game characters male](https://books.allwomenstalk.com/hottest-male-book-characters-i-wish-were-real/)
+- [xaviera hollander books pdf](https://books.allwomenstalk.com/provocative-novels-you-might-not-want-to-read-in-public/)
+- [famous mystery detectives](https://books.allwomenstalk.com/greatest-fictional-detectives-that-you-should-read-about/)
+- [what are the classic books everyone should read?](https://books.allwomenstalk.com/classic-novels-with-timeless-messages-to-read-now/)
 - [example of drama book](https://books.allwomenstalk.com/dramatic-books-youll-love-this-summer/)
-- [books that are based on movies](https://books.allwomenstalk.com/books-based-on-movies/)
-- [7 Teen Books about Relationships ...](https://allwomenstalk.com/7-teen-books-about-relationships/)
-- [7 Ways to Keep the Fire Burning in Your Relationsh...](https://love.allwomenstalk.com/ways-to-keep-the-fire-burning-in-your-relationship/)
+- [7 Teen Books about Relationships](https://allwomenstalk.com/7-teen-books-about-relationships/)
+- [7 Ways to Keep the Fire Burning in Your Relationship](https://love.allwomenstalk.com/ways-to-keep-the-fire-burning-in-your-relationship/)
 
 ## Site Information
 

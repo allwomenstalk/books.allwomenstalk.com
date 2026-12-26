@@ -1,12 +1,12 @@
 ---
-title: "7 Great Names in Classic European Literature ..."
-description: "Franz Kafka; Henrik Ibsen; Johann Wolfgang Von Goethe; Miguel De Cervantes; Leo Tolstoy"
+title: "7 Great Names in Classic European Literature"
+description: "If you’re looking to change up the books you read, why not check out some classic European literature?"
 url: "https://books.allwomenstalk.com/great-names-in-classic-european-literature/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-02-22"
 ---
 
-# 7 Great Names in Classic European Literature ...
+# 7 Great Names in Classic European Literature
 
 If you’re looking to change up the books you read, why not check out some classic European literature? If you’re fed up of chicklit or vampire romances or crime thrillers, there are some amazing works by incredible writers whose works have endured the test of time. You can tour Europe vicariously through the works of the writers of classic European literature.
 
@@ -56,18 +56,18 @@ There is an immeasurable wealth of classic European literature. It spans countri
 
 ## Related Posts
 
-- [young king of the black isles](https://books.allwomenstalk.com/wonderous-stories-from-nights/)
 - [qhere the heart is](https://books.allwomenstalk.com/reasons-you-should-read-billie-letts-where-the-heart-is/)
 - [other authors like james patterson](https://books.allwomenstalk.com/authors-with-breathtaking-mysteries-youve-got-to-try/)
 - [the storyteller's daughter](https://books.allwomenstalk.com/reasons-why-you-should-read-the-storytellers-daughter/)
-- [authors similar to ted dekker](https://books.allwomenstalk.com/christian-book-authors-to-inspire-you/)
-- [yoga for women's health](https://books.allwomenstalk.com/brilliant-books-about-yoga-for-women/)
-- [watch kite runner](https://books.allwomenstalk.com/reasons-you-should-read-the-kite-runner-today/)
-- [what inspires an author](https://books.allwomenstalk.com/of-my-favorite-authors-that-have-inspired-me/)
-- [best sharpe book](https://books.allwomenstalk.com/tom-sharpe-novels-that-will-put-a-smile-on-your-face/)
 - [poems about ocd](https://books.allwomenstalk.com/poems-by-maggie-royer-that-you-have-to-read/)
-- [7 Fascinating Fictional Languages ...](https://movies.allwomenstalk.com/fascinating-fictional-languages/)
-- [8 Great Victorian Novelists ...](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
+- [young king of the black isles](https://books.allwomenstalk.com/wonderous-stories-from-nights/)
+- [best sharpe book](https://books.allwomenstalk.com/tom-sharpe-novels-that-will-put-a-smile-on-your-face/)
+- [what inspires an author](https://books.allwomenstalk.com/of-my-favorite-authors-that-have-inspired-me/)
+- [watch kite runner](https://books.allwomenstalk.com/reasons-you-should-read-the-kite-runner-today/)
+- [yoga for women's health](https://books.allwomenstalk.com/brilliant-books-about-yoga-for-women/)
+- [authors similar to ted dekker](https://books.allwomenstalk.com/christian-book-authors-to-inspire-you/)
+- [7 Fascinating Fictional Languages](https://movies.allwomenstalk.com/fascinating-fictional-languages/)
+- [8 Great Victorian Novelists](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
 
 ## Site Information
 

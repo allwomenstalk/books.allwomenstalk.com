@@ -1,12 +1,12 @@
 ---
-title: "Read These 7 Novels Set around Christmas Time ..."
-description: "Skipping Christmas by John Grisham; Christmas Letters by Debbie Macomber; Winter Street by Elin Hilderbrand; The Christmas Bus by Melody Carlson"
+title: "Read These 7 Novels Set around Christmas Time"
+description: "Music can help you get into the holiday spirit, but that's not all! The right book can help you out, as well."
 url: "https://books.allwomenstalk.com/read-these-novels-set-around-christmas-time/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-01"
 ---
 
-# Read These 7 Novels Set around Christmas Time ...
+# Read These 7 Novels Set around Christmas Time
 
 Music can help you get into the holiday spirit, but that's not all! The right book can help you out, as well. If you love to read, you might as well pick up a novel that fits the season. Here are a few books set around Christmas time that you should read right before Saint Nick arrives:
 
@@ -70,18 +70,18 @@ Reading is good for your mind, which is why you should pick up as many books as 
 
 ## Related Posts
 
-- [funniest novels](https://books.allwomenstalk.com/the-funniest-book-dedications-ever-written/)
-- [funny adult picture books](https://books.allwomenstalk.com/hysterical-picture-books-for-adults/)
-- [kindle paperwhite free books](https://books.allwomenstalk.com/kindle-secrets-thatll-make-reading-more-fun/)
-- [book themed bachelorette party](https://books.allwomenstalk.com/fun-fictional-books-about-bachelorette-parties/)
-- [movies like how to be single](https://books.allwomenstalk.com/read-these-books-before-they-become-movies-in/)
-- [funny inspirational books](https://books.allwomenstalk.com/inspirational-memoirs-thatll-also-make-you-laugh/)
-- [adult coloring books at michaels](https://lifestyle.allwomenstalk.com/adult-coloring-books-you-can-enjoy-at-any-age/)
-- [fit book it](https://books.allwomenstalk.com/how-to-fit-more-reading-into-your-schedule-this-year/)
 - [bestseller books 2015](https://books.allwomenstalk.com/the-bestselling-books-from-every-woman-needs-to-read/)
+- [adult coloring books at michaels](https://lifestyle.allwomenstalk.com/adult-coloring-books-you-can-enjoy-at-any-age/)
+- [book themed bachelorette party](https://books.allwomenstalk.com/fun-fictional-books-about-bachelorette-parties/)
+- [funny adult picture books](https://books.allwomenstalk.com/hysterical-picture-books-for-adults/)
+- [funny inspirational books](https://books.allwomenstalk.com/inspirational-memoirs-thatll-also-make-you-laugh/)
+- [movies like how to be single](https://books.allwomenstalk.com/read-these-books-before-they-become-movies-in/)
 - [you.com how to write well](https://lifestyle.allwomenstalk.com/websites-thatll-make-you-a-better-writer/)
-- [10 Best Books for a Winter Read ...](https://allwomenstalk.com/10-best-books-for-a-winter-read/)
-- [8 Great Romantic Novels to Read on Vacation ...](https://allwomenstalk.com/8-great-romantic-novels-to-read-on-vacation/)
+- [kindle paperwhite free books](https://books.allwomenstalk.com/kindle-secrets-thatll-make-reading-more-fun/)
+- [fit book it](https://books.allwomenstalk.com/how-to-fit-more-reading-into-your-schedule-this-year/)
+- [funniest novels](https://books.allwomenstalk.com/the-funniest-book-dedications-ever-written/)
+- [10 Best Books for a Winter Read](https://allwomenstalk.com/10-best-books-for-a-winter-read/)
+- [8 Great Romantic Novels to Read on Vacation](https://allwomenstalk.com/8-great-romantic-novels-to-read-on-vacation/)
 
 ## Site Information
 

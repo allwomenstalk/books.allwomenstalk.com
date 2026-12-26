@@ -1,12 +1,12 @@
 ---
-title: "7 Books That Are Way Better than Their Movie ..."
-description: "Pride & Prejudice; Harry Potter (1-7); Charlie & the Chocolate Factory; Bridget Jones’s Diary; The Lord of the Rings (Trilogy)"
+title: "7 Books That Are Way Better than Their Movie"
+description: "Confession: I’m a purist when it comes to books and am very picky when it comes to on-screen adaptations of popular and well-loved works of fiction."
 url: "https://books.allwomenstalk.com/books-that-are-way-better-than-their-movie/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Books That Are Way Better than Their Movie ...
+# 7 Books That Are Way Better than Their Movie
 
 Confession: I’m a purist when it comes to books and am very picky when it comes to on-screen adaptations of popular and well-loved works of fiction. I watch these films with the critical eye of a book lover and am constantly comparing details from the book to those on the big screen. And these are 7 books that I feel have not been done justice with. They’re so much better than their movies!
 
@@ -44,18 +44,18 @@ There is something about the written word that is difficult to translate into a 
 
 ## Related Posts
 
-- [androgynous eyeliner](https://books.allwomenstalk.com/fitting-books-to-read-beneath-a-tree-this-fall/)
-- [awesome books usa](https://books.allwomenstalk.com/the-best-books-of-fall/)
-- [must read baby books for new parents](https://parenting.allwomenstalk.com/best-books-for-soon-to-be-parents/)
-- [7 Insanely Spooky Books Everyone Who Loves Superna...](https://books.allwomenstalk.com/love-supernatural-spooky-books-sam-and-dean-would-adore/)
-- [25 Kids Books You Simply Must Read Again as an Adu...](https://books.allwomenstalk.com/kids-books-you-simply-must-read-again-as-an-adult/)
+- [Fantasy Novels GOT Fans Will Love](https://books.allwomenstalk.com/fantasy-novels-got-fans-will-love/)
+- [7 Novels about the Beach to Read in the Sand](https://books.allwomenstalk.com/novels-about-the-beach-to-read-in-the-sand/)
+- [25 Kids Books You Simply Must Read Again as an Adult](https://books.allwomenstalk.com/kids-books-you-simply-must-read-again-as-an-adult/)
 - [tess gerritson](https://books.allwomenstalk.com/murder-mysteries-thatll-keep-you-on-the-edge-of-your-seat/)
-- [Fantasy Novels GOT Fans Will Love ...](https://books.allwomenstalk.com/fantasy-novels-got-fans-will-love/)
-- [11 Books Librarians Suggest You Read before You Di...](https://books.allwomenstalk.com/books-that-librarians-suggest-you-read-before-you-die/)
+- [7 Insanely Spooky Books Everyone Who Loves Supernatural Needs Right Now](https://books.allwomenstalk.com/love-supernatural-spooky-books-sam-and-dean-would-adore/)
+- [androgynous eyeliner](https://books.allwomenstalk.com/fitting-books-to-read-beneath-a-tree-this-fall/)
+- [must read baby books for new parents](https://parenting.allwomenstalk.com/best-books-for-soon-to-be-parents/)
+- [awesome books usa](https://books.allwomenstalk.com/the-best-books-of-fall/)
+- [11 Books Librarians Suggest You Read before You Die](https://books.allwomenstalk.com/books-that-librarians-suggest-you-read-before-you-die/)
 - [paris riche le stylo eye with a twist](https://books.allwomenstalk.com/the-best-2-minute-story-for-book-lovers/)
-- [7 Novels about the Beach to Read in the Sand ...](https://books.allwomenstalk.com/novels-about-the-beach-to-read-in-the-sand/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
-- [7 Sequels That Were Better than the Original ...](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
+- [7 Sequels That Were Better than the Original](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
 
 ## Site Information
 

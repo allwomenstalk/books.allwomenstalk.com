@@ -1,12 +1,12 @@
 ---
-title: "8 Great Reads for Young Adults ..."
-description: "Perfect Chemistry by Simone Elkeles; Leaving Paradise by Simone Elkeles; Wake by Lisa McMann; The Fault in Our Stars by John Green"
+title: "8 Great Reads for Young Adults"
+description: "There is a variety of new and old reads for young adults."
 url: "https://books.allwomenstalk.com/great-reads-for-young-adults/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 8 Great Reads for Young Adults ...
+# 8 Great Reads for Young Adults
 
 There is a variety of new and old reads for young adults. Everyone has different tastes of literature, but sometimes there’s that one book that interests every reader. I’ve put together a list of 7 of my favorites that would fit the category of great reads for young adults that I think anyone can enjoy.
 
@@ -66,18 +66,18 @@ These are just a few of my favorite reads for young adults. Each of these books 
 
 ## Related Posts
 
-- [9 Amazing Short Books Anyone Can Find the Time to ...](https://books.allwomenstalk.com/amazing-short-books-anyone-can-find-the-time-to-read/)
-- [9 Amazing Children's Books to Read ...](https://books.allwomenstalk.com/amazing-childrens-books-to-read/)
-- [charles dickens books turned into movies](https://movies.allwomenstalk.com/awesome-adaptations-of-charles-dickens-novels/)
-- [7 Quirky Literature Inspired Items Bibliophiles Mu...](https://books.allwomenstalk.com/quirky-literature-inspired-items-bibliophiles-must-see/)
-- [7 Must-read Books about Travel to Charge Your Wand...](https://books.allwomenstalk.com/must-read-books-about-travel-to-charge-your-wanderlust/)
+- [7 Must-read Books about Travel to Charge Your Wanderlust](https://books.allwomenstalk.com/must-read-books-about-travel-to-charge-your-wanderlust/)
 - [we can get them for you wholesale](https://funny.allwomenstalk.com/humorous-novels-and-short-stories-for-your-amusement/)
-- [7 Habits Only BookLovers Understand ...](https://books.allwomenstalk.com/habits-only-booklovers-understand/)
-- [7 Key Differences between Popular Books and Their ...](https://movies.allwomenstalk.com/key-differences-between-popular-books-and-their-film-adaptations/)
-- [7 Underrated Books You Must Read ...](https://books.allwomenstalk.com/underrated-books-you-must-read/)
-- [7 Classic Just so Stories to Read to Your Children...](https://parenting.allwomenstalk.com/classic-just-so-stories-to-read-to-your-children/)
-- [8 Great Book Series for Tweens ...](https://allwomenstalk.com/8-great-book-series-for-tweens/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 Underrated Books You Must Read](https://books.allwomenstalk.com/underrated-books-you-must-read/)
+- [9 Amazing Children's Books to Read](https://books.allwomenstalk.com/amazing-childrens-books-to-read/)
+- [7 Habits Only BookLovers Understand](https://books.allwomenstalk.com/habits-only-booklovers-understand/)
+- [7 Key Differences between Popular Books and Their Film Adaptations](https://movies.allwomenstalk.com/key-differences-between-popular-books-and-their-film-adaptations/)
+- [7 Quirky Literature Inspired Items Bibliophiles Must See](https://books.allwomenstalk.com/quirky-literature-inspired-items-bibliophiles-must-see/)
+- [7 Classic Just so Stories to Read to Your Children](https://parenting.allwomenstalk.com/classic-just-so-stories-to-read-to-your-children/)
+- [9 Amazing Short Books Anyone Can Find the Time to Read](https://books.allwomenstalk.com/amazing-short-books-anyone-can-find-the-time-to-read/)
+- [charles dickens books turned into movies](https://movies.allwomenstalk.com/awesome-adaptations-of-charles-dickens-novels/)
+- [8 Great Book Series for Tweens](https://allwomenstalk.com/8-great-book-series-for-tweens/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

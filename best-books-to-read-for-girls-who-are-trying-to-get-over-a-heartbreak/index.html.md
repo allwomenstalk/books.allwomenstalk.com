@@ -1,12 +1,12 @@
 ---
-title: "10 Best Books to Read for Girls Who Are Trying to Get over a Heartbreak ..."
-description: "The Unlikely Pilgrimage of Harold Fry by Rachel Joyce; Paris for One by Jojo Moyes; Heartburn by Nora Ephron; Where’d You Go, Bernadette by Maria Semple"
+title: "10 Best Books to Read for Girls Who Are Trying to Get over a Heartbreak"
+description: "How do you get over a heartbreak? This is a tough old journey and tea and sympathy just doesn’t cut it."
 url: "https://books.allwomenstalk.com/best-books-to-read-for-girls-who-are-trying-to-get-over-a-heartbreak/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-07-01"
 ---
 
-# 10 Best Books to Read for Girls Who Are Trying to Get over a Heartbreak ...
+# 10 Best Books to Read for Girls Who Are Trying to Get over a Heartbreak
 
 How do you get over a heartbreak? This is a tough old journey and tea and sympathy just doesn’t cut it. Your friends and family will support you when you decide to get the most drastic haircut ever or decide to drop 15 pounds. They’ll take you on nights out to prove you are still attractive and someone out there deserves you. You might even pack your bags and head off for a vacation. But there’s something simple but oh so beautiful to turn to that you may not have considered. Books! Non-judgmental and totally there when you need them, lose yourself in these great books when you’re suffering heartbreak:
 
@@ -92,18 +92,18 @@ Buy at: [amazon.com](https://www.amazon.com?ref=allwomenstalk.com)
 
 ## Related Posts
 
-- [best short books](https://books.allwomenstalk.com/the-best-short-books-to-read-this-weekend-for-bookworms/)
-- [books for girls](https://books.allwomenstalk.com/books-all-girls-should-read-before-adulthood/)
-- [what does epic love mean](https://books.allwomenstalk.com/novels-about-epic-love-that-changes-the-world/)
-- [best bookstores in each state](https://books.allwomenstalk.com/the-ultimate-guide-to-the-best-bookstore-in-every-state/)
 - [best books for girlfriend](https://books.allwomenstalk.com/best-books-for-couples-to-read-together-to-build-their-bond/)
+- [what does epic love mean](https://books.allwomenstalk.com/novels-about-epic-love-that-changes-the-world/)
+- [dystopian novel set in 2540](https://books.allwomenstalk.com/dystopian-novels-perfect-for-girls-who-want-to-escape/)
+- [quirky books for adults](https://books.allwomenstalk.com/delightfully-quirky-novels-to-remind-us-all-how-strange-the-world-is/)
+- [best short books](https://books.allwomenstalk.com/the-best-short-books-to-read-this-weekend-for-bookworms/)
+- [best bookstores in each state](https://books.allwomenstalk.com/the-ultimate-guide-to-the-best-bookstore-in-every-state/)
+- [inspirational books to read](https://books.allwomenstalk.com/inspirational-books-successful-women-have-read/)
+- [books for girls](https://books.allwomenstalk.com/books-all-girls-should-read-before-adulthood/)
 - [skin short story](https://books.allwomenstalk.com/short-story-collections-for-girls-short-on-time/)
 - [mother reader](https://books.allwomenstalk.com/books-to-buy-your-mom-for-mothers-day-if-shes-a-reader/)
-- [quirky books for adults](https://books.allwomenstalk.com/delightfully-quirky-novels-to-remind-us-all-how-strange-the-world-is/)
-- [dystopian novel set in 2540](https://books.allwomenstalk.com/dystopian-novels-perfect-for-girls-who-want-to-escape/)
-- [inspirational books to read](https://books.allwomenstalk.com/inspirational-books-successful-women-have-read/)
-- [10 Best Books for a Winter Read ...](https://allwomenstalk.com/10-best-books-for-a-winter-read/)
-- [Top 10 Books Every Woman Should Read ...](https://allwomenstalk.com/top-10-books-every-woman-should-read/)
+- [10 Best Books for a Winter Read](https://allwomenstalk.com/10-best-books-for-a-winter-read/)
+- [Top 10 Books Every Woman Should Read](https://allwomenstalk.com/top-10-books-every-woman-should-read/)
 
 ## Site Information
 

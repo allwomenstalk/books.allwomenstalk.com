@@ -1,12 +1,12 @@
 ---
-title: "11 Fairy Tale Books for Adults to Enjoy when They're Still Young at Heart ..."
-description: "Miss Peregrine's Home for Peculiar Children (Ransom Riggs); The Sleeper and the Spindle (Neil Gaiman); The Book of Lost Things (John Connolly)"
+title: "11 Fairy Tale Books for Adults to Enjoy when They're Still Young at Heart"
+description: "Every single one of us grew up listening to fairytales. But did you know that fairytales weren't originally intended for children?"
 url: "https://books.allwomenstalk.com/fairy-tale-books-for-adults/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 11 Fairy Tale Books for Adults to Enjoy when They're Still Young at Heart ...
+# 11 Fairy Tale Books for Adults to Enjoy when They're Still Young at Heart
 
 Every single one of us grew up listening to fairytales. But did you know that fairytales weren't originally intended for children? If you think about it, they often have a very dark side. So it's no surprise that many writers produce rather more grown-up versions of the stories that we're so familiar with. Try these dark, twisted, wonderful fairytales for adults and young adults …
 
@@ -82,18 +82,18 @@ These are just some of the fantastic fairytales for adults than you can enjoy. T
 
 ## Related Posts
 
-- [best short story anthologies](https://books.allwomenstalk.com/short-story-anthologies-you-need-on-your-bookshelf/)
-- [books for slytherins](https://books.allwomenstalk.com/books-that-slytherins-will-love/)
-- [curled up dog tattoo](https://books.allwomenstalk.com/books-youll-want-to-curl-up-in-bed-with/)
-- [kate spade biography book](https://books.allwomenstalk.com/books-you-need-on-your-coffee-table-right-now/)
-- [oscar hijuelos quotes](https://books.allwomenstalk.com/books-to-cozy-up-on-the-couch-with-this-fall/)
 - [artie bucco recipes](https://food.allwomenstalk.com/cookbooks-inspired-by-pop-culture/)
+- [If Books Were Social Media, These Would Be the Titles](https://books.allwomenstalk.com/if-books-were-social-media-these-would-be-the-titles/)
 - [best vampire romance](https://books.allwomenstalk.com/the-best-vampire-books-to-sink-your-teeth-into/)
-- [If Books Were Social Media, These Would Be the Tit...](https://books.allwomenstalk.com/if-books-were-social-media-these-would-be-the-titles/)
-- [memoirs of musicians](https://books.allwomenstalk.com/music-memoirs-to-put-on-your-reading-list/)
 - [books on getting women](https://books.allwomenstalk.com/books-youre-bound-to-get-lost-in/)
-- [7 Children’s Books Every Adult Should Read …](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
-- [7 Incredible Children's Books ...](https://allwomenstalk.com/7-incredible-childrens-books/)
+- [oscar hijuelos quotes](https://books.allwomenstalk.com/books-to-cozy-up-on-the-couch-with-this-fall/)
+- [memoirs of musicians](https://books.allwomenstalk.com/music-memoirs-to-put-on-your-reading-list/)
+- [curled up dog tattoo](https://books.allwomenstalk.com/books-youll-want-to-curl-up-in-bed-with/)
+- [books for slytherins](https://books.allwomenstalk.com/books-that-slytherins-will-love/)
+- [kate spade biography book](https://books.allwomenstalk.com/books-you-need-on-your-coffee-table-right-now/)
+- [best short story anthologies](https://books.allwomenstalk.com/short-story-anthologies-you-need-on-your-bookshelf/)
+- [7 Children’s Books Every Adult Should Read](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
+- [7 Incredible Children's Books](https://allwomenstalk.com/7-incredible-childrens-books/)
 
 ## Site Information
 

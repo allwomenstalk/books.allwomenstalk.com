@@ -1,12 +1,12 @@
 ---
-title: "7 Short Story Anthologies You Need on Your Bookshelf ..."
-description: "Trigger Warning by Neil Gaiman; Deathbird Stories by Harlan Ellison; X Files: Trust No One by Various Authors; Everything’s Evenutal by Stephen King"
+title: "7 Short Story Anthologies You Need on Your Bookshelf"
+description: "If you don't have the time or the patience to read an entire novel, you should pick up a book of short stories instead."
 url: "https://books.allwomenstalk.com/short-story-anthologies-you-need-on-your-bookshelf/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-11-14"
 ---
 
-# 7 Short Story Anthologies You Need on Your Bookshelf ...
+# 7 Short Story Anthologies You Need on Your Bookshelf
 
 If you don't have the time or the patience to read an entire novel, you should pick up a book of short stories instead. That way, you can read a few pages at a time. Even if it takes you months to read the second story in the book, it'll have an entirely different plot, so you won't risk forgetting any important information. If you're interested in reading some enticing short stories, here are a few anthologies you need to buy for your bookshelf:
 
@@ -70,18 +70,18 @@ Novels aren't the only thing worth reading in your spare time. There are plenty 
 
 ## Related Posts
 
-- [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
-- [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
-- [novels set during christmas](https://books.allwomenstalk.com/read-these-novels-set-around-christmas-time/)
-- [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
-- [highlighted lines from books](https://books.allwomenstalk.com/the-most-highlighted-lines-in-e-books/)
-- [adult coloring books at michaels](https://lifestyle.allwomenstalk.com/adult-coloring-books-you-can-enjoy-at-any-age/)
-- [cozy reads for winter](https://books.allwomenstalk.com/books-to-cozy-up-with-on-a-cold-winter-night/)
 - [books that will shatter you](https://books.allwomenstalk.com/books-that-will-shatter-your-heart-in-to-smithereens/)
+- [highlighted lines from books](https://books.allwomenstalk.com/the-most-highlighted-lines-in-e-books/)
+- [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
+- [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
+- [boy romance](https://books.allwomenstalk.com/romance-books-to-read-if-you-love-bad-boys/)
+- [cozy reads for winter](https://books.allwomenstalk.com/books-to-cozy-up-with-on-a-cold-winter-night/)
+- [novels set during christmas](https://books.allwomenstalk.com/read-these-novels-set-around-christmas-time/)
 - [bestseller books 2015](https://books.allwomenstalk.com/the-bestselling-books-from-every-woman-needs-to-read/)
+- [adult coloring books at michaels](https://lifestyle.allwomenstalk.com/adult-coloring-books-you-can-enjoy-at-any-age/)
 - [book themed bachelorette party](https://books.allwomenstalk.com/fun-fictional-books-about-bachelorette-parties/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 

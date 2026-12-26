@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Resolve to Read More This Year ..."
-description: "Read a Book before You See the Movie; Read a Childhood Favorite; Read a Debut Novel; Read a Book Set in Every Continent; Read Four Different Genres"
+title: "7 Ways to Resolve to Read More This Year"
+description: "Want some ways to resolve to read more this year ? Reading in this day and age can sometimes be swept under the rug and forgotten."
 url: "https://books.allwomenstalk.com/ways-to-resolve-to-read-more-this-year/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-01-17"
 ---
 
-# 7 Ways to Resolve to Read More This Year ...
+# 7 Ways to Resolve to Read More This Year
 
 Want some **ways to resolve to read more this year**? Reading in this day and age can sometimes be swept under the rug and forgotten. Having a checklist of books to read this year will help motivate you to read in 2018. Expand your horizons and open a book in each of these 7 categories. Each of these fantastic ideas is one of the best **ways to resolve to read more this year**.
 
@@ -40,18 +40,18 @@ We’ve all done it - lied to a professor, to a coworker, even to a Buzzfeed qui
 
 ## Related Posts
 
-- [4 Awesome Strategies for Getting Anything You Want...](https://inspiration.allwomenstalk.com/strategies-for-getting-anything-you-want/)
-- [change it](https://inspiration.allwomenstalk.com/how-to-change-your-life-15-minutes-at-a-time/)
-- [secret life hacks](https://inspiration.allwomenstalk.com/secret-life-hacks/)
-- [Inspirational Ways to Value Yourself More ...](https://inspiration.allwomenstalk.com/ways-to-value-yourself-more/)
 - [loreal stylo garde azure](https://inspiration.allwomenstalk.com/healthy-habits-for-a-better-you/)
-- [Genius Ways to Boost Your Creativity ...](https://inspiration.allwomenstalk.com/ways-to-boost-your-creativity/)
-- [5 Positive Self-Affirmations Start Your Day on a H...](https://inspiration.allwomenstalk.com/self-affirmations-to-start-your-day-positively/)
 - [palette maximalist eyeshadow blinged brilliant](https://inspiration.allwomenstalk.com/how-to-be-happy-every-day/)
-- [50 Inspirational Ways to Be Rich and Happy ...](https://inspiration.allwomenstalk.com/ways-to-be-rich-and-happy-2/)
-- [Get Ahead by Doing Less ...](https://inspiration.allwomenstalk.com/7-steps-to-working-smarter/)
-- [9 Classic New Years Resolutions You Should Conside...](https://lifestyle.allwomenstalk.com/classic-new-years-resolutions-you-should-consider/)
-- [8 Ways to Encourage Your Children to Read ...](https://allwomenstalk.com/8-ways-to-encourage-your-children-to-read/)
+- [Inspirational Ways to Value Yourself More](https://inspiration.allwomenstalk.com/ways-to-value-yourself-more/)
+- [Genius Ways to Boost Your Creativity](https://inspiration.allwomenstalk.com/ways-to-boost-your-creativity/)
+- [Get Ahead by Doing Less](https://inspiration.allwomenstalk.com/7-steps-to-working-smarter/)
+- [4 Awesome Strategies for Getting Anything You Want](https://inspiration.allwomenstalk.com/strategies-for-getting-anything-you-want/)
+- [change it](https://inspiration.allwomenstalk.com/how-to-change-your-life-15-minutes-at-a-time/)
+- [50 Inspirational Ways to Be Rich and Happy](https://inspiration.allwomenstalk.com/ways-to-be-rich-and-happy-2/)
+- [secret life hacks](https://inspiration.allwomenstalk.com/secret-life-hacks/)
+- [5 Positive Self-Affirmations Start Your Day on a High Note](https://inspiration.allwomenstalk.com/self-affirmations-to-start-your-day-positively/)
+- [9 Classic New Years Resolutions You Should Consider](https://lifestyle.allwomenstalk.com/classic-new-years-resolutions-you-should-consider/)
+- [8 Ways to Encourage Your Children to Read](https://allwomenstalk.com/8-ways-to-encourage-your-children-to-read/)
 
 ## Site Information
 

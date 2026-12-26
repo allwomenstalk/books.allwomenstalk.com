@@ -1,9 +1,9 @@
 ---
 title: "7 Books That Will Make You Cry Harder Than The Fault in Our Stars"
-description: "My Sister's Keeper by Jodi Picoult; Forbidden by Tabitha Suzuma; Tuesdays with Morrie by Mitch Albom; Before I Fall by Lauren Oliver; Wonder by R.J. Palacio"
+description: "John Green has the remarkable power to make readers of every generation shed genuine tears."
 url: "https://books.allwomenstalk.com/novels-thatll-make-you-cry-harder-than-the-fault-in-our-stars/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2026-08-07"
 ---
 
 # 7 Books That Will Make You Cry Harder Than The Fault in Our Stars
@@ -68,18 +68,18 @@ If you are in the mood for books that will make you cry, pick up one of these cl
 
 ## Related Posts
 
-- [books on living life](https://books.allwomenstalk.com/books-thatll-make-you-reevaluate-how-youre-living-your-life/)
-- [swamplandia controversy](https://books.allwomenstalk.com/essentials-for-your-summer-reading-list/)
-- [from the notebooks of a middle school princess boo...](https://books.allwomenstalk.com/these-books-will-remind-you-of-your-younger-years/)
-- [best free books in kindle](https://books.allwomenstalk.com/the-best-free-mystery-books-on-kindle/)
-- [what is fan stories website](https://books.allwomenstalk.com/websites-thatll-teach-you-how-to-write-fan-fiction/)
-- [books like fairy tale stephen king](https://books.allwomenstalk.com/love-stephen-king-read-these-similar-novels/)
-- [tell me what book to read](https://books.allwomenstalk.com/websites-thatll-tell-you-what-book-to-read-next/)
-- [steam punk novels](https://books.allwomenstalk.com/steampunk-novels-thatll-make-you-crazy-about-the-genre/)
-- [books about being a woman](https://books.allwomenstalk.com/inspirational-books-thatll-help-you-grow-as-a-woman/)
 - [best books about road trips](https://books.allwomenstalk.com/best-books-to-read-on-a-road-trip/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
-- [7 Books That Will Make You Cry ...](https://allwomenstalk.com/7-books-that-will-make-you-cry/)
+- [books about being a woman](https://books.allwomenstalk.com/inspirational-books-thatll-help-you-grow-as-a-woman/)
+- [books on living life](https://books.allwomenstalk.com/books-thatll-make-you-reevaluate-how-youre-living-your-life/)
+- [books like fairy tale stephen king](https://books.allwomenstalk.com/love-stephen-king-read-these-similar-novels/)
+- [steam punk novels](https://books.allwomenstalk.com/steampunk-novels-thatll-make-you-crazy-about-the-genre/)
+- [best free books in kindle](https://books.allwomenstalk.com/the-best-free-mystery-books-on-kindle/)
+- [swamplandia controversy](https://books.allwomenstalk.com/essentials-for-your-summer-reading-list/)
+- [what is fan stories website](https://books.allwomenstalk.com/websites-thatll-teach-you-how-to-write-fan-fiction/)
+- [tell me what book to read](https://books.allwomenstalk.com/websites-thatll-tell-you-what-book-to-read-next/)
+- [from the notebooks of a middle school princess book order](https://books.allwomenstalk.com/these-books-will-remind-you-of-your-younger-years/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 Books That Will Make You Cry](https://allwomenstalk.com/7-books-that-will-make-you-cry/)
 
 ## Site Information
 

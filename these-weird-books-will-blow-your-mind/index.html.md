@@ -1,12 +1,12 @@
 ---
-title: "15 Weird Books to Completely Blow Your Mind ..."
-description: "Flatland - a Romance of Many Dimensions by Edwin a. Abbott; Labyrinths - Selected Stories and Other Writings by Jorge Luis Borges"
+title: "15 Weird Books to Completely Blow Your Mind"
+description: "I read a lot, I mean a ton, but there are just some books out there that are so messed up, so weird and so strange that I had to write them all down."
 url: "https://books.allwomenstalk.com/these-weird-books-will-blow-your-mind/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2024-03-05"
 ---
 
-# 15 Weird Books to Completely Blow Your Mind ...
+# 15 Weird Books to Completely Blow Your Mind
 
 I read a lot, I mean a ton, but there are just some books out there that are so messed up, so weird and so strange that I had to write them all down. If you are looking for something weird, if you are looking for something twisty, this list of books is it.
 
@@ -87,18 +87,18 @@ You want a weird book? This one is weird and haunting! It was a best-seller in 1
 
 ## Related Posts
 
+- [books that make you see the world differently](https://books.allwomenstalk.com/these-childrens-books-will-make-you-see-the-world-differently/)
+- [famous chinese female authors](https://books.allwomenstalk.com/authors-from-the-90s-that-deserve-your-attention-today/)
 - [best chick flick books to read](https://books.allwomenstalk.com/chick-lit-books-that-every-woman-should-pick-up/)
+- [authors similar to dean koontz](https://books.allwomenstalk.com/books-for-women-who-want-to-become-authors-too/)
+- [only one novel](https://books.allwomenstalk.com/incredibly-talented-writers-who-only-wrote-one-novel/)
+- [fred weasley tot](https://books.allwomenstalk.com/deaths-from-popular-literature-that-shattered-our-hearts/)
+- [site for stories](https://books.allwomenstalk.com/websites-where-smart-girls-can-read-short-stories/)
 - [best book club subscription boxes](https://books.allwomenstalk.com/book-subscription-boxes-avid-readers-will-love/)
 - [who will run the frog hospital](https://books.allwomenstalk.com/itty-bitty-books-for-girls-who-dont-have-much-free-time/)
 - [i am 7 and amazing book](https://books.allwomenstalk.com/amazing-novels-worth-reading-for-young-adults/)
-- [famous chinese female authors](https://books.allwomenstalk.com/authors-from-the-90s-that-deserve-your-attention-today/)
-- [books that make you see the world differently](https://books.allwomenstalk.com/these-childrens-books-will-make-you-see-the-world-differently/)
-- [authors similar to dean koontz](https://books.allwomenstalk.com/books-for-women-who-want-to-become-authors-too/)
-- [site for stories](https://books.allwomenstalk.com/websites-where-smart-girls-can-read-short-stories/)
-- [fred weasley tot](https://books.allwomenstalk.com/deaths-from-popular-literature-that-shattered-our-hearts/)
-- [only one novel](https://books.allwomenstalk.com/incredibly-talented-writers-who-only-wrote-one-novel/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [15 Best Fiction Books ...](https://allwomenstalk.com/15-best-fiction-books/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [15 Best Fiction Books](https://allwomenstalk.com/15-best-fiction-books/)
 
 ## Site Information
 

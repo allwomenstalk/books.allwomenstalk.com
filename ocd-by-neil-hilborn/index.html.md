@@ -1,12 +1,12 @@
 ---
-title: "OCD by Neil Hilborn ..."
-description: "There's a poem you must read called, OCD by Neil Hilborn . Do you or someone you know suffer from a mental illness? If you do or know someone who does, then…"
+title: "OCD by Neil Hilborn"
+description: "There's a poem you must read called, OCD by Neil Hilborn . Do you or someone you know suffer from a mental illness?"
 url: "https://books.allwomenstalk.com/ocd-by-neil-hilborn/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
-# OCD by Neil Hilborn ...
+# OCD by Neil Hilborn
 
 There's a poem you must read called, **OCD by Neil Hilborn**.
 Do you or someone you know suffer from a mental illness? If you do or know someone who does, then you know that mental illness manifests itself in everybody differently, but that it is a difficult thing to deal with. I personally think it is so important to understand mental illness from different perspectives. Like Neil’s.
@@ -17,18 +17,18 @@ Do you identify with Neil’s account of his experience of OCD? Even if you don�
 
 ## Related Posts
 
-- [we live in a world](https://lifestyle.allwomenstalk.com/we-live-in-a-fucked-up-world/)
-- [social media movies](https://movies.allwomenstalk.com/why-anyone-who-uses-social-media-should-watch-ingrid-goes-west/)
+- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/the-dread-of-christmas/)
+- [erin hanson author](https://inspiration.allwomenstalk.com/tied-ship-by-erin-hanson/)
 - [70's tv shows](https://movies.allwomenstalk.com/the-70s-was-the-best-decade-in-television/)
 - [shows 2008](https://movies.allwomenstalk.com/tv-shows-turning-in/)
-- [thinking by walter d wintle pdf](https://inspiration.allwomenstalk.com/thinking-by-walter-d-wintle/)
-- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/the-dread-of-christmas/)
-- [fable forest](https://inspiration.allwomenstalk.com/the-fable-in-the-forest-by-erin-hanson/)
-- [phobia of disney](https://movies.allwomenstalk.com/fears-that-develop-from-watching-disney-movies/)
-- [erin hanson author](https://inspiration.allwomenstalk.com/tied-ship-by-erin-hanson/)
 - [loreal le stylo eye hollywood icon](https://lifestyle.allwomenstalk.com/weird-things-humans-do/)
-- [7 Great Books on Mental Illness ...](https://health.allwomenstalk.com/great-books-on-mental-illness/)
-- [Let There Be Light ...](https://allwomenstalk.com/let-there-be-light/)
+- [phobia of disney](https://movies.allwomenstalk.com/fears-that-develop-from-watching-disney-movies/)
+- [we live in a world](https://lifestyle.allwomenstalk.com/we-live-in-a-fucked-up-world/)
+- [fable forest](https://inspiration.allwomenstalk.com/the-fable-in-the-forest-by-erin-hanson/)
+- [thinking by walter d wintle pdf](https://inspiration.allwomenstalk.com/thinking-by-walter-d-wintle/)
+- [social media movies](https://movies.allwomenstalk.com/why-anyone-who-uses-social-media-should-watch-ingrid-goes-west/)
+- [7 Great Books on Mental Illness](https://health.allwomenstalk.com/great-books-on-mental-illness/)
+- [Let There Be Light](https://allwomenstalk.com/let-there-be-light/)
 
 ## Site Information
 

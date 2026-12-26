@@ -1,12 +1,12 @@
 ---
-title: "Beauty through the Mist by Cristen Rogers ..."
-description: "Beauty Through the Mist by Cristen Rogers Beauty is hidden beneath fear Sometimes great cracks and stains, and the most precious gifts are all wrapped up in…"
+title: "Beauty through the Mist by Cristen Rogers"
+description: "Beauty Through the Mist by Cristen Rogers Beauty is hidden beneath fear Sometimes great cracks and stains, and the most precious gifts are all wrapped up…"
 url: "https://books.allwomenstalk.com/beauty-through-the-mist-by-cristen-rogers/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# Beauty through the Mist by Cristen Rogers ...
+# Beauty through the Mist by Cristen Rogers
 
 **Beauty Through the Mist by Cristen Rogers**
 
@@ -42,18 +42,18 @@ When you know that you've done all the things that you could possibly do, and yo
 
 ## Related Posts
 
-- [3 Books to Read if You're Thinking 🤔 of Quitting ...](https://books.allwomenstalk.com/books-to-read-if-youre-thinking-of-quitting-work/)
-- [end of summer book](https://books.allwomenstalk.com/great-books-to-read-by-the-end-of-summer/)
+- [6 Books about Personal Growth to Read 🤓 in 2018 for a Better You](https://books.allwomenstalk.com/books-about-personal-growth/)
+- [7 Awesome New Books to Read This Month](https://books.allwomenstalk.com/new-books-to-read-this-month/)
+- [Exceptional Reasons to Read Margaret Atwood](https://books.allwomenstalk.com/reasons-to-read-margaret-atwood/)
+- [3 Books to Read if You're Thinking 🤔 of Quitting Your Job](https://books.allwomenstalk.com/books-to-read-if-youre-thinking-of-quitting-work/)
+- [Short Books for Busy People ⏰ Who Want to Read 🤓 More](https://books.allwomenstalk.com/short-books-for-busy-people/)
 - [all the light we cannot see madame manec](https://books.allwomenstalk.com/books-to-put-on-your-summer-reading-list/)
-- [Read 🤓 These 5 Books if You Want to Improve Your ...](https://books.allwomenstalk.com/read-these-books-if-you-want-to-improve-your-life/)
-- [Exceptional Reasons to Read Margaret Atwood ...](https://books.allwomenstalk.com/reasons-to-read-margaret-atwood/)
-- [books that inspire you](https://books.allwomenstalk.com/books-to-inspire-you/)
 - [best books to read classics](https://books.allwomenstalk.com/reasons-to-read-classic-books/)
-- [Short Books for Busy People ⏰ Who Want to Read 🤓 ...](https://books.allwomenstalk.com/short-books-for-busy-people/)
-- [6 Books about Personal Growth to Read 🤓 in 2018 f...](https://books.allwomenstalk.com/books-about-personal-growth/)
-- [7 Awesome New Books to Read This Month ...](https://books.allwomenstalk.com/new-books-to-read-this-month/)
-- [A Quirky and Romantic Engagement Shoot: TinyWater ...](https://wedding.allwomenstalk.com/a-quirky-and-romantic-engagement-shoot-tinywater-photography/)
-- [Vendor Spotlight: Vow Muse ...](https://wedding.allwomenstalk.com/vendor-spotlight-vow-muse/)
+- [end of summer book](https://books.allwomenstalk.com/great-books-to-read-by-the-end-of-summer/)
+- [Read 🤓 These 5 Books if You Want to Improve Your Life](https://books.allwomenstalk.com/read-these-books-if-you-want-to-improve-your-life/)
+- [books that inspire you](https://books.allwomenstalk.com/books-to-inspire-you/)
+- [A Quirky and Romantic Engagement Shoot: TinyWater Photography](https://wedding.allwomenstalk.com/a-quirky-and-romantic-engagement-shoot-tinywater-photography/)
+- [Vendor Spotlight: Vow Muse](https://wedding.allwomenstalk.com/vendor-spotlight-vow-muse/)
 
 ## Site Information
 

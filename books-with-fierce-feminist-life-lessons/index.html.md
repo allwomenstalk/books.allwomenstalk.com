@@ -1,12 +1,12 @@
 ---
-title: "11 Great Books to Teach Fierce Feminist Life Lessons ..."
-description: "Divine Secrets of the Ya-Ya Sisterhood; The Temple of My Familiar by Alice Walker; The Color Purple by Alice Walker; Anne of Green Gables by L. M. Montgomery"
+title: "11 Great Books to Teach Fierce Feminist Life Lessons"
+description: "There are certain books out there that just make you better. They resonate with you."
 url: "https://books.allwomenstalk.com/books-with-fierce-feminist-life-lessons/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# 11 Great Books to Teach Fierce Feminist Life Lessons ...
+# 11 Great Books to Teach Fierce Feminist Life Lessons
 
 There are certain books out there that just make you better. They resonate with you. They hit something deep and fundamental, and you're never quite the same after reading them. Many books are capable of that, but today, I want to focus on some of my favorite books with fierce, feminist lessons about life, love, sisterhood, and womanhood. Some of them aren't necessarily what you'd expect, either, but they've taught me necessary lessons and, in many cases, reminded me of my strength when I needed to be reminded. Please don't be put off by thinking these are feminist books, per se, they're just novels with a fabulous feminist twist.
 
@@ -102,18 +102,18 @@ What about you? Are there any books that resonate with you on a deep, personal l
 
 ## Related Posts
 
-- [uplifting books for women](https://books.allwomenstalk.com/uplifting-books-for-women-who-need-to-turbo-charge-their-mood/)
-- [books that are being turned into movies](https://movies.allwomenstalk.com/remarkable-books-that-are-being-made-into-movies/)
-- [books like slaughterhouse five](https://books.allwomenstalk.com/books-you-wont-find-on-a-syllabus-that-every-teenager-should-read/)
-- [first line of great gatsby](https://books.allwomenstalk.com/opening-lines-that-hook-you-right-in-to-read-the-whole-book/)
+- [10 Summer Reads for Girls Who Love Adventure Stories](https://books.allwomenstalk.com/summer-reads-for-girls-who-love-adventure/)
 - [lee hyeon seo memoir](https://books.allwomenstalk.com/autobiography-lovers-will-love-to-read-these-memoirs/)
-- [books that girls like](https://books.allwomenstalk.com/books-that-will-change-your-life-for-girls-who-love-to-read/)
-- [Take a Tour of America through the Eyes of a Book ...](https://books.allwomenstalk.com/take-a-tour-of-america-through-the-eyes-of-a-book-for-all-the-literary-lovers-out-there/)
-- [Riveting 🤗 Psychological Novels for Girls Who Lov...](https://books.allwomenstalk.com/riveting-psychological-novels-for-girls-who-love-a-good-book/)
-- [10 Summer Reads for Girls Who Love Adventure Stori...](https://books.allwomenstalk.com/summer-reads-for-girls-who-love-adventure/)
+- [books like slaughterhouse five](https://books.allwomenstalk.com/books-you-wont-find-on-a-syllabus-that-every-teenager-should-read/)
+- [books that are being turned into movies](https://movies.allwomenstalk.com/remarkable-books-that-are-being-made-into-movies/)
 - [best non fiction books to read on vacation](https://books.allwomenstalk.com/ultimate-non-fiction-books-to-read-before-summer-is-out/)
-- [Top 10 Books Every Woman Should Read ...](https://allwomenstalk.com/top-10-books-every-woman-should-read/)
-- [7 Must Read Books for Teen Girls ...](https://allwomenstalk.com/7-must-read-books-for-teen-girls/)
+- [uplifting books for women](https://books.allwomenstalk.com/uplifting-books-for-women-who-need-to-turbo-charge-their-mood/)
+- [books that girls like](https://books.allwomenstalk.com/books-that-will-change-your-life-for-girls-who-love-to-read/)
+- [Riveting 🤗 Psychological Novels for Girls Who Love a Good Book](https://books.allwomenstalk.com/riveting-psychological-novels-for-girls-who-love-a-good-book/)
+- [Take a Tour of America through the Eyes of a Book for All the Literary Lovers out There](https://books.allwomenstalk.com/take-a-tour-of-america-through-the-eyes-of-a-book-for-all-the-literary-lovers-out-there/)
+- [first line of great gatsby](https://books.allwomenstalk.com/opening-lines-that-hook-you-right-in-to-read-the-whole-book/)
+- [Top 10 Books Every Woman Should Read](https://allwomenstalk.com/top-10-books-every-woman-should-read/)
+- [7 Must Read Books for Teen Girls](https://allwomenstalk.com/7-must-read-books-for-teen-girls/)
 
 ## Site Information
 

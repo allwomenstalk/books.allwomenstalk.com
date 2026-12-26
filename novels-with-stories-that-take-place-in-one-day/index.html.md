@@ -1,12 +1,12 @@
 ---
-title: "7 Novels with Stories That Take Place in One Day ..."
-description: "The Lost Symbol – Dan Brown; The Hours – Michael Cunningham; The Christmas Carol – Charles Dickens; Ulysses – James Joyce; Arlington Park – Rachel Cusk"
+title: "7 Novels with Stories That Take Place in One Day"
+description: "I recently read a book where all the action took place in 24 hours and it got me wondering how many other novels with stories that take place in one day…"
 url: "https://books.allwomenstalk.com/novels-with-stories-that-take-place-in-one-day/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-03-10"
 ---
 
-# 7 Novels with Stories That Take Place in One Day ...
+# 7 Novels with Stories That Take Place in One Day
 
 I recently read a book where all the action took place in 24 hours and it got me wondering how many other novels with stories that take place in one day there actually might be. By the way – the technical term is circadian novels. I think it’s quite impressive for a writer to be able to make a whole book out of events from one single day, and seeing some of the names who have achieved this just affirmed this notion.
 
@@ -56,18 +56,18 @@ If none of these are to your taste, there are other circadian novels you might l
 
 ## Related Posts
 
-- [healing books](https://books.allwomenstalk.com/best-books-on-healing-that-should-be-on-your-bookshelf/)
-- [interesting teen books](https://books.allwomenstalk.com/interesting-young-adult-novels-to-read/)
-- [john irving children](https://books.allwomenstalk.com/memorable-characters-from-john-irvings-novels/)
-- [books that every teenager should read](https://books.allwomenstalk.com/teen-novels-you-should-read-no-matter-your-age/)
 - [bookstore aisle](https://books.allwomenstalk.com/aisles-of-the-bookstore-to-peruse/)
-- [books from school](https://books.allwomenstalk.com/popular-books-that-have-been-banned-in-schools/)
+- [interesting teen books](https://books.allwomenstalk.com/interesting-young-adult-novels-to-read/)
 - [loreal color riche stylo smoky silver couture](https://books.allwomenstalk.com/ways-to-celebrate-world-book-day/)
-- [judy blume fudge series order](https://books.allwomenstalk.com/amazing-books-by-judy-blume/)
+- [books that every teenager should read](https://books.allwomenstalk.com/teen-novels-you-should-read-no-matter-your-age/)
 - [my favourite book little prince essay](https://books.allwomenstalk.com/reasons-why-everyone-should-read-the-little-prince/)
+- [healing books](https://books.allwomenstalk.com/best-books-on-healing-that-should-be-on-your-bookshelf/)
+- [judy blume fudge series order](https://books.allwomenstalk.com/amazing-books-by-judy-blume/)
+- [john irving children](https://books.allwomenstalk.com/memorable-characters-from-john-irvings-novels/)
+- [books from school](https://books.allwomenstalk.com/popular-books-that-have-been-banned-in-schools/)
 - [best books on detoxification](https://books.allwomenstalk.com/inspiring-detox-books-to-check-out-this-year/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
-- [7 Must Read Literary Classics ...](https://allwomenstalk.com/7-must-read-literary-classics/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 Must Read Literary Classics](https://allwomenstalk.com/7-must-read-literary-classics/)
 
 ## Site Information
 

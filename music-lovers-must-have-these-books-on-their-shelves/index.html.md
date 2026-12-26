@@ -1,12 +1,12 @@
 ---
-title: "7 Fascinating Reads All True Music Lovers Need to Dig into ..."
-description: "Girl in a Band - Kim Gordon; Early Work - Patti Smith; Cash: the Autobiography - Johnny Cash; Amadeus - Peter Schaffer; David Bowie is"
+title: "7 Fascinating Reads All True Music Lovers Need to Dig into"
+description: "Everybody likes music, even if we like different genres. Some people are so passionate about music that they love to read about it as well."
 url: "https://books.allwomenstalk.com/music-lovers-must-have-these-books-on-their-shelves/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Fascinating Reads All True Music Lovers Need to Dig into ...
+# 7 Fascinating Reads All True Music Lovers Need to Dig into
 
 Everybody likes music, even if we like different genres. Some people are so passionate about music that they love to read about it as well. There are so many books about music that will give you an insight into an era or genre, or the lives of the musicians who create the music we love. So if you're a music lover, here are the 7 books that you should have on your shelves …
 
@@ -56,18 +56,18 @@ What are your favorite genres of music and why do you love them?
 
 ## Related Posts
 
-- [best musical collaborations](https://music.allwomenstalk.com/best-musical-collaborations-of/)
-- [darker music](https://music.allwomenstalk.com/dark-cabaret-music-like-youve-never-heard-before/)
+- [songs to belt in the shower](https://music.allwomenstalk.com/awesome-songs-to-sing-along-to-in-the-shower/)
 - [indie music love songs](https://music.allwomenstalk.com/love-indie-music-then-youll-love-these-songs/)
+- [cool summer songs](https://music.allwomenstalk.com/songs-to-celebrate-summer/)
+- [best musical collaborations](https://music.allwomenstalk.com/best-musical-collaborations-of/)
 - [best road trip music](https://music.allwomenstalk.com/the-most-epic-songs-for-your-road-trip/)
 - [riche le stylo eye bottomless java](https://movies.allwomenstalk.com/biopics-about-legendary-musicians-you-need-to-see-asap/)
 - [powerful women songs](https://music.allwomenstalk.com/reassuring-songs-thatll-remind-you-youre-a-survivor/)
+- [darker music](https://music.allwomenstalk.com/dark-cabaret-music-like-youve-never-heard-before/)
 - [best summer albums](https://music.allwomenstalk.com/these-albums-should-make-up-your-end-of-summer-playlist/)
-- [songs to belt in the shower](https://music.allwomenstalk.com/awesome-songs-to-sing-along-to-in-the-shower/)
-- [cool summer songs](https://music.allwomenstalk.com/songs-to-celebrate-summer/)
 - [take me to church demi lovato](https://music.allwomenstalk.com/demis-inspirational-version-of-take-me-to-church/)
-- [8 Ways to Discover New Music ...](https://allwomenstalk.com/8-ways-to-discover-new-music/)
-- [10 Great Music Blogs ...](https://allwomenstalk.com/10-great-music-blogs/)
+- [8 Ways to Discover New Music](https://allwomenstalk.com/8-ways-to-discover-new-music/)
+- [10 Great Music Blogs](https://allwomenstalk.com/10-great-music-blogs/)
 
 ## Site Information
 

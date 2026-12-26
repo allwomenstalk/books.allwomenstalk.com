@@ -1,12 +1,12 @@
 ---
-title: "10 Captivating Non-fiction Books to Read This Summer ..."
-description: "Spinster: Making a Life of One’s Own by Kate Bolick; Shrill: Notes from a Loud Woman by Lindy West"
+title: "10 Captivating Non-fiction Books to Read This Summer"
+description: "When you think about summer reads, what comes to mind?"
 url: "https://books.allwomenstalk.com/ultimate-non-fiction-books-to-read-before-summer-is-out/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2026-06-25"
 ---
 
-# 10 Captivating Non\-fiction Books to Read This Summer ...
+# 10 Captivating Non\-fiction Books to Read This Summer
 
 When you think about summer reads, what comes to mind? For lots of bookworms, summer reading involves fun, frothy, easy reads or new novels you've been dying to get to and can't wait to devour. For me, though, it's all about the non-fiction. I love non-fiction books! Memoirs, autobiographies, and biographies are definitely my favorites. Getting a glimpse into someone else's life is just really interesting to me. For my money – and my reading time, of course – these are the absolute best non-fiction books to get through before the end of summer!
 
@@ -92,18 +92,18 @@ What are you reading this summer? Let us know in the comments!
 
 ## Related Posts
 
-- [6 Books about Personal Growth to Read 🤓 in 2018 f...](https://books.allwomenstalk.com/books-about-personal-growth/)
-- [Books to Get You in the Mood for Fall ...](https://books.allwomenstalk.com/books-to-get-you-in-the-mood-for-fall/)
 - [uplifting books for women](https://books.allwomenstalk.com/uplifting-books-for-women-who-need-to-turbo-charge-their-mood/)
 - [books that girls like](https://books.allwomenstalk.com/books-that-will-change-your-life-for-girls-who-love-to-read/)
-- [Take a Tour of America through the Eyes of a Book ...](https://books.allwomenstalk.com/take-a-tour-of-america-through-the-eyes-of-a-book-for-all-the-literary-lovers-out-there/)
-- [Riveting 🤗 Psychological Novels for Girls Who Lov...](https://books.allwomenstalk.com/riveting-psychological-novels-for-girls-who-love-a-good-book/)
-- [20 Best Books from 2017 You Won't Be Able to Put d...](https://books.allwomenstalk.com/best-books-of-2017/)
-- [loreal paris riche stylo smoky azure](https://books.allwomenstalk.com/beauty-through-the-mist-by-cristen-rogers/)
-- [7 Awesome New Books to Read This Month ...](https://books.allwomenstalk.com/new-books-to-read-this-month/)
+- [Riveting 🤗 Psychological Novels for Girls Who Love a Good Book](https://books.allwomenstalk.com/riveting-psychological-novels-for-girls-who-love-a-good-book/)
+- [Take a Tour of America through the Eyes of a Book for All the Literary Lovers out There](https://books.allwomenstalk.com/take-a-tour-of-america-through-the-eyes-of-a-book-for-all-the-literary-lovers-out-there/)
 - [first line of great gatsby](https://books.allwomenstalk.com/opening-lines-that-hook-you-right-in-to-read-the-whole-book/)
-- [9 Non-Fiction Books to Read This Summer ...](https://allwomenstalk.com/9-non-fiction-books-to-read-this-summer/)
-- [Top 10 Books You Should Read This Summer ...](https://allwomenstalk.com/top-10-books-you-should-read-this-summer/)
+- [Books to Get You in the Mood for Fall](https://books.allwomenstalk.com/books-to-get-you-in-the-mood-for-fall/)
+- [20 Best Books from 2017 You Won't Be Able to Put down](https://books.allwomenstalk.com/best-books-of-2017/)
+- [loreal paris riche stylo smoky azure](https://books.allwomenstalk.com/beauty-through-the-mist-by-cristen-rogers/)
+- [6 Books about Personal Growth to Read 🤓 in 2018 for a Better You](https://books.allwomenstalk.com/books-about-personal-growth/)
+- [7 Awesome New Books to Read This Month](https://books.allwomenstalk.com/new-books-to-read-this-month/)
+- [9 Non-Fiction Books to Read This Summer](https://allwomenstalk.com/9-non-fiction-books-to-read-this-summer/)
+- [Top 10 Books You Should Read This Summer](https://allwomenstalk.com/top-10-books-you-should-read-this-summer/)
 
 ## Site Information
 

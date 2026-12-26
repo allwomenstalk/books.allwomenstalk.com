@@ -1,12 +1,12 @@
 ---
-title: "7 Famous Book Characters That Inspire Me Every Day ..."
-description: "Elizabeth Bennet (Pride and Prejudice – Jane Austen); Scarlett O’Hara (Gone with the Wind – Margaret Mitchell)"
+title: "7 Famous Book Characters That Inspire Me Every Day"
+description: "I’m sure that just like me, you appreciate and admire a lot of amazing book characters that inspire you every single day."
 url: "https://books.allwomenstalk.com/famous-book-characters-that-inspire-me-every-day/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Famous Book Characters That Inspire Me Every Day ...
+# 7 Famous Book Characters That Inspire Me Every Day
 
 I’m sure that just like me, you appreciate and admire a lot of amazing book characters that inspire you every single day. A lot of them can be quite controversial and that’s why some people might like and agree with them and with their actions and opinions, and some people might not. In this little article I will tell you a couple of things about the book characters that inspire me, book characters that would be a great role-model for young women nowadays.
 
@@ -67,18 +67,18 @@ So, there you go, this is my list of 7 famous book characters that really inspir
 
 ## Related Posts
 
-- [new england author](https://books.allwomenstalk.com/amazing-authors-whose-books-feature-new-england/)
+- [stephen kingg](https://books.allwomenstalk.com/authors-id-love-to-have-a-conversation-with/)
+- [books about parties](https://books.allwomenstalk.com/books-for-theme-parties-your-guests-will-adore/)
 - [famous authors who were rejected](https://books.allwomenstalk.com/famous-authors-who-were-rejected-and-finally-made-it-big/)
-- [huge eye roll gif](https://books.allwomenstalk.com/eye-roll-worthy-details-present-in-most-romance-novels/)
+- [new england author](https://books.allwomenstalk.com/amazing-authors-whose-books-feature-new-england/)
+- [imagination stories](https://books.allwomenstalk.com/short-stories-that-will-get-your-imagination-going/)
+- [best book to boost confidence](https://books.allwomenstalk.com/amazing-books-that-boost-self-confidence/)
+- [books to read with your daughter](https://books.allwomenstalk.com/classic-books-to-read-with-your-daughter/)
 - [classic boy books](https://books.allwomenstalk.com/classic-books-to-read-with-your-son/)
 - [benefits of reading science fiction](https://books.allwomenstalk.com/important-reasons-to-read-science-fiction-novels/)
-- [books about parties](https://books.allwomenstalk.com/books-for-theme-parties-your-guests-will-adore/)
-- [best book to boost confidence](https://books.allwomenstalk.com/amazing-books-that-boost-self-confidence/)
-- [imagination stories](https://books.allwomenstalk.com/short-stories-that-will-get-your-imagination-going/)
-- [books to read with your daughter](https://books.allwomenstalk.com/classic-books-to-read-with-your-daughter/)
-- [stephen kingg](https://books.allwomenstalk.com/authors-id-love-to-have-a-conversation-with/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
-- [7 Books I Would like to Read ...](https://allwomenstalk.com/7-books-i-would-like-to-read/)
+- [huge eye roll gif](https://books.allwomenstalk.com/eye-roll-worthy-details-present-in-most-romance-novels/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 Books I Would like to Read](https://allwomenstalk.com/7-books-i-would-like-to-read/)
 
 ## Site Information
 

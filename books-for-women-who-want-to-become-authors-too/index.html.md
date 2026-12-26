@@ -1,12 +1,12 @@
 ---
-title: "7 Inspiring Books to Read if You Dream of Being an Author ..."
-description: "On Writing by Stephen King; How to Write Bestselling Fiction by Dean Koontz; The Elements of Style by E.B. White and William Strunk"
+title: "7 Inspiring Books to Read if You Dream of Being an Author"
+description: "If you're interested in becoming a writer, then you need to do your research. Writing isn't enough."
 url: "https://books.allwomenstalk.com/books-for-women-who-want-to-become-authors-too/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# 7 Inspiring Books to Read if You Dream of Being an Author ...
+# 7 Inspiring Books to Read if You Dream of Being an Author
 
 If you're interested in becoming a writer, then you need to do your research. Writing isn't enough. You have to read, too. Here are a few books for women who want to become authors:
 
@@ -70,18 +70,18 @@ If you read each of these books, you'll become a much better writer! Are you an 
 
 ## Related Posts
 
-- [site for stories](https://books.allwomenstalk.com/websites-where-smart-girls-can-read-short-stories/)
-- [fred weasley tot](https://books.allwomenstalk.com/deaths-from-popular-literature-that-shattered-our-hearts/)
-- [white oleander audiobook](https://books.allwomenstalk.com/listen-to-these-interesting-audio-books-during-your-commute/)
-- [i am 7 and amazing book](https://books.allwomenstalk.com/amazing-novels-worth-reading-for-young-adults/)
-- [books written from prison](https://books.allwomenstalk.com/books-that-were-written-while-in-prison/)
 - [only one novel](https://books.allwomenstalk.com/incredibly-talented-writers-who-only-wrote-one-novel/)
-- [positive books for young adults](https://books.allwomenstalk.com/awesome-books-about-body-positivity-for-young-adults/)
-- [who will run the frog hospital](https://books.allwomenstalk.com/itty-bitty-books-for-girls-who-dont-have-much-free-time/)
+- [fred weasley tot](https://books.allwomenstalk.com/deaths-from-popular-literature-that-shattered-our-hearts/)
+- [site for stories](https://books.allwomenstalk.com/websites-where-smart-girls-can-read-short-stories/)
 - [best book club subscription boxes](https://books.allwomenstalk.com/book-subscription-boxes-avid-readers-will-love/)
+- [who will run the frog hospital](https://books.allwomenstalk.com/itty-bitty-books-for-girls-who-dont-have-much-free-time/)
+- [i am 7 and amazing book](https://books.allwomenstalk.com/amazing-novels-worth-reading-for-young-adults/)
 - [romantic science fiction books](https://books.allwomenstalk.com/scifi-books-for-women-who-are-sick-of-reading-about-romance/)
-- [5 Great Ideas for Bookworms ...](https://allwomenstalk.com/5-great-ideas-for-bookworms/)
-- [9 Brilliant Autobiographies to Read ...](https://allwomenstalk.com/9-brilliant-autobiographies-to-read/)
+- [books written from prison](https://books.allwomenstalk.com/books-that-were-written-while-in-prison/)
+- [positive books for young adults](https://books.allwomenstalk.com/awesome-books-about-body-positivity-for-young-adults/)
+- [white oleander audiobook](https://books.allwomenstalk.com/listen-to-these-interesting-audio-books-during-your-commute/)
+- [5 Great Ideas for Bookworms](https://allwomenstalk.com/5-great-ideas-for-bookworms/)
+- [9 Brilliant Autobiographies to Read](https://allwomenstalk.com/9-brilliant-autobiographies-to-read/)
 
 ## Site Information
 

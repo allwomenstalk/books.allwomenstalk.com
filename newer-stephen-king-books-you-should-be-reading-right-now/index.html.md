@@ -1,12 +1,12 @@
 ---
-title: "7 Newer Stephen King Books You Should Be Reading Right Now ..."
-description: "Under the Dome; Cell; Duma Key; Doctor Sleep; Lisey's Story"
+title: "7 Newer Stephen King Books You Should Be Reading Right Now"
+description: "Stephen King books are among my very favorites."
 url: "https://books.allwomenstalk.com/newer-stephen-king-books-you-should-be-reading-right-now/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-12-06"
 ---
 
-# 7 Newer Stephen King Books You Should Be Reading Right Now ...
+# 7 Newer Stephen King Books You Should Be Reading Right Now
 
 Stephen King books are among my very favorites. I've been a fan since reading It when I was 11 – and yes, it scared the crap out of me enough that I paid much closer attention to the sinks and toilets in my house. While there have been books I haven't liked as much, they've been few and far between; King is actually responsible for many of my favorite novels. In recent years, he's gone into retirement more times than I can count – and funnily enough, he's written some of his best books during those periods, at least in my not so humble opinion. Don't believe it? Check out these newer Stephen King books and stick them on your reading list right now!
 
@@ -56,18 +56,18 @@ Although Pet Sematary is my very favorite Stephen King book, many of these rank 
 
 ## Related Posts
 
-- [best novel by edith wharton](https://books.allwomenstalk.com/edith-wharton-novels-to-delve-into/)
-- [top travel books for kids](https://books.allwomenstalk.com/books-to-get-your-kids-interested-in-travel/)
 - [cookbooks by celebrities](https://books.allwomenstalk.com/celebrity-cookbooks-that-you-need-in-your-collection/)
-- [literature in the 1960s](https://books.allwomenstalk.com/books-to-read-to-boost-your-knowledge-of-the-1960s/)
-- [scariest book to read](https://books.allwomenstalk.com/haunting-horror-novels-for-kindle/)
-- [christian historical fiction male authors](https://books.allwomenstalk.com/of-my-favorite-christian-fiction-authors/)
 - [list of louisa may alcott books](https://books.allwomenstalk.com/books-by-louisa-may-alcott-that-are-fun-to-read/)
-- [best hermann hesse books](https://books.allwomenstalk.com/amazing-books-all-teenagers-should-read/)
-- [books like mitford series](https://books.allwomenstalk.com/fictional-novels-by-nancy-mitford-that-are-extremely-entertaining/)
 - [charles dickens most popular books](https://books.allwomenstalk.com/sensational-books-by-charles-dickens/)
-- [7 Top Stephen King Movies ...](https://allwomenstalk.com/7-top-stephen-king-movies/)
-- [7 Scariest Stephen King Novels ...](https://allwomenstalk.com/7-scariest-stephen-king-novels/)
+- [books like mitford series](https://books.allwomenstalk.com/fictional-novels-by-nancy-mitford-that-are-extremely-entertaining/)
+- [top travel books for kids](https://books.allwomenstalk.com/books-to-get-your-kids-interested-in-travel/)
+- [best novel by edith wharton](https://books.allwomenstalk.com/edith-wharton-novels-to-delve-into/)
+- [christian historical fiction male authors](https://books.allwomenstalk.com/of-my-favorite-christian-fiction-authors/)
+- [scariest book to read](https://books.allwomenstalk.com/haunting-horror-novels-for-kindle/)
+- [best hermann hesse books](https://books.allwomenstalk.com/amazing-books-all-teenagers-should-read/)
+- [literature in the 1960s](https://books.allwomenstalk.com/books-to-read-to-boost-your-knowledge-of-the-1960s/)
+- [7 Top Stephen King Movies](https://allwomenstalk.com/7-top-stephen-king-movies/)
+- [7 Scariest Stephen King Novels](https://allwomenstalk.com/7-scariest-stephen-king-novels/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "18 Deaths from Popular Literature That Shattered Our Hearts ..."
-description: "Fred Weasley in Harry Potter and the Deathly Hallows; Sirius Black in Harry Potter and the Order of the Phoenix; Beth March in Little Women"
+title: "18 Deaths from Popular Literature That Shattered Our Hearts"
+description: "I am a voracious reader, as I'm sure many of you know if you're familiar with all my little bookish babblings. I read all the time."
 url: "https://books.allwomenstalk.com/deaths-from-popular-literature-that-shattered-our-hearts/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 18 Deaths from Popular Literature That Shattered Our Hearts ...
+# 18 Deaths from Popular Literature That Shattered Our Hearts
 
 I am a voracious reader, as I'm sure many of you know if you're familiar with all my little bookish babblings. I read all the time. I read my favorite books over and over even though I know how they end. I get lost, I go on adventures, I make new friends, and I become someone else. The characters in the books I read – from Harry Potter to The Poisonwood Bible to The Great Gatsby – become my family, my true loves, my enemies, and my dearest friends. When they die, I mourn. There have been scores of utterly heartbreaking literary deaths throughout the years, but these are the demises from popular books that really broke my heart.
 
@@ -122,18 +122,18 @@ This is just the tip of the iceberg. These are just the literary deaths that dee
 
 ## Related Posts
 
+- [site for stories](https://books.allwomenstalk.com/websites-where-smart-girls-can-read-short-stories/)
+- [best book club subscription boxes](https://books.allwomenstalk.com/book-subscription-boxes-avid-readers-will-love/)
+- [who will run the frog hospital](https://books.allwomenstalk.com/itty-bitty-books-for-girls-who-dont-have-much-free-time/)
+- [i am 7 and amazing book](https://books.allwomenstalk.com/amazing-novels-worth-reading-for-young-adults/)
 - [romantic science fiction books](https://books.allwomenstalk.com/scifi-books-for-women-who-are-sick-of-reading-about-romance/)
 - [books written from prison](https://books.allwomenstalk.com/books-that-were-written-while-in-prison/)
-- [i am 7 and amazing book](https://books.allwomenstalk.com/amazing-novels-worth-reading-for-young-adults/)
-- [books about toxic mothers](https://books.allwomenstalk.com/the-most-toxic-parents-to-ever-pop-up-in-literature/)
-- [who will run the frog hospital](https://books.allwomenstalk.com/itty-bitty-books-for-girls-who-dont-have-much-free-time/)
-- [best book club subscription boxes](https://books.allwomenstalk.com/book-subscription-boxes-avid-readers-will-love/)
 - [positive books for young adults](https://books.allwomenstalk.com/awesome-books-about-body-positivity-for-young-adults/)
-- [books on woman](https://books.allwomenstalk.com/feminist-books-every-woman-should-read/)
-- [site for stories](https://books.allwomenstalk.com/websites-where-smart-girls-can-read-short-stories/)
 - [white oleander audiobook](https://books.allwomenstalk.com/listen-to-these-interesting-audio-books-during-your-commute/)
-- [8 Worst Books Written by Celebs ...](https://celebs.allwomenstalk.com/8-worst-books-written-by-celebs/)
-- [8 Great Victorian Novelists ...](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
+- [books on woman](https://books.allwomenstalk.com/feminist-books-every-woman-should-read/)
+- [books about toxic mothers](https://books.allwomenstalk.com/the-most-toxic-parents-to-ever-pop-up-in-literature/)
+- [8 Worst Books Written by Celebs](https://celebs.allwomenstalk.com/8-worst-books-written-by-celebs/)
+- [8 Great Victorian Novelists](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
 
 ## Site Information
 

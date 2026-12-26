@@ -1,12 +1,12 @@
 ---
-title: "7 Books to Read to Boost Your Knowledge of the 1960s ..."
-description: "A Piece of My Heart; The Tunnels of Cu Chi; Civilities and Civil Rights; Lunch at the 5 and 10; Underground: My Life with SDS and the Weathermen"
+title: "7 Books to Read to Boost Your Knowledge of the 1960s"
+description: "Until I studied contemporary history as a history major in college, my knowledge of the 1960s was lacking."
 url: "https://books.allwomenstalk.com/books-to-read-to-boost-your-knowledge-of-the-1960s/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Books to Read to Boost Your Knowledge of the 1960s ...
+# 7 Books to Read to Boost Your Knowledge of the 1960s
 
 Until I studied contemporary history as a history major in college, my knowledge of the 1960s was lacking. The sad truth is most history teachers don’t have enough time to cover this pivotal decade. As a result, most young students know quite a bit about WWI and WWII, but very little about key events in the 1960s. However, if you want to boost your knowledge of the 1960s, I have several great books that you can read.
 
@@ -56,18 +56,18 @@ If you are interested in learning more about the history of the 1960s, these are
 
 ## Related Posts
 
-- [reading to your child every night](https://books.allwomenstalk.com/great-books-to-read-to-your-child-before-tucking-them-in-at-night/)
 - [alice in wonderland inspired tattoos](https://books.allwomenstalk.com/best-literary-tattoos/)
-- [memoirs about schizophrenia](https://books.allwomenstalk.com/memoirs-about-mental-illness-that-youve-got-to-read/)
 - [plays by jon fosse](https://books.allwomenstalk.com/humorous-plays-that-you-should-read-for-a-laugh/)
 - [barbara kingsolver best books](https://books.allwomenstalk.com/books-by-barbara-kingsolver-you-need-to-pick-up-now/)
-- [after watched or after watching](https://books.allwomenstalk.com/reasons-why-its-okay-to-read-books-after-watching-the-movie/)
-- [books for 13 yr old girls](https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/)
 - [authors similar to mitch albom](https://books.allwomenstalk.com/awesome-authors-i-recommend-you-read/)
 - [movies that came before the book](https://books.allwomenstalk.com/great-books-to-read-before-the-movie-comes-out/)
+- [after watched or after watching](https://books.allwomenstalk.com/reasons-why-its-okay-to-read-books-after-watching-the-movie/)
+- [books for 13 yr old girls](https://teen.allwomenstalk.com/books-all-girls-should-read-as-teenagers/)
+- [memoirs about schizophrenia](https://books.allwomenstalk.com/memoirs-about-mental-illness-that-youve-got-to-read/)
 - [best books on southeast asia history](https://books.allwomenstalk.com/fantastic-books-about-southeast-asia/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
-- [10 Holiday Must Reads ...](https://allwomenstalk.com/10-holiday-must-reads/)
+- [reading to your child every night](https://books.allwomenstalk.com/great-books-to-read-to-your-child-before-tucking-them-in-at-night/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
+- [10 Holiday Must Reads](https://allwomenstalk.com/10-holiday-must-reads/)
 
 ## Site Information
 

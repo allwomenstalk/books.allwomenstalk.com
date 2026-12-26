@@ -1,12 +1,12 @@
 ---
-title: "7 Books for Women Who Want to Get Lost in Reading ..."
-description: "'Find Me' by Laura Van Den Berg; 'the Unlikely Pilgrimage of Harold Fry' by Rachel Joyce; 'the Princess Bride' by William Goldman"
+title: "7 Books for Women Who Want to Get Lost in Reading"
+description: "Every once in a while, a special book comes along. You'll become so enthralled by it that you'll forget all about the outside world."
 url: "https://books.allwomenstalk.com/books-youre-bound-to-get-lost-in/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-01-14"
 ---
 
-# 7 Books for Women Who Want to Get Lost in Reading ...
+# 7 Books for Women Who Want to Get Lost in Reading
 
 Every once in a while, a special book comes along. You'll become so enthralled by it that you'll forget all about the outside world. If you're looking for a novel like that, [Bustle](https://www.bustle.com/articles/83073-15-books-youll-get-so-lost-in-youll-go-hours-without-eating-sleeping-or-interacting-with) has some ideas for you. Here they are:
 
@@ -56,18 +56,18 @@ Have you read any of these before?
 
 ## Related Posts
 
-- [kate spade biography book](https://books.allwomenstalk.com/books-you-need-on-your-coffee-table-right-now/)
-- [books that will shatter you](https://books.allwomenstalk.com/books-that-will-shatter-your-heart-in-to-smithereens/)
-- [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
-- [highlighted lines from books](https://books.allwomenstalk.com/the-most-highlighted-lines-in-e-books/)
-- [books for slytherins](https://books.allwomenstalk.com/books-that-slytherins-will-love/)
+- [oscar hijuelos quotes](https://books.allwomenstalk.com/books-to-cozy-up-on-the-couch-with-this-fall/)
 - [memoirs of musicians](https://books.allwomenstalk.com/music-memoirs-to-put-on-your-reading-list/)
 - [curled up dog tattoo](https://books.allwomenstalk.com/books-youll-want-to-curl-up-in-bed-with/)
+- [books for slytherins](https://books.allwomenstalk.com/books-that-slytherins-will-love/)
+- [kate spade biography book](https://books.allwomenstalk.com/books-you-need-on-your-coffee-table-right-now/)
 - [best short story anthologies](https://books.allwomenstalk.com/short-story-anthologies-you-need-on-your-bookshelf/)
-- [oscar hijuelos quotes](https://books.allwomenstalk.com/books-to-cozy-up-on-the-couch-with-this-fall/)
+- [books that will shatter you](https://books.allwomenstalk.com/books-that-will-shatter-your-heart-in-to-smithereens/)
+- [highlighted lines from books](https://books.allwomenstalk.com/the-most-highlighted-lines-in-e-books/)
 - [list of 1950s adolescence books](https://books.allwomenstalk.com/books-set-in-the-50s-you-wont-be-able-to-put-down/)
-- [7 Fascinating Books on Style ...](https://fashion.allwomenstalk.com/fascinating-books-on-style/)
-- [7 Best Books on Fashion ...](https://allwomenstalk.com/7-best-books-on-fashion/)
+- [commit book](https://books.allwomenstalk.com/book-series-you-have-to-commit-to/)
+- [7 Fascinating Books on Style](https://fashion.allwomenstalk.com/fascinating-books-on-style/)
+- [7 Best Books on Fashion](https://allwomenstalk.com/7-best-books-on-fashion/)
 
 ## Site Information
 

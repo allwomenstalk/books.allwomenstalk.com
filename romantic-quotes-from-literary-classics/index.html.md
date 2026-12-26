@@ -1,12 +1,12 @@
 ---
-title: "7 Romantic Quotes from Literary Classics ..."
-description: "Wuthering Heights - Heathcliff; A Streetcar Named Desire - Mitch; Pride and Prejudice -Elizabeth; Achilles’ Love - Sophocles"
+title: "7 Romantic Quotes from Literary Classics"
+description: "As a sucker for romance, I have found that some of the greatest quotes from literary classics come from romantic stories."
 url: "https://books.allwomenstalk.com/romantic-quotes-from-literary-classics/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2013-12-02"
 ---
 
-# 7 Romantic Quotes from Literary Classics ...
+# 7 Romantic Quotes from Literary Classics
 
 As a sucker for romance, I have found that some of the greatest quotes from literary classics come from romantic stories. Of course, as someone who grew up in Yorkshire, Wuthering Heights is at the top of my list. Still, romantic quotes from literary classics don’t begin and end with Emily Bronte. In fact, there are many floating around out there in the world of literature.
 
@@ -58,16 +58,16 @@ In the mystical world of literature, there are dozens of these quotes flying aro
 
 - [when bad things happen quotes](https://inspiration.allwomenstalk.com/of-the-most-inspiring-quotes-for-overcoming-a-life-crisis/)
 - [quotes from the hunger games book](https://inspiration.allwomenstalk.com/inspiring-quotes-from-the-hunger-games-trilogy/)
-- [never regret the decisions you made](https://inspiration.allwomenstalk.com/inspirational-quotes-that-are-actually-surprisingly-true/)
-- [love relatable quotes](https://movies.allwomenstalk.com/relatable-quotes-from-girls-that-you-will-love/)
+- [daryl dixon quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-from-the-walking-dead/)
 - [mindy from friends](https://celebs.allwomenstalk.com/mindy-kaling-quotes-that-will-make-you-wish-you-were-best-friends/)
 - [motivational quotes by oprah winfrey](https://inspiration.allwomenstalk.com/inspirational-quotes-by-inspirational-women/)
+- [love relatable quotes](https://movies.allwomenstalk.com/relatable-quotes-from-girls-that-you-will-love/)
 - [fantastic quote](https://inspiration.allwomenstalk.com/fantastically-motivational-quotes-to-start-the-new-year/)
-- [fear is. so are regrets](https://inspiration.allwomenstalk.com/empowering-quotes-from-marilyn-monroe/)
-- [daryl dixon quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-from-the-walking-dead/)
+- [never regret the decisions you made](https://inspiration.allwomenstalk.com/inspirational-quotes-that-are-actually-surprisingly-true/)
 - [aristotle on emotional intelligence](https://inspiration.allwomenstalk.com/quotes-about-emotional-intelligence-to-make-you-think/)
-- [5 Cool Quotes from Twilight ...](https://twilight.allwomenstalk.com/5-cool-quotes-from-twilight/)
-- [8 Great Literary Lovers ...](https://love.allwomenstalk.com/great-literary-lovers/)
+- [fear is. so are regrets](https://inspiration.allwomenstalk.com/empowering-quotes-from-marilyn-monroe/)
+- [5 Cool Quotes from Twilight](https://twilight.allwomenstalk.com/5-cool-quotes-from-twilight/)
+- [8 Great Literary Lovers](https://love.allwomenstalk.com/great-literary-lovers/)
 
 ## Site Information
 

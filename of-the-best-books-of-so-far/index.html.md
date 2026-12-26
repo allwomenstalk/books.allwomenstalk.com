@@ -1,12 +1,12 @@
 ---
-title: "7 of the Best Books of 2014 so Far ..."
-description: "The Rosie Project; The True and Splendid History of the Harristown Sisters; The Lemon Grove; The Vacationers; The Miniaturist"
+title: "7 of the Best Books of 2014 so Far"
+description: "This year has already been a great one for books, so such a short list of the best books of 2014 is no easy task."
 url: "https://books.allwomenstalk.com/of-the-best-books-of-so-far/"
 category: "books"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 of the Best Books of 2014 so Far ...
+# 7 of the Best Books of 2014 so Far
 
 This year has already been a great one for books, so such a short list of the best books of 2014 is no easy task. I wanted to share what I think are some of the best books I've read so far, to provide some more inspiration for all your summer reading - of course, there are hundreds more and this is just what I've enjoyed. Some of these were released last year, but the paperback publication date was this year - so it still counts! Every one of these has stayed with me long after I read the final page, so here we go - my best books of 2014 so far.
 
@@ -56,18 +56,18 @@ I've read so many good books this year, but I'll never have enough room to write
 
 ## Related Posts
 
-- [7 Amazing Memoirs I Need to Get My Hands on ...](https://books.allwomenstalk.com/amazing-memoirs-i-need-to-get-my-hands-on/)
-- [7 Female Authors to Add to Your Reading List ...](https://books.allwomenstalk.com/female-authors-to-add-to-your-reading-list/)
-- [7 Books to Read if You Are Interested in a Plant B...](https://books.allwomenstalk.com/books-to-read-if-you-are-interested-in-a-plant-based-diet/)
-- [8 Places to Score Free Books ...](https://books.allwomenstalk.com/places-to-score-free-books/)
 - [best health books to read](https://books.allwomenstalk.com/health-books-you-just-have-to-read/)
-- [7 Colorful Picture Books for Toddlers ...](https://books.allwomenstalk.com/colorful-picture-books-for-toddlers/)
+- [8 Places to Score Free Books](https://books.allwomenstalk.com/places-to-score-free-books/)
+- [7 Amazing Memoirs I Need to Get My Hands on](https://books.allwomenstalk.com/amazing-memoirs-i-need-to-get-my-hands-on/)
+- [7 Female Authors to Add to Your Reading List](https://books.allwomenstalk.com/female-authors-to-add-to-your-reading-list/)
+- [7 Books to Read if You Are Interested in a Plant Based Diet](https://books.allwomenstalk.com/books-to-read-if-you-are-interested-in-a-plant-based-diet/)
+- [7 Colorful Picture Books for Toddlers](https://books.allwomenstalk.com/colorful-picture-books-for-toddlers/)
 - [books that take you to another world](https://books.allwomenstalk.com/books-that-will-take-you-to-another-world/)
-- [7 Best Books about the Mind ...](https://books.allwomenstalk.com/best-books-about-the-mind/)
-- [7 Classic Early Science Fiction Novels You Should ...](https://books.allwomenstalk.com/classic-early-science-fiction-novels-you-should-read/)
+- [7 Classic Early Science Fiction Novels You Should Read](https://books.allwomenstalk.com/classic-early-science-fiction-novels-you-should-read/)
 - [book characters childrens](https://books.allwomenstalk.com/childrens-book-characters-and-the-values-we-can-learn-from-them/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [7 Cool Books to Read ...](https://allwomenstalk.com/7-cool-books-to-read/)
+- [7 Best Books about the Mind](https://books.allwomenstalk.com/best-books-about-the-mind/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [7 Cool Books to Read](https://allwomenstalk.com/7-cool-books-to-read/)
 
 ## Site Information
 
